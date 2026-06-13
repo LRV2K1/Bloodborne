@@ -583,14 +583,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmAmphibious0000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmAmphibious0000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -649,7 +649,7 @@ items:
             name: 'Days: New Body'
             formula: 5d10
           name: 'Days: New Body'
-          img: systems/dnd5e/icons/svg/monster.svg
+          img: systems/bb1e/icons/svg/monster.svg
       uses:
         spent: 0
         recovery: []
@@ -680,19 +680,19 @@ items:
     img: icons/magic/light/explosion-glow-spiral-teal.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmEldritchRestor
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmEldritchRestor
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -753,7 +753,7 @@ items:
             name: ''
             formula: ''
           name: Expend Use
-          img: systems/dnd5e/icons/svg/monster.svg
+          img: systems/bb1e/icons/svg/monster.svg
       uses:
         spent: 0
         recovery: []
@@ -786,19 +786,19 @@ items:
     img: icons/equipment/shield/heater-steel-crystal-red.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmLegendaryResis
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmLegendaryResis
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -962,8 +962,8 @@ items:
     img: icons/magic/acid/dissolve-pool-bubbles.webp
     effects:
       - name: Cursed
-        img: systems/dnd5e/icons/svg/statuses/cursed.svg
-        origin: Compendium.dnd-monster-manual.features.Item.mmMucusCloud0000
+        img: systems/bb1e/icons/svg/statuses/cursed.svg
+        origin: Compendium.bb-monster-manual.features.Item.mmMucusCloud0000
         _id: VesaHwtQEHKpxdAB
         type: base
         system: {}
@@ -992,7 +992,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1001,19 +1001,19 @@ items:
         _key: >-
           !actors.items.effects!mmAboleth0000000.mmMucusCloud0000.VesaHwtQEHKpxdAB
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmMucusCloud0000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmMucusCloud0000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1059,14 +1059,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmProbingTelepat
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmProbingTelepat
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1258,8 +1258,8 @@ items:
     img: icons/creatures/tentacles/tentacles-octopus-black-pink.webp
     effects:
       - name: Grappled
-        img: systems/dnd5e/icons/svg/statuses/grappled.svg
-        origin: Compendium.dnd-monster-manual.features.Item.mmTentacle000000
+        img: systems/bb1e/icons/svg/statuses/grappled.svg
+        origin: Compendium.bb-monster-manual.features.Item.mmTentacle000000
         transfer: false
         _id: KxcWsIHohpNmagLJ
         type: base
@@ -1285,10 +1285,10 @@ items:
         flags: {}
         _stats:
           compendiumSource: >-
-            Compendium.dnd-monster-manual.features.Item.mmConstrict00000.ActiveEffect.Hd0Gy3wJtPfObERq
+            Compendium.bb-monster-manual.features.Item.mmConstrict00000.ActiveEffect.Hd0Gy3wJtPfObERq
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1297,19 +1297,19 @@ items:
         _key: >-
           !actors.items.effects!mmAboleth0000000.mmTentacle000000.KxcWsIHohpNmagLJ
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmTentacle000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmTentacle000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1388,19 +1388,19 @@ items:
     img: icons/skills/melee/strike-weapons-orange.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmMultiattack000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmMultiattack000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1545,7 +1545,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1555,19 +1555,19 @@ items:
           !actors.items.effects!mmAboleth0000000.yiiKNaJ2svcUWqLi.85n0EJTGfngNSLLl
     folder: null
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmDominateMind00
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmDominateMind00
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     sort: 0
     ownership:
@@ -1680,19 +1680,19 @@ items:
     img: icons/magic/control/hypnosis-mesmerism-eye-tan.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmConsumeMemorie
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmConsumeMemorie
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     sort: 4400000
     ownership:
@@ -1751,7 +1751,7 @@ items:
             name: ''
             formula: ''
           name: Expend Use
-          img: systems/dnd5e/icons/svg/monster.svg
+          img: systems/bb1e/icons/svg/monster.svg
       uses:
         spent: 0
         recovery: []
@@ -1780,19 +1780,19 @@ items:
     img: icons/creatures/tentacles/tentacle-earth-green.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmLash0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmLash0000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     sort: 3100000
     ownership:
@@ -1887,19 +1887,19 @@ items:
     img: icons/magic/control/silhouette-aura-energy.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmPsychicDrain00
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmPsychicDrain00
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712711070
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     sort: 100000
     ownership:
@@ -1911,11 +1911,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1745415408481
   modifiedTime: 1745712711102
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

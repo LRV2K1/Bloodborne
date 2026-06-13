@@ -22,7 +22,7 @@ const { BooleanField, SetField, StringField } = foundry.data.fields;
 export default class TransformationSetting extends foundry.abstract.DataModel {
 
   /** @override */
-  static LOCALIZATION_PREFIXES = ["DND5E.TRANSFORM.Setting"];
+  static LOCALIZATION_PREFIXES = ["BB1E.TRANSFORM.Setting"];
 
   /* -------------------------------------------- */
 
@@ -57,7 +57,7 @@ export default class TransformationSetting extends foundry.abstract.DataModel {
    * @returns {string[]}
    */
   static #initial(category) {
-    return Object.entries(CONFIG.DND5E.transformation[category])
+    return Object.entries(CONFIG.BB1E.transformation[category])
       .filter(([, config]) => config.default)
       .map(([key]) => key);
   }
@@ -101,7 +101,7 @@ export default class TransformationSetting extends foundry.abstract.DataModel {
    * Create a transformation setting object from an old TransformationOptions object.
    * @param {TransformationOptions} options
    * @returns {TransformationSetting}
-   * @deprecated since DnD5e 4.4, targeted for removal in DnD5e 5.2
+   * @deprecated since BB1e 4.4, targeted for removal in BB1e 5.2
    */
   static _fromDeprecatedConfig(options) {
     const settings = {};
@@ -150,7 +150,7 @@ export default class TransformationSetting extends foundry.abstract.DataModel {
   /**
    * Convert a transformation setting to an old config object.
    * @returns {TransformationOptions}
-   * @deprecated since DnD5e 4.4, targeted for removal in DnD5e 5.2
+   * @deprecated since BB1e 4.4, targeted for removal in BB1e 5.2
    */
   _toDeprecatedConfig() {
     const { effects, keep, merge, other, ...remainder } = this.toObject();
@@ -176,8 +176,8 @@ export default class TransformationSetting extends foundry.abstract.DataModel {
   createFormCategories({ prefix="" }={}) {
     const disabledFields = TransformationSetting.BOOLEAN_CATEGORIES.reduce((fields, cat) => {
       for ( const value of this[cat] ) {
-        for ( const disable of CONFIG.DND5E.transformation[cat][value]?.disables ?? [] ) {
-          if ( disable.includes("*") ) Object.keys(CONFIG.DND5E.transformation[disable.replace(".*", "")] ?? {})
+        for ( const disable of CONFIG.BB1E.transformation[cat][value]?.disables ?? [] ) {
+          if ( disable.includes("*") ) Object.keys(CONFIG.BB1E.transformation[disable.replace(".*", "")] ?? {})
             .filter(k => k !== value).forEach(k => fields.add(`${cat}.${k}`));
           else fields.add(disable);
         }
@@ -192,11 +192,11 @@ export default class TransformationSetting extends foundry.abstract.DataModel {
 
     return TransformationSetting.BOOLEAN_CATEGORIES.map(cat => ({
       category: cat,
-      title: `DND5E.TRANSFORM.Setting.FIELDS.${cat}.label`,
-      hint: game.i18n.has(`DND5E.TRANSFORM.Setting.FIELDS.${cat}.hint`)
-        ? `DND5E.TRANSFORM.Setting.FIELDS.${cat}.hint` : "",
+      title: `BB1E.TRANSFORM.Setting.FIELDS.${cat}.label`,
+      hint: game.i18n.has(`BB1E.TRANSFORM.Setting.FIELDS.${cat}.hint`)
+        ? `BB1E.TRANSFORM.Setting.FIELDS.${cat}.hint` : "",
       settings: [
-        ...Object.entries(CONFIG.DND5E.transformation[cat]).map(([name, config]) => ({
+        ...Object.entries(CONFIG.BB1E.transformation[cat]).map(([name, config]) => ({
           field: new BooleanField({ label: config.label, hint: config.hint }),
           disabled: disabledFields.has(`${cat}.${name}`),
           input: createCheckboxInput,
@@ -225,7 +225,7 @@ export default class TransformationSetting extends foundry.abstract.DataModel {
       input: field instanceof BooleanField ? createCheckboxInput : undefined,
       value: this[name]
     };
-    if ( name === "spellLists" ) descriptor.options = dnd5e.registry.spellLists.options;
+    if ( name === "spellLists" ) descriptor.options = bb1e.registry.spellLists.options;
     return descriptor;
   }
 }

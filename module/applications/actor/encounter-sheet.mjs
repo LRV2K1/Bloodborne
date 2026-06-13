@@ -31,26 +31,26 @@ export default class EncounterActorSheet extends MultiActorSheet {
   /** @override */
   static PARTS = {
     header: {
-      template: "systems/dnd5e/templates/actors/encounter/header.hbs"
+      template: "systems/bb1e/templates/actors/encounter/header.hbs"
     },
     tabs: {
-      template: "systems/dnd5e/templates/shared/horizontal-tabs.hbs",
+      template: "systems/bb1e/templates/shared/horizontal-tabs.hbs",
       templates: ["templates/generic/tab-navigation.hbs"]
     },
     members: {
       container: { classes: ["tab-body"], id: "tabs" },
-      template: "systems/dnd5e/templates/actors/encounter/members.hbs",
+      template: "systems/bb1e/templates/actors/encounter/members.hbs",
       scrollable: [""]
     },
     inventory: {
       container: { classes: ["tab-body"], id: "tabs" },
-      template: "systems/dnd5e/templates/actors/tabs/actor-inventory.hbs",
-      templates: ["systems/dnd5e/templates/inventory/inventory.hbs"],
+      template: "systems/bb1e/templates/actors/tabs/actor-inventory.hbs",
+      templates: ["systems/bb1e/templates/inventory/inventory.hbs"],
       scrollable: [""]
     },
     description: {
       container: { classes: ["tab-body"], id: "tabs" },
-      template: "systems/dnd5e/templates/actors/group/biography.hbs",
+      template: "systems/bb1e/templates/actors/group/biography.hbs",
       scrollable: [""]
     }
   };
@@ -59,9 +59,9 @@ export default class EncounterActorSheet extends MultiActorSheet {
 
   /** @override */
   static TABS = [
-    { tab: "members", label: "DND5E.ENCOUNTER.Tab.Members" },
-    { tab: "inventory", label: "DND5E.ENCOUNTER.Tab.Loot" },
-    { tab: "description", label: "DND5E.ENCOUNTER.Tab.Description" }
+    { tab: "members", label: "BB1E.ENCOUNTER.Tab.Members" },
+    { tab: "inventory", label: "BB1E.ENCOUNTER.Tab.Loot" },
+    { tab: "description", label: "BB1E.ENCOUNTER.Tab.Description" }
   ];
 
   /* -------------------------------------------- */
@@ -87,7 +87,7 @@ export default class EncounterActorSheet extends MultiActorSheet {
   async _prepareHeaderContext(context, options) {
     const difficulty = await this.actor.system.getDifficulty();
     context.subtitles = [];
-    if ( difficulty ) context.subtitles.push(game.i18n.localize(`DND5E.ENCOUNTER.Difficulty.${difficulty}`));
+    if ( difficulty ) context.subtitles.push(game.i18n.localize(`BB1E.ENCOUNTER.Difficulty.${difficulty}`));
     return context;
   }
 
@@ -101,7 +101,7 @@ export default class EncounterActorSheet extends MultiActorSheet {
       .filter(model => "inventorySection" in model)
       .map(model => {
         const section = model.inventorySection;
-        if ( foundry.utils.isSubclass(model, dnd5e.dataModels.item.ContainerData) ) return section;
+        if ( foundry.utils.isSubclass(model, bb1e.dataModels.item.ContainerData) ) return section;
         return { ...section, columns: ["price", "weight", "quantity", "controls"] };
       });
     inventory.push(foundry.utils.deepClone(Inventory.SECTIONS.contents));
@@ -129,9 +129,9 @@ export default class EncounterActorSheet extends MultiActorSheet {
       const member = { index, name, quantity, uuid };
       member.cr = system.details.cr;
       member.subtitle = [
-        CONFIG.DND5E.actorSizes[system.traits.size]?.label,
+        CONFIG.BB1E.actorSizes[system.traits.size]?.label,
         system.details.type.label,
-        game.i18n.format("DND5E.ExperiencePoints.Format", { value: formatter.format(system.details.xp.value) })
+        game.i18n.format("BB1E.ExperiencePoints.Format", { value: formatter.format(system.details.xp.value) })
       ].filterJoin(" • ");
       member.underlay = `var(--underlay-npc-${system.details.type.value})`;
       member.showFormula = context.editable || (quantity.formula && !quantity.value);
@@ -145,7 +145,7 @@ export default class EncounterActorSheet extends MultiActorSheet {
     // Difficulty
     const { party } = game.actors;
     const { creatures, level } = party?.system ?? {};
-    const [low, med, high] = (CONFIG.DND5E.ENCOUNTER_DIFFICULTY[level] ?? []).map(t => t * creatures.length);
+    const [low, med, high] = (CONFIG.BB1E.ENCOUNTER_DIFFICULTY[level] ?? []).map(t => t * creatures.length);
     const xp = await this.actor.system.getXPValue();
 
     context.difficulty = {
@@ -224,7 +224,7 @@ export default class EncounterActorSheet extends MultiActorSheet {
     new Award({
       award: {
         currency: { ...this.actor.system.currency },
-        savedDestinations: this.actor.getFlag("dnd5e", "awardDestinations"),
+        savedDestinations: this.actor.getFlag("bb1e", "awardDestinations"),
         xp: await this.actor.system.getXPValue()
       }
     }).render({ force: true });

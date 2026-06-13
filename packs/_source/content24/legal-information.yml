@@ -21,7 +21,7 @@ pages:
         statement in any of your work:</p><p>This work includes material from
         the System Reference Document 5.2 (“SRD 5.2”) by Wizards of the Coast
         LLC, available at <a
-        href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>.
+        href="https://www.bbbeyond.com/srd">https://www.bbbeyond.com/srd</a>.
         The SRD 5.2 is licensed under the Creative Commons Attribution 4.0
         International License, available at <a
         href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</p><p>Please
@@ -41,11 +41,11 @@ pages:
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1745433497513
       modifiedTime: 1745588509603
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbCredits000000.4zDsxjBjYcZYxznI'
@@ -106,27 +106,27 @@ pages:
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1745588465729
       modifiedTime: 1745588465729
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbCredits000000.aaZQf95dvNIjftAW'
 folder: null
 flags:
-  dnd5e:
+  bb1e:
     showPages: false
     type: special
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.0.0
   createdTime: 1726243239411
   modifiedTime: 1745677864897
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

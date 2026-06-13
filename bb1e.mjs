@@ -1,16 +1,5 @@
-/**
- * The D&D fifth edition game system for Foundry Virtual Tabletop
- * A system for playing the fifth edition of the world's most popular role-playing game.
- * Author: Atropos
- * Software License: MIT
- * Content License: https://www.dndbeyond.com/attachments/39j2li89/SRD5.1-CCBY4.0License.pdf
- *                  https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.pdf
- * Repository: https://github.com/foundryvtt/dnd5e
- * Issue Tracker: https://github.com/foundryvtt/dnd5e/issues
- */
-
 // Import Configuration
-import DND5E from "./module/config.mjs";
+import BB1E from "./module/config.mjs";
 import {
   applyLegacyRules, registerDeferredSettings, registerSystemKeybindings, registerSystemSettings
 } from "./module/settings.mjs";
@@ -35,10 +24,10 @@ import DragDrop5e from "./module/drag-drop.mjs";
 /*  Define Module Structure                     */
 /* -------------------------------------------- */
 
-globalThis.dnd5e = {
+globalThis.bb1e = {
   applications,
   canvas,
-  config: DND5E,
+  config: BB1E,
   dataModels,
   dice,
   documents,
@@ -54,11 +43,11 @@ globalThis.dnd5e = {
 /* -------------------------------------------- */
 
 Hooks.once("init", function() {
-  globalThis.dnd5e = game.dnd5e = Object.assign(game.system, globalThis.dnd5e);
-  utils.log(`Initializing the D&D Fifth Game System - Version ${dnd5e.version}\n${DND5E.ASCII}`);
+  globalThis.bb1e = game.bb1e = Object.assign(game.system, globalThis.bb1e);
+  utils.log(`Initializing the D&D Fifth Game System - Version ${bb1e.version}\n${BB1E.ASCII}`);
 
   // Record Configuration Values
-  CONFIG.DND5E = DND5E;
+  CONFIG.BB1E = BB1E;
   CONFIG.ActiveEffect.documentClass = documents.ActiveEffect5e;
   CONFIG.ActiveEffect.legacyTransferral = false;
   CONFIG.Actor.collection = dataModels.collection.Actors5e;
@@ -79,7 +68,7 @@ Hooks.once("init", function() {
   CONFIG.Token.movement.TerrainData = dataModels.TerrainData5e;
   CONFIG.User.documentClass = documents.User5e;
   CONFIG.time.roundTime = 6;
-  Roll.TOOLTIP_TEMPLATE = "systems/dnd5e/templates/chat/roll-breakdown.hbs";
+  Roll.TOOLTIP_TEMPLATE = "systems/bb1e/templates/chat/roll-breakdown.hbs";
   CONFIG.Dice.BasicRoll = dice.BasicRoll;
   CONFIG.Dice.DamageRoll = dice.DamageRoll;
   CONFIG.Dice.D20Die = dice.D20Die;
@@ -96,23 +85,23 @@ Hooks.once("init", function() {
   registerSystemKeybindings();
 
   // Configure module art
-  game.dnd5e.moduleArt = new ModuleArt();
+  game.bb1e.moduleArt = new ModuleArt();
 
   // Configure bastions
-  game.dnd5e.bastion = new documents.Bastion();
+  game.bb1e.bastion = new documents.Bastion();
 
   // Configure tooltips
-  game.dnd5e.tooltips = new Tooltips5e();
+  game.bb1e.tooltips = new Tooltips5e();
 
   // Remove honor & sanity from configuration if they aren't enabled
-  if ( !game.settings.get("dnd5e", "honorScore") ) delete DND5E.abilities.hon;
-  if ( !game.settings.get("dnd5e", "sanityScore") ) delete DND5E.abilities.san;
+  if ( !game.settings.get("bb1e", "honorScore") ) delete BB1E.abilities.hon;
+  if ( !game.settings.get("bb1e", "sanityScore") ) delete BB1E.abilities.san;
 
   // Legacy rules.
-  if ( game.settings.get("dnd5e", "rulesVersion") === "legacy" ) applyLegacyRules();
+  if ( game.settings.get("bb1e", "rulesVersion") === "legacy" ) applyLegacyRules();
 
   // Register system
-  DND5E.SPELL_LISTS.forEach(uuid => dnd5e.registry.spellLists.register(uuid));
+  BB1E.SPELL_LISTS.forEach(uuid => bb1e.registry.spellLists.register(uuid));
 
   // Register module data from manifests
   registerModuleData();
@@ -135,87 +124,87 @@ Hooks.once("init", function() {
   // Register sheet application classes
   const DocumentSheetConfig = foundry.applications.apps.DocumentSheetConfig;
   DocumentSheetConfig.unregisterSheet(Actor, "core", foundry.appv1.sheets.ActorSheet);
-  DocumentSheetConfig.registerSheet(Actor, "dnd5e", applications.actor.CharacterActorSheet, {
+  DocumentSheetConfig.registerSheet(Actor, "bb1e", applications.actor.CharacterActorSheet, {
     types: ["character"],
     makeDefault: true,
-    label: "DND5E.SheetClass.Character"
+    label: "BB1E.SheetClass.Character"
   });
-  DocumentSheetConfig.registerSheet(Actor, "dnd5e", applications.actor.NPCActorSheet, {
+  DocumentSheetConfig.registerSheet(Actor, "bb1e", applications.actor.NPCActorSheet, {
     types: ["npc"],
     makeDefault: true,
-    label: "DND5E.SheetClass.NPC"
+    label: "BB1E.SheetClass.NPC"
   });
-  DocumentSheetConfig.registerSheet(Actor, "dnd5e", applications.actor.ActorSheet5eVehicle, {
+  DocumentSheetConfig.registerSheet(Actor, "bb1e", applications.actor.ActorSheet5eVehicle, {
     types: ["vehicle"],
     makeDefault: true,
-    label: "DND5E.SheetClass.Vehicle"
+    label: "BB1E.SheetClass.Vehicle"
   });
-  DocumentSheetConfig.registerSheet(Actor, "dnd5e", applications.actor.GroupActorSheet, {
+  DocumentSheetConfig.registerSheet(Actor, "bb1e", applications.actor.GroupActorSheet, {
     types: ["group"],
     makeDefault: true,
-    label: "DND5E.SheetClass.Group"
+    label: "BB1E.SheetClass.Group"
   });
-  DocumentSheetConfig.registerSheet(Actor, "dnd5e", applications.actor.EncounterActorSheet, {
+  DocumentSheetConfig.registerSheet(Actor, "bb1e", applications.actor.EncounterActorSheet, {
     types: ["encounter"],
     makeDefault: true,
-    label: "DND5E.SheetClass.Encounter"
+    label: "BB1E.SheetClass.Encounter"
   });
 
   DocumentSheetConfig.unregisterSheet(Item, "core", foundry.appv1.sheets.ItemSheet);
-  DocumentSheetConfig.registerSheet(Item, "dnd5e", applications.item.ItemSheet5e, {
+  DocumentSheetConfig.registerSheet(Item, "bb1e", applications.item.ItemSheet5e, {
     makeDefault: true,
-    label: "DND5E.SheetClass.Item"
+    label: "BB1E.SheetClass.Item"
   });
-  DocumentSheetConfig.unregisterSheet(Item, "dnd5e", applications.item.ItemSheet5e, { types: ["container"] });
-  DocumentSheetConfig.registerSheet(Item, "dnd5e", applications.item.ContainerSheet, {
+  DocumentSheetConfig.unregisterSheet(Item, "bb1e", applications.item.ItemSheet5e, { types: ["container"] });
+  DocumentSheetConfig.registerSheet(Item, "bb1e", applications.item.ContainerSheet, {
     makeDefault: true,
     types: ["container"],
-    label: "DND5E.SheetClass.Container"
+    label: "BB1E.SheetClass.Container"
   });
 
-  DocumentSheetConfig.registerSheet(JournalEntry, "dnd5e", applications.journal.JournalEntrySheet5e, {
+  DocumentSheetConfig.registerSheet(JournalEntry, "bb1e", applications.journal.JournalEntrySheet5e, {
     makeDefault: true,
-    label: "DND5E.SheetClass.JournalEntry"
+    label: "BB1E.SheetClass.JournalEntry"
   });
-  DocumentSheetConfig.registerSheet(JournalEntry, "dnd5e", applications.journal.JournalSheet5e, {
+  DocumentSheetConfig.registerSheet(JournalEntry, "bb1e", applications.journal.JournalSheet5e, {
     makeDefault: false,
     canConfigure: false,
     canBeDefault: false,
-    label: "DND5E.SheetClass.JournalEntrySheetLegacy"
+    label: "BB1E.SheetClass.JournalEntrySheetLegacy"
   });
-  DocumentSheetConfig.registerSheet(JournalEntryPage, "dnd5e", applications.journal.JournalClassPageSheet, {
-    label: "DND5E.SheetClass.ClassSummary",
+  DocumentSheetConfig.registerSheet(JournalEntryPage, "bb1e", applications.journal.JournalClassPageSheet, {
+    label: "BB1E.SheetClass.ClassSummary",
     types: ["class", "subclass"]
   });
-  DocumentSheetConfig.registerSheet(JournalEntryPage, "dnd5e", applications.journal.JournalMapLocationPageSheet, {
-    label: "DND5E.SheetClass.MapLocation",
+  DocumentSheetConfig.registerSheet(JournalEntryPage, "bb1e", applications.journal.JournalMapLocationPageSheet, {
+    label: "BB1E.SheetClass.MapLocation",
     types: ["map"]
   });
-  DocumentSheetConfig.registerSheet(JournalEntryPage, "dnd5e", applications.journal.JournalRulePageSheet, {
-    label: "DND5E.SheetClass.Rule",
+  DocumentSheetConfig.registerSheet(JournalEntryPage, "bb1e", applications.journal.JournalRulePageSheet, {
+    label: "BB1E.SheetClass.Rule",
     types: ["rule"]
   });
-  DocumentSheetConfig.registerSheet(JournalEntryPage, "dnd5e", applications.journal.JournalSpellListPageSheet, {
-    label: "DND5E.SheetClass.SpellList",
+  DocumentSheetConfig.registerSheet(JournalEntryPage, "bb1e", applications.journal.JournalSpellListPageSheet, {
+    label: "BB1E.SheetClass.SpellList",
     types: ["spells"]
   });
 
   DocumentSheetConfig.unregisterSheet(RegionBehavior, "core", foundry.applications.sheets.RegionBehaviorConfig, {
-    types: ["dnd5e.difficultTerrain", "dnd5e.rotateArea"]
+    types: ["bb1e.difficultTerrain", "bb1e.rotateArea"]
   });
-  DocumentSheetConfig.registerSheet(RegionBehavior, "dnd5e", applications.regionBehavior.DifficultTerrainConfig, {
-    label: "DND5E.SheetClass.DifficultTerrain",
-    types: ["dnd5e.difficultTerrain"]
+  DocumentSheetConfig.registerSheet(RegionBehavior, "bb1e", applications.regionBehavior.DifficultTerrainConfig, {
+    label: "BB1E.SheetClass.DifficultTerrain",
+    types: ["bb1e.difficultTerrain"]
   });
-  DocumentSheetConfig.registerSheet(RegionBehavior, "dnd5e", applications.regionBehavior.RotateAreaConfig, {
-    label: "DND5E.SheetClass.RotateArea",
-    types: ["dnd5e.rotateArea"]
+  DocumentSheetConfig.registerSheet(RegionBehavior, "bb1e", applications.regionBehavior.RotateAreaConfig, {
+    label: "BB1E.SheetClass.RotateArea",
+    types: ["bb1e.rotateArea"]
   });
 
   CONFIG.Token.prototypeSheetClass = applications.PrototypeTokenConfig5e;
   DocumentSheetConfig.unregisterSheet(TokenDocument, "core", foundry.applications.sheets.TokenConfig);
-  DocumentSheetConfig.registerSheet(TokenDocument, "dnd5e", applications.TokenConfig5e, {
-    label: "DND5E.SheetClass.Token"
+  DocumentSheetConfig.registerSheet(TokenDocument, "bb1e", applications.TokenConfig5e, {
+    label: "BB1E.SheetClass.Token"
   });
 
   // Preload Handlebars helpers & partials
@@ -247,8 +236,8 @@ function _configureTrackableAttributes() {
   const common = {
     bar: [],
     value: [
-      ...Object.keys(DND5E.abilities).map(ability => `abilities.${ability}.value`),
-      ...Object.keys(DND5E.movementTypes).map(movement => `attributes.movement.${movement}`),
+      ...Object.keys(BB1E.abilities).map(ability => `abilities.${ability}.value`),
+      ...Object.keys(BB1E.movementTypes).map(movement => `attributes.movement.${movement}`),
       "attributes.ac.value", "attributes.init.total"
     ]
   };
@@ -261,8 +250,8 @@ function _configureTrackableAttributes() {
     ],
     value: [
       ...common.value,
-      ...Object.keys(DND5E.skills).map(skill => `skills.${skill}.passive`),
-      ...Object.keys(DND5E.senses).map(sense => `attributes.senses.${sense}`),
+      ...Object.keys(BB1E.skills).map(skill => `skills.${skill}.passive`),
+      ...Object.keys(BB1E.senses).map(sense => `attributes.senses.${sense}`),
       "attributes.spell.attack", "attributes.spell.dc"
     ]
   };
@@ -295,8 +284,8 @@ function _configureTrackableAttributes() {
  * @internal
  */
 function _trackedSpellAttributes() {
-  return Object.entries(DND5E.spellcasting).reduce((acc, [k, v]) => {
-    if ( v.slots ) Array.fromRange(Object.keys(DND5E.spellLevels).length - 1, 1).forEach(l => {
+  return Object.entries(BB1E.spellcasting).reduce((acc, [k, v]) => {
+    if ( v.slots ) Array.fromRange(Object.keys(BB1E.spellLevels).length - 1, 1).forEach(l => {
       acc.add(`spells.${v.getSpellSlotKey(l)}`);
     });
     return acc;
@@ -310,14 +299,14 @@ function _trackedSpellAttributes() {
  * @internal
  */
 function _configureConsumableAttributes() {
-  CONFIG.DND5E.consumableResources = [
-    ...Object.keys(DND5E.abilities).map(ability => `abilities.${ability}.value`),
+  CONFIG.BB1E.consumableResources = [
+    ...Object.keys(BB1E.abilities).map(ability => `abilities.${ability}.value`),
     "attributes.ac.flat",
     "attributes.hp.value",
     "attributes.exhaustion",
-    ...Object.keys(DND5E.senses).map(sense => `attributes.senses.${sense}`),
-    ...Object.keys(DND5E.movementTypes).map(type => `attributes.movement.${type}`),
-    ...Object.keys(DND5E.currencies).map(denom => `currency.${denom}`),
+    ...Object.keys(BB1E.senses).map(sense => `attributes.senses.${sense}`),
+    ...Object.keys(BB1E.movementTypes).map(type => `attributes.movement.${type}`),
+    ...Object.keys(BB1E.currencies).map(denom => `currency.${denom}`),
     "details.xp.value",
     "resources.primary.value", "resources.secondary.value", "resources.tertiary.value",
     "resources.legact.value", "resources.legres.value",
@@ -335,20 +324,20 @@ function _configureFonts() {
     Roboto: {
       editor: true,
       fonts: [
-        { urls: ["systems/dnd5e/fonts/roboto/Roboto-Regular.woff2"] },
-        { urls: ["systems/dnd5e/fonts/roboto/Roboto-Bold.woff2"], weight: "bold" },
-        { urls: ["systems/dnd5e/fonts/roboto/Roboto-Italic.woff2"], style: "italic" },
-        { urls: ["systems/dnd5e/fonts/roboto/Roboto-BoldItalic.woff2"], weight: "bold", style: "italic" }
+        { urls: ["systems/bb1e/fonts/roboto/Roboto-Regular.woff2"] },
+        { urls: ["systems/bb1e/fonts/roboto/Roboto-Bold.woff2"], weight: "bold" },
+        { urls: ["systems/bb1e/fonts/roboto/Roboto-Italic.woff2"], style: "italic" },
+        { urls: ["systems/bb1e/fonts/roboto/Roboto-BoldItalic.woff2"], weight: "bold", style: "italic" }
       ]
     },
     "Roboto Condensed": {
       editor: true,
       fonts: [
-        { urls: ["systems/dnd5e/fonts/roboto-condensed/RobotoCondensed-Regular.woff2"] },
-        { urls: ["systems/dnd5e/fonts/roboto-condensed/RobotoCondensed-Bold.woff2"], weight: "bold" },
-        { urls: ["systems/dnd5e/fonts/roboto-condensed/RobotoCondensed-Italic.woff2"], style: "italic" },
+        { urls: ["systems/bb1e/fonts/roboto-condensed/RobotoCondensed-Regular.woff2"] },
+        { urls: ["systems/bb1e/fonts/roboto-condensed/RobotoCondensed-Bold.woff2"], weight: "bold" },
+        { urls: ["systems/bb1e/fonts/roboto-condensed/RobotoCondensed-Italic.woff2"], style: "italic" },
         {
-          urls: ["systems/dnd5e/fonts/roboto-condensed/RobotoCondensed-BoldItalic.woff2"], weight: "bold",
+          urls: ["systems/bb1e/fonts/roboto-condensed/RobotoCondensed-BoldItalic.woff2"], weight: "bold",
           style: "italic"
         }
       ]
@@ -356,8 +345,8 @@ function _configureFonts() {
     "Roboto Slab": {
       editor: true,
       fonts: [
-        { urls: ["systems/dnd5e/fonts/roboto-slab/RobotoSlab-Regular.ttf"] },
-        { urls: ["systems/dnd5e/fonts/roboto-slab/RobotoSlab-Bold.ttf"], weight: "bold" }
+        { urls: ["systems/bb1e/fonts/roboto-slab/RobotoSlab-Regular.ttf"] },
+        { urls: ["systems/bb1e/fonts/roboto-slab/RobotoSlab-Bold.ttf"], weight: "bold" }
       ]
     }
   });
@@ -371,11 +360,11 @@ function _configureFonts() {
 function _configureStatusEffects() {
   const addEffect = (effects, {special, ...data}) => {
     data = foundry.utils.deepClone(data);
-    data._id = utils.staticID(`dnd5e${data.id}`);
+    data._id = utils.staticID(`bb1e${data.id}`);
     if ( data.icon ) {
       foundry.utils.logCompatibilityWarning(
         "The `icon` property of status conditions has been deprecated in place of using `img`.",
-        { since: "DnD5e 5.0", until: "DnD5e 5.2" }
+        { since: "BB1e 5.0", until: "BB1e 5.2" }
       );
       data.img = data.icon;
       delete data.icon;
@@ -383,7 +372,7 @@ function _configureStatusEffects() {
     if ( data.label ) {
       foundry.utils.logCompatibilityWarning(
         "The `label` property of status conditions has been deprecated in place of using `name`.",
-        { since: "DnD5e 5.0", until: "DnD5e 5.2" }
+        { since: "BB1e 5.0", until: "BB1e 5.2" }
       );
       data.name = data.label;
       delete data.label;
@@ -391,15 +380,15 @@ function _configureStatusEffects() {
     effects.push(data);
     if ( special ) CONFIG.specialStatusEffects[special] = data.id;
   };
-  CONFIG.statusEffects = Object.entries(CONFIG.DND5E.statusEffects).reduce((arr, [id, data]) => {
+  CONFIG.statusEffects = Object.entries(CONFIG.BB1E.statusEffects).reduce((arr, [id, data]) => {
     const original = CONFIG.statusEffects.find(s => s.id === id);
     addEffect(arr, foundry.utils.mergeObject(original ?? {}, { id, ...data }, { inplace: false }));
     return arr;
   }, []);
-  for ( const [id, data] of Object.entries(CONFIG.DND5E.conditionTypes) ) {
+  for ( const [id, data] of Object.entries(CONFIG.BB1E.conditionTypes) ) {
     addEffect(CONFIG.statusEffects, { id, ...data });
   }
-  for ( const [id, data] of Object.entries(CONFIG.DND5E.encumbrance.effects) ) {
+  for ( const [id, data] of Object.entries(CONFIG.BB1E.encumbrance.effects) ) {
     addEffect(CONFIG.statusEffects, { id, ...data, hud: false });
   }
 }
@@ -416,10 +405,10 @@ Hooks.once("setup", function() {
   _configureTrackableAttributes();
   _configureConsumableAttributes();
 
-  CONFIG.DND5E.trackableAttributes = expandAttributeList(CONFIG.DND5E.trackableAttributes);
-  game.dnd5e.moduleArt.registerModuleArt();
+  CONFIG.BB1E.trackableAttributes = expandAttributeList(CONFIG.BB1E.trackableAttributes);
+  game.bb1e.moduleArt.registerModuleArt();
   Tooltips5e.activateListeners();
-  game.dnd5e.tooltips.observe();
+  game.bb1e.tooltips.observe();
 
   // Register settings after modules have had a chance to initialize
   registerDeferredSettings();
@@ -429,13 +418,13 @@ Hooks.once("setup", function() {
 
   // Create CSS for currencies
   const style = document.createElement("style");
-  const currencies = append => Object.entries(CONFIG.DND5E.currencies)
+  const currencies = append => Object.entries(CONFIG.BB1E.currencies)
     .map(([key, { icon }]) => `&.${key}${append ?? ""} { background-image: url("${icon}"); }`);
   style.innerHTML = `
-    :is(.dnd5e2, .dnd5e2-journal) :is(i, span).currency {
+    :is(.bb1e2, .bb1e2-journal) :is(i, span).currency {
       ${currencies().join("\n")}
     }
-    .dnd5e2 .form-group label.label-icon.currency {
+    .bb1e2 .form-group label.label-icon.currency {
       ${currencies("::after").join("\n")}
     }
   `;
@@ -467,40 +456,40 @@ Hooks.once("i18nInit", () => {
   // Set up status effects. Explicitly performed after init and before prelocalization.
   _configureStatusEffects();
 
-  if ( game.settings.get("dnd5e", "rulesVersion") === "legacy" ) {
+  if ( game.settings.get("bb1e", "rulesVersion") === "legacy" ) {
     const { translations, _fallback } = game.i18n;
     foundry.utils.mergeObject(translations, {
       "TYPES.Item": {
         race: game.i18n.localize("TYPES.Item.raceLegacy"),
         racePl: game.i18n.localize("TYPES.Item.raceLegacyPl")
       },
-      DND5E: {
-        "Feature.Species": game.i18n.localize("DND5E.Feature.SpeciesLegacy"),
-        FlagsAlertHint: game.i18n.localize("DND5E.FlagsAlertHintLegacy"),
-        ItemSpeciesDetails: game.i18n.localize("DND5E.ItemSpeciesDetailsLegacy"),
-        "Language.Category.Rare": game.i18n.localize("DND5E.Language.Category.Exotic"),
-        RacialTraits: game.i18n.localize("DND5E.RacialTraitsLegacy"),
-        "REST.Long.Hint.Normal": game.i18n.localize("DND5E.REST.Long.Hint.NormalLegacy"),
-        "REST.Long.Hint.Group": game.i18n.localize("DND5E.REST.Long.Hint.GroupLegacy"),
-        "Species.Add": game.i18n.localize("DND5E.Species.AddLegacy"),
-        "Species.Features": game.i18n.localize("DND5E.Species.FeaturesLegacy"),
+      BB1E: {
+        "Feature.Species": game.i18n.localize("BB1E.Feature.SpeciesLegacy"),
+        FlagsAlertHint: game.i18n.localize("BB1E.FlagsAlertHintLegacy"),
+        ItemSpeciesDetails: game.i18n.localize("BB1E.ItemSpeciesDetailsLegacy"),
+        "Language.Category.Rare": game.i18n.localize("BB1E.Language.Category.Exotic"),
+        RacialTraits: game.i18n.localize("BB1E.RacialTraitsLegacy"),
+        "REST.Long.Hint.Normal": game.i18n.localize("BB1E.REST.Long.Hint.NormalLegacy"),
+        "REST.Long.Hint.Group": game.i18n.localize("BB1E.REST.Long.Hint.GroupLegacy"),
+        "Species.Add": game.i18n.localize("BB1E.Species.AddLegacy"),
+        "Species.Features": game.i18n.localize("BB1E.Species.FeaturesLegacy"),
         "TARGET.Type.Emanation": foundry.utils.mergeObject(
-          _fallback.DND5E?.TARGET?.Type?.Radius ?? {},
-          translations.DND5E?.TARGET?.Type?.Radius ?? {},
+          _fallback.BB1E?.TARGET?.Type?.Radius ?? {},
+          translations.BB1E?.TARGET?.Type?.Radius ?? {},
           { inplace: false }
         ),
         TraitArmorPlural: foundry.utils.mergeObject(
-          _fallback.DND5E?.TraitArmorLegacyPlural ?? {},
-          translations.DND5E?.TraitArmorLegacyPlural ?? {},
+          _fallback.BB1E?.TraitArmorLegacyPlural ?? {},
+          translations.BB1E?.TraitArmorLegacyPlural ?? {},
           { inplace: false }
         ),
-        TraitArmorProf: game.i18n.localize("DND5E.TraitArmorLegacyProf")
+        TraitArmorProf: game.i18n.localize("BB1E.TraitArmorLegacyProf")
       }
     });
   }
-  utils.performPreLocalization(CONFIG.DND5E);
-  Object.values(CONFIG.DND5E.activityTypes).forEach(c => c.documentClass.localize());
-  Object.values(CONFIG.DND5E.advancementTypes).forEach(c => c.documentClass.localize());
+  utils.performPreLocalization(CONFIG.BB1E);
+  Object.values(CONFIG.BB1E.activityTypes).forEach(c => c.documentClass.localize());
+  Object.values(CONFIG.BB1E.advancementTypes).forEach(c => c.documentClass.localize());
   foundry.helpers.Localization.localizeDataModel(dataModels.settings.TransformationSetting);
 
   // Spellcasting
@@ -527,25 +516,25 @@ Hooks.once("ready", function() {
   game.actors.forEach(a => a.sourcedItems._redirectKeys());
 
   // Register items by type
-  dnd5e.registry.classes.initialize();
-  dnd5e.registry.subclasses.initialize();
+  bb1e.registry.classes.initialize();
+  bb1e.registry.subclasses.initialize();
 
   // Chat message listeners
   documents.ChatMessage5e.activateListeners();
 
   // Bastion initialization
-  game.dnd5e.bastion.initializeUI();
+  game.bb1e.bastion.initializeUI();
 
   // Determine whether a system migration is required and feasible
   if ( !game.user.isGM ) return;
-  const cv = game.settings.get("dnd5e", "systemMigrationVersion") || game.world.flags.dnd5e?.version;
+  const cv = game.settings.get("bb1e", "systemMigrationVersion") || game.world.flags.bb1e?.version;
   const totalDocuments = game.actors.size + game.scenes.size + game.items.size;
-  if ( !cv && totalDocuments === 0 ) return game.settings.set("dnd5e", "systemMigrationVersion", game.system.version);
+  if ( !cv && totalDocuments === 0 ) return game.settings.set("bb1e", "systemMigrationVersion", game.system.version);
   if ( cv && !foundry.utils.isNewerVersion(game.system.flags.needsMigrationVersion, cv) ) return;
 
   // Compendium pack folder migration.
   if ( foundry.utils.isNewerVersion("3.0.0", cv) ) {
-    migrations.reparentCompendiums("DnD5e SRD Content", "D&D SRD Content");
+    migrations.reparentCompendiums("BB1e SRD Content", "D&D SRD Content");
   }
 
   // Perform the migration
@@ -561,13 +550,13 @@ Hooks.once("ready", function() {
 
 Hooks.on("renderGamePause", (app, html) => {
   if ( Hooks.events.renderGamePause.length > 1 ) return;
-  html.classList.add("dnd5e2");
+  html.classList.add("bb1e2");
   const container = document.createElement("div");
   container.classList.add("flexcol");
   container.append(...html.children);
   html.append(container);
   const img = html.querySelector("img");
-  img.src = "systems/dnd5e/ui/official/ampersand.svg";
+  img.src = "systems/bb1e/ui/official/ampersand.svg";
   img.className = "";
 });
 
@@ -617,10 +606,10 @@ Hooks.on("renderCombatTracker", (app, html, data) => app.renderGroups(html));
 Hooks.on("preCreateScene", (doc, createData, options, userId) => {
   // Set default grid units based on metric length setting
   const units = utils.defaultUnits("length");
-  if ( (units !== dnd5e.grid.units) && !foundry.utils.getProperty(createData, "grid.distance")
+  if ( (units !== bb1e.grid.units) && !foundry.utils.getProperty(createData, "grid.distance")
     && !foundry.utils.getProperty(createData, "grid.units") ) {
     doc.updateSource({
-      grid: { distance: utils.convertLength(dnd5e.grid.distance, dnd5e.grid.units, units, { strict: false }), units }
+      grid: { distance: utils.convertLength(bb1e.grid.distance, bb1e.grid.units, units, { strict: false }), units }
     });
   }
 });
@@ -639,7 +628,7 @@ function _migrateInventoryMetadata() {
     const { inventoryOrder=Infinity } = model.metadata;
     foundry.utils.logCompatibilityWarning("ItemDataModel.metadata.inventoryItem and "
       + "ItemDataModel.metadata.inventoryOrder are deprecated. Please define an inventorySection getter on the model "
-      + "instead.", { since: "dnd5e 5.0", until: "dnd5e 5.2" });
+      + "instead.", { since: "bb1e 5.0", until: "bb1e 5.2" });
     Object.defineProperty(model, "inventorySection", {
       get() {
         return {
@@ -669,5 +658,5 @@ export {
   migrations,
   registry,
   utils,
-  DND5E
+  BB1E
 };

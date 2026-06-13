@@ -61,8 +61,8 @@ system:
     mode: prepared
     prepared: false
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: utility
       activation:
         type: action
@@ -105,7 +105,7 @@ type: spell
 img: icons/commodities/cloth/cloth-rolls-cmy.webp
 effects:
   - name: Masked
-    origin: Compendium.dnd5e.spells24.Item.phbsplNystulsMag
+    origin: Compendium.bb1e.spells24.Item.phbsplNystulsMag
     duration:
       rounds: null
       startTime: null
@@ -133,7 +133,7 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: null
@@ -145,17 +145,17 @@ sort: 1500000
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1724425965082
   modifiedTime: 1753380786167
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!phbsplNystulsMag'

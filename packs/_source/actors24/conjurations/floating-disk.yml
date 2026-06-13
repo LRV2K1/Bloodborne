@@ -342,7 +342,7 @@ system:
   details:
     biography:
       value: >-
-        <p>@Embed[Compendium.dnd5e.spells24.Item.phbsplTensersFlo
+        <p>@Embed[Compendium.bb1e.spells24.Item.phbsplTensersFlo
         caption=false]</p>
       public: ''
     alignment: ''
@@ -405,7 +405,7 @@ prototypeToken:
   width: 1
   height: 1
   texture:
-    src: modules/dnd-players-handbook/assets/tokens/empty.webp
+    src: modules/bb-players-handbook/assets/tokens/empty.webp
     anchorX: 0.5
     anchorY: 0.5
     offsetX: 0
@@ -470,7 +470,7 @@ prototypeToken:
       scale: 1
       texture: null
   flags:
-    dnd5e:
+    bb1e:
       tokenRing:
         effects: 1
   randomImg: false
@@ -526,27 +526,27 @@ items:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1740680160285
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!actors.items!phbsplFloatingDi.KTWQy1Nv101ubAeN'
 effects: []
 folder: 9mmdDqYZFLIJBacj
 flags:
-  dnd5e:
+  bb1e:
     showTokenPortrait: false
     powerfulBuild: true
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1724425918530
   modifiedTime: 1745256830151
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 925000
 ownership:

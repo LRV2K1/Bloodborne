@@ -23,7 +23,7 @@ const { ArrayField, ForeignDocumentField, NumberField, SchemaField, StringField 
  */
 
 /**
- * A data model and API layer which handles the schema and functionality of "group" type Actors in the dnd5e system.
+ * A data model and API layer which handles the schema and functionality of "group" type Actors in the bb1e system.
  * @extends {GroupTemplate}
  *
  * @property {PartyMemberData[]} members         Members in this group with associated metadata.
@@ -44,32 +44,32 @@ export default class GroupData extends GroupTemplate {
     return this.mergeSchema(super.defineSchema(), {
       members: new ArrayField(new SchemaField({
         actor: new ForeignDocumentField(foundry.documents.BaseActor)
-      }), { label: "DND5E.GroupMembers" }),
+      }), { label: "BB1E.GroupMembers" }),
       attributes: new SchemaField({
         movement: new SchemaField({
           land: new NumberField({
-            nullable: false, min: 0, step: 0.1, initial: 0, speed: true, label: "DND5E.MovementLand"
+            nullable: false, min: 0, step: 0.1, initial: 0, speed: true, label: "BB1E.MovementLand"
           }),
           water: new NumberField({
-            nullable: false, min: 0, step: 0.1, initial: 0, speed: true, label: "DND5E.MovementWater"
+            nullable: false, min: 0, step: 0.1, initial: 0, speed: true, label: "BB1E.MovementWater"
           }),
           air: new NumberField({
-            nullable: false, min: 0, step: 0.1, initial: 0, speed: true, label: "DND5E.MovementAir"
+            nullable: false, min: 0, step: 0.1, initial: 0, speed: true, label: "BB1E.MovementAir"
           }),
           pace: new StringField({
-            required: true, blank: false, initial: "normal", choices: () => CONFIG.DND5E.travelPace,
-            label: "DND5E.Travel.Label"
+            required: true, blank: false, initial: "normal", choices: () => CONFIG.BB1E.travelPace,
+            label: "BB1E.Travel.Label"
           }),
           units: new StringField({
-            required: true, nullable: true, blank: false, label: "DND5E.MovementUnits", initial: defaultUnits("travel")
+            required: true, nullable: true, blank: false, label: "BB1E.MovementUnits", initial: defaultUnits("travel")
           })
         })
-      }, { label: "DND5E.Attributes" }),
+      }, { label: "BB1E.Attributes" }),
       details: new SchemaField({
         xp: new SchemaField({
-          value: new NumberField({ integer: true, min: 0, label: "DND5E.ExperiencePoints.Current" })
-        }, { label: "DND5E.ExperiencePoints.Label" })
-      }, { label: "DND5E.Details" })
+          value: new NumberField({ integer: true, min: 0, label: "BB1E.ExperiencePoints.Current" })
+        }, { label: "BB1E.ExperiencePoints.Label" })
+      }, { label: "BB1E.Details" })
     });
   }
 
@@ -183,7 +183,7 @@ export default class GroupData extends GroupTemplate {
 
   /** @inheritDoc */
   prepareDerivedData() {
-    this.parent.labels.pace = CONFIG.DND5E.travelPace[this.attributes.movement.pace]?.label;
+    this.parent.labels.pace = CONFIG.BB1E.travelPace[this.attributes.movement.pace]?.label;
     MovementField.prepareData.call(this.attributes.movement, this.schema.getField("attributes.movement"));
   }
 
@@ -251,17 +251,17 @@ export default class GroupData extends GroupTemplate {
    */
   async rollSkill(config) {
     if ( !config.skill ) return;
-    const skillConfig = CONFIG.DND5E.skills[config.skill];
+    const skillConfig = CONFIG.BB1E.skills[config.skill];
     const ability = config.ability ?? skillConfig?.ability ?? "";
     const skillLabel = skillConfig?.label ?? "";
-    const abilityLabel = CONFIG.DND5E.abilities[ability]?.label ?? "";
+    const abilityLabel = CONFIG.BB1E.abilities[ability]?.label ?? "";
     await foundry.documents.ChatMessage.implementation.create({
-      flavor: game.i18n.format("DND5E.SkillPromptTitle", { skill: skillLabel, ability: abilityLabel }),
+      flavor: game.i18n.format("BB1E.SkillPromptTitle", { skill: skillLabel, ability: abilityLabel }),
       speaker: ChatMessage.getSpeaker({ actor: this.parent, alias: this.parent.name }),
       system: {
         button: {
           icon: "fa-solid fa-dice-d20",
-          label: game.i18n.localize("DND5E.SkillRoll", { skill: skillLabel, ability: abilityLabel })
+          label: game.i18n.localize("BB1E.SkillRoll", { skill: skillLabel, ability: abilityLabel })
         },
         data: { ...config },
         handler: "skill",
@@ -292,7 +292,7 @@ export default class GroupData extends GroupTemplate {
 
     // Create a rest chat message
     if ( !config.autoRest ) {
-      const restConfig = CONFIG.DND5E.restTypes[config.type];
+      const restConfig = CONFIG.BB1E.restTypes[config.type];
       const messageData = {
         flavor: this.parent.createRestFlavor(config),
         speaker: ChatMessage.getSpeaker({ actor: this.parent, alias: this.parent.name }),
@@ -330,15 +330,15 @@ export default class GroupData extends GroupTemplate {
 
     /**
      * A hook event that fires when the rest process is completed for a group.
-     * @function dnd5e.groupRestCompleted
+     * @function bb1e.groupRestCompleted
      * @memberof hookEvents
      * @param {Actor5e} group                         The group that just completed resting.
      * @param {Map<Actor5e, RestResult|null>} result  Details on the rests completed.
      */
-    Hooks.callAll("dnd5e.groupRestCompleted", this.parent, results);
+    Hooks.callAll("bb1e.groupRestCompleted", this.parent, results);
 
-    if ( config.advanceBastionTurn && game.user.isGM && game.settings.get("dnd5e", "bastionConfiguration").enabled ) {
-      await dnd5e.bastion.advanceAllBastions();
+    if ( config.advanceBastionTurn && game.user.isGM && game.settings.get("bb1e", "bastionConfiguration").enabled ) {
+      await bb1e.bastion.advanceAllBastions();
     }
 
     return false;
@@ -354,7 +354,7 @@ export default class GroupData extends GroupTemplate {
 export class GroupActor extends GroupData {
   constructor(...args) {
     foundry.utils.logCompatibilityWarning("GroupActor is deprecated. Please use GroupData instead.", {
-      since: "DnD5e 5.1", until: "DND5e 5.3"
+      since: "BB1e 5.1", until: "BB5e 5.3"
     });
     super(...args);
   }

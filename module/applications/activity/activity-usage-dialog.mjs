@@ -45,16 +45,16 @@ export default class ActivityUsageDialog extends Dialog5e {
   /** @override */
   static PARTS = {
     scaling: {
-      template: "systems/dnd5e/templates/activity/activity-usage-scaling.hbs"
+      template: "systems/bb1e/templates/activity/activity-usage-scaling.hbs"
     },
     concentration: {
-      template: "systems/dnd5e/templates/activity/activity-usage-concentration.hbs"
+      template: "systems/bb1e/templates/activity/activity-usage-concentration.hbs"
     },
     consumption: {
-      template: "systems/dnd5e/templates/activity/activity-usage-consumption.hbs"
+      template: "systems/bb1e/templates/activity/activity-usage-consumption.hbs"
     },
     creation: {
-      template: "systems/dnd5e/templates/activity/activity-usage-creation.hbs"
+      template: "systems/bb1e/templates/activity/activity-usage-creation.hbs"
     },
     footer: {
       template: "templates/generic/form-footer.hbs"
@@ -154,7 +154,7 @@ export default class ActivityUsageDialog extends Dialog5e {
   /** @inheritDoc */
   async _prepareContext(options) {
     if ( "scaling" in this.config ) {
-      this.#item = this.#item.clone({ "flags.dnd5e.scaling": this.config.scaling }, { keepId: true });
+      this.#item = this.#item.clone({ "flags.bb1e.scaling": this.config.scaling }, { keepId: true });
     }
     return {
       ...await super._prepareContext(options),
@@ -187,42 +187,42 @@ export default class ActivityUsageDialog extends Dialog5e {
    * @protected
    */
   async _prepareConcentrationContext(context, options) {
-    if ( !this.activity.requiresConcentration || game.settings.get("dnd5e", "disableConcentration")
+    if ( !this.activity.requiresConcentration || game.settings.get("bb1e", "disableConcentration")
       || !this._shouldDisplay("concentration") ) return context;
     context.hasConcentration = true;
     context.notes = [];
 
     context.fields = [{
-      field: new BooleanField({ label: game.i18n.localize("DND5E.Concentration") }),
+      field: new BooleanField({ label: game.i18n.localize("BB1E.Concentration") }),
       name: "concentration.begin",
       value: this.config.concentration?.begin,
       input: context.inputs.createCheckboxInput
     }];
     if ( this.config.concentration?.begin ) {
       const existingConcentration = Array.from(this.actor.concentration.effects).map(effect => {
-        const data = effect.getFlag("dnd5e", "item");
+        const data = effect.getFlag("bb1e", "item");
         return {
           value: effect.id,
           label: data?.data?.name ?? this.actor.items.get(data?.id)?.name
-            ?? game.i18n.localize("DND5E.ConcentratingItemless")
+            ?? game.i18n.localize("BB1E.ConcentratingItemless")
         };
       });
       if ( existingConcentration.length ) {
         const optional = existingConcentration.length < (this.actor.system.attributes?.concentration?.limit ?? 0);
         context.fields.push({
           field: new StringField({
-            required: true, label: game.i18n.localize("DND5E.ConcentratingEnd"), blank: optional
+            required: true, label: game.i18n.localize("BB1E.ConcentratingEnd"), blank: optional
           }),
           name: "concentration.end",
           value: this.config.concentration?.end,
           options: optional ? [{ value: "", label: "—" }, ...existingConcentration] : existingConcentration
         });
         context.notes.push({
-          type: "info", message: game.i18n.localize(`DND5E.ConcentratingWarnLimit${optional ? "Optional" : ""}`)
+          type: "info", message: game.i18n.localize(`BB1E.ConcentratingWarnLimit${optional ? "Optional" : ""}`)
         });
       } else if ( !this.actor.system.attributes?.concentration?.limit ) {
         context.notes.push({
-          type: "warn", message: game.i18n.localize("DND5E.ConcentratingWarnLimitZero")
+          type: "warn", message: game.i18n.localize("BB1E.ConcentratingWarnLimitZero")
         });
       }
     }
@@ -252,16 +252,16 @@ export default class ActivityUsageDialog extends Dialog5e {
       const warn = (this.actor.system.resources.legact.value < this.activity.activation.value) && value;
       context.fields.push({
         field: new BooleanField({
-          label: game.i18n.format("DND5E.CONSUMPTION.Type.Action.Prompt", {
-            type: game.i18n.localize("DND5E.LegendaryAction.Label")
+          label: game.i18n.format("BB1E.CONSUMPTION.Type.Action.Prompt", {
+            type: game.i18n.localize("BB1E.LegendaryAction.Label")
           }),
-          hint: game.i18n.format("DND5E.CONSUMPTION.Type.Action.PromptHint", {
+          hint: game.i18n.format("BB1E.CONSUMPTION.Type.Action.PromptHint", {
             available: game.i18n.format(
-              `DND5E.ACTIVATION.Type.Legendary.Counted.${pr.select(this.actor.system.resources.legact.value)}`,
+              `BB1E.ACTIVATION.Type.Legendary.Counted.${pr.select(this.actor.system.resources.legact.value)}`,
               { number: `<strong>${formatNumber(this.actor.system.resources.legact.value)}</strong>` }
             ),
             cost: game.i18n.format(
-              `DND5E.ACTIVATION.Type.Legendary.Counted.${pr.select(this.activity.activation.value)}`,
+              `BB1E.ACTIVATION.Type.Legendary.Counted.${pr.select(this.activity.activation.value)}`,
               { number: `<strong>${formatNumber(this.activity.activation.value)}</strong>` }
             )
           })
@@ -274,7 +274,7 @@ export default class ActivityUsageDialog extends Dialog5e {
 
     if ( this.activity.requiresSpellSlot && this.activity.consumption.spellSlot
       && this._shouldDisplay("consume.spellSlot") && !this.config.cause ) context.fields.push({
-      field: new BooleanField({ label: game.i18n.localize("DND5E.SpellCastConsume") }),
+      field: new BooleanField({ label: game.i18n.localize("BB1E.SpellCastConsume") }),
       input: context.inputs.createCheckboxInput,
       name: "consume.spellSlot",
       value: this.config.consume?.spellSlot
@@ -323,7 +323,7 @@ export default class ActivityUsageDialog extends Dialog5e {
     if ( this.activity.target?.template?.type && this._shouldDisplay("create.measuredTemplate") ) {
       context.hasCreation = true;
       context.template = {
-        field: new BooleanField({ label: game.i18n.localize("DND5E.TARGET.Action.PlaceTemplate") }),
+        field: new BooleanField({ label: game.i18n.localize("BB1E.TARGET.Action.PlaceTemplate") }),
         name: "create.measuredTemplate",
         value: this.config.create?.measuredTemplate
       };
@@ -344,7 +344,7 @@ export default class ActivityUsageDialog extends Dialog5e {
     context.buttons = [{
       action: "use",
       icon: this.options.button.icon ?? `fa-solid fa-${this.activity.isSpell ? "magic" : "fist-raised"}`,
-      label: this.options.button.label ?? `DND5E.AbilityUse${this.activity.isSpell ? "Cast" : "Use"}`,
+      label: this.options.button.label ?? `BB1E.AbilityUse${this.activity.isSpell ? "Cast" : "Use"}`,
       type: "button"
     }];
     return context;
@@ -374,12 +374,12 @@ export default class ActivityUsageDialog extends Dialog5e {
       const max = simplifyBonus(scale.max, rollData);
       const minimumLevel = context.linkedActivity.spell?.level ?? this.item.system.level ?? 1;
       const maximumLevel = scale.allowed ? scale.max ? minimumLevel + max - 1 : Infinity : minimumLevel;
-      const spellSlotOptions = Object.entries(CONFIG.DND5E.spellLevels).map(([level, label]) => {
+      const spellSlotOptions = Object.entries(CONFIG.BB1E.spellLevels).map(([level, label]) => {
         if ( (Number(level) < minimumLevel) || (Number(level) > maximumLevel) ) return null;
         return { value: `spell${level}`, label };
       }).filter(_ => _);
       context.spellSlots = {
-        field: new StringField({ label: game.i18n.localize("DND5E.SpellCastUpcast") }),
+        field: new StringField({ label: game.i18n.localize("BB1E.SpellCastUpcast") }),
         name: "spell.slot",
         value: this.config.spell?.slot,
         options: spellSlotOptions
@@ -390,7 +390,7 @@ export default class ActivityUsageDialog extends Dialog5e {
       const minimumLevel = this.item.system.level ?? 1;
       const maximumLevel = Object.values(this.actor.system.spells)
         .reduce((max, d) => d.max ? Math.max(max, d.level) : max, 0);
-      const spellMethod = CONFIG.DND5E.spellcasting[this.item.system.method];
+      const spellMethod = CONFIG.BB1E.spellcasting[this.item.system.method];
 
       const consumeSlot = (this.config.consume === true) || this.config.consume?.spellSlot;
       let spellSlotValue = this.actor.system.spells[this.config.spell?.slot]?.value || !consumeSlot
@@ -398,9 +398,9 @@ export default class ActivityUsageDialog extends Dialog5e {
       const spellSlotOptions = Object.entries(this.actor.system.spells).map(([value, slot]) => {
         if ( !slot.max || (slot.level < minimumLevel) || (slot.level > maximumLevel) || !slot.type ) return null;
         if ( spellMethod?.exclusive.spells && (this.item.system.method !== slot.type) ) return null;
-        const model = CONFIG.DND5E.spellcasting[slot.type];
+        const model = CONFIG.BB1E.spellcasting[slot.type];
         if ( model?.exclusive.slots && (this.item.system.method !== slot.type) ) return null;
-        const label = game.i18n.format(`DND5E.SpellLevel${slot.type.capitalize()}`, {
+        const label = game.i18n.format(`BB1E.SpellLevel${slot.type.capitalize()}`, {
           level: model?.isSingleLevel ? slot.level : slot.label,
           n: slot.value
         });
@@ -411,14 +411,14 @@ export default class ActivityUsageDialog extends Dialog5e {
       }).filter(_ => _);
 
       context.spellSlots = {
-        field: new StringField({ required: true, blank: false, label: game.i18n.localize("DND5E.SpellCastUpcast") }),
+        field: new StringField({ required: true, blank: false, label: game.i18n.localize("BB1E.SpellCastUpcast") }),
         name: "spell.slot",
         value: spellSlotValue,
         options: spellSlotOptions
       };
 
       if ( !spellSlotOptions.some(o => !o.disabled) ) context.notes.push({
-        type: "warn", message: game.i18n.format("DND5E.SpellCastNoSlotsLeft", {
+        type: "warn", message: game.i18n.format("BB1E.SpellCastNoSlotsLeft", {
           name: this.item.name
         })
       });
@@ -427,7 +427,7 @@ export default class ActivityUsageDialog extends Dialog5e {
     else if ( scale.allowed && (this.config.scaling !== false) ) {
       const max = scale.max ? simplifyBonus(scale.max, rollData) : Infinity;
       if ( max > 1 ) context.scaling = {
-        field: new NumberField({ min: 1, max, label: game.i18n.localize("DND5E.ScalingValue") }),
+        field: new NumberField({ min: 1, max, label: game.i18n.localize("BB1E.ScalingValue") }),
         name: "scalingValue",
         // Config stores the scaling increase, but scaling value (increase + 1) is easier to understand in the UI
         value: Math.clamp((this.config.scaling ?? 0) + 1, 1, max),

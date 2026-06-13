@@ -598,14 +598,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmAcidAbsorption
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmAcidAbsorption
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715480
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -702,7 +702,7 @@ items:
     effects:
       - name: Berserk
         img: icons/magic/movement/abstract-ribbons-red-orange.webp
-        origin: Compendium.dnd-monster-manual.features.Item.mmBerserk0000000
+        origin: Compendium.bb-monster-manual.features.Item.mmBerserk0000000
         transfer: true
         _id: 8SBNBxgUqwEyYJcK
         type: base
@@ -731,7 +731,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -740,19 +740,19 @@ items:
         _key: >-
           !actors.items.effects!mmClayGolem00000.mmBerserk0000000.8SBNBxgUqwEyYJcK
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmBerserk0000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmBerserk0000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715480
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -796,14 +796,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmImmutableForm0
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmImmutableForm0
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715480
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -847,14 +847,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmMagicResistanc
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmMagicResistanc
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715480
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -932,19 +932,19 @@ items:
     img: icons/skills/melee/strike-weapons-orange.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmMultiattack000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmMultiattack000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715480
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1093,19 +1093,19 @@ items:
     img: icons/magic/sonic/explosion-impact-shock-wave.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmSlam0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmSlam0000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715480
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1168,7 +1168,7 @@ items:
             name: ''
             formula: ''
           name: Expend Use
-          img: systems/dnd5e/icons/svg/monster.svg
+          img: systems/bb1e/icons/svg/monster.svg
       uses:
         spent: 0
         recovery:
@@ -1200,19 +1200,19 @@ items:
     img: icons/skills/movement/figure-running-gray.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmHasten00000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmHasten00000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715480
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1221,16 +1221,16 @@ items:
 effects: []
 folder: TYL2OiqdnUspYV8R
 flags:
-  dnd5e:
+  bb1e:
     showTokenPortrait: false
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1745415490996
   modifiedTime: 1745712715509
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

@@ -17,8 +17,8 @@ export default class GroupTemplate extends ActorDataModel.mixin(CurrencyTemplate
   static defineSchema() {
     return this.mergeSchema(super.defineSchema(), {
       description: new SchemaField({
-        full: new HTMLField({ label: "DND5E.Description" }),
-        summary: new HTMLField({ label: "DND5E.DescriptionSummary" })
+        full: new HTMLField({ label: "BB1E.Description" }),
+        summary: new HTMLField({ label: "BB1E.DescriptionSummary" })
       })
     });
   }

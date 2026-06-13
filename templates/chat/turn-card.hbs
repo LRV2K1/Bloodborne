@@ -2,12 +2,12 @@
     {{#if actor}}
 
     {{!-- Deltas --}}
-    {{#if deltas.length}}{{> "dnd5e.card-deltas" }}{{/if}}
+    {{#if deltas.length}}{{> "bb1e.card-deltas" }}{{/if}}
 
     {{!-- Actions --}}
-    {{#if activities.length}}{{> "dnd5e.card-activities" }}{{/if}}
+    {{#if activities.length}}{{> "bb1e.card-activities" }}{{/if}}
 
     {{else}}
-    <p>{{ localize "DND5E.CHATMESSAGE.TURN.NoCombatant" }}</p>
+    <p>{{ localize "BB1E.CHATMESSAGE.TURN.NoCombatant" }}</p>
     {{/if}}
 </div>

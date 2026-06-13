@@ -594,14 +594,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmAmorphous00000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmAmorphous00000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712714418
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -685,7 +685,7 @@ items:
           to the [[lookup @name lowercase]] and coming into contact with it. The
           weapon is destroyed if the penalty reaches −5. The penalty can be
           removed by casting the
-          <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{Mending}</em>
+          <em>@UUID[Compendium.bb1e.spells24.Item.phbsplMending000]{Mending}</em>
           spell on the weapon.</p><p class="feature">In 1 minute, the [[lookup
           @name lowercase]] can eat through 2 feet of nonmagical wood or
           metal.</p><section id="secret-NtgKYdQoCuiAaxOa"
@@ -748,7 +748,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -757,19 +757,19 @@ items:
         _key: >-
           !actors.items.effects!mmBlackPudding00.mmCorrosiveForm0.caD7IB1k2XLnkUDS
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmCorrosiveForm0
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmCorrosiveForm0
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712714418
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -814,14 +814,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmSpiderClimb000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmSpiderClimb000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712714418
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -897,7 +897,7 @@ items:
             - count: '2'
               name: Black Pudding
               _id: tqwi23UTxK7RtlbZ
-              uuid: Compendium.dnd5e.actors24.Actor.mmBlackPudding00
+              uuid: Compendium.bb1e.actors24.Actor.mmBlackPudding00
               level:
                 min: null
                 max: null
@@ -941,19 +941,19 @@ items:
     img: icons/creatures/slimes/slime-movement-pseudopod-green.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmSplit000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmSplit000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712714418
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1030,7 +1030,7 @@ items:
           Nonmagical armor worn by the target takes a -1 penalty to the AC it
           offers. The armor is destroyed if the penalty reduces its AC to 10.
           The penalty can be removed by casting the
-          <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{Mending}</em>
+          <em>@UUID[Compendium.bb1e.spells24.Item.phbsplMending000]{Mending}</em>
           spell on the armor.</p>
         chat: ''
       identifier: dissolving-pseudopod
@@ -1097,7 +1097,7 @@ items:
     effects:
       - name: 'Damaged: -1 AC'
         img: icons/creatures/slimes/slime-movement-dripping-purple.webp
-        origin: Compendium.dnd-monster-manual.features.Item.mmDissolvingPseu
+        origin: Compendium.bb-monster-manual.features.Item.mmDissolvingPseu
         _id: qYzNNpsYbmdB2cg6
         type: base
         system: {}
@@ -1137,7 +1137,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1146,19 +1146,19 @@ items:
         _key: >-
           !actors.items.effects!mmBlackPudding00.mmDissolvingPseu.qYzNNpsYbmdB2cg6
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmDissolvingPseu
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmDissolvingPseu
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712714418
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1170,11 +1170,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1745416058088
   modifiedTime: 1745712714450
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

@@ -406,9 +406,9 @@ system:
   details:
     biography:
       value: >-
-        <h1>Zombies</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.2xCqDBEM46bLXD4q
+        <h1>Zombies</h1><p>@Embed[Compendium.bb1e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.2xCqDBEM46bLXD4q
         caption=false cite=false classes="no-embed
-        mm"]</p><h2>Zombie</h2><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.WuSY8kEg0E7DusN5
+        mm"]</p><h2>Zombie</h2><p>@Embed[Compendium.bb1e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.WuSY8kEg0E7DusN5
         caption=false cite=false classes="no-embed mm free-rules-embed"]</p>
       public: ''
     alignment: Neutral Evil
@@ -485,7 +485,7 @@ prototypeToken:
   width: 1
   height: 1
   texture:
-    src: modules/dnd-monster-manual/assets/tokens/zombie-*.webp
+    src: modules/bb-monster-manual/assets/tokens/zombie-*.webp
     anchorX: 0.5
     anchorY: 0.5
     offsetX: 0
@@ -599,14 +599,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmUndeadFortitud
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmUndeadFortitud
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737051034154
       modifiedTime: 1745712731366
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -732,14 +732,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmSlam0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmSlam0000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737051036454
       modifiedTime: 1745712731366
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -748,16 +748,16 @@ items:
 effects: []
 folder: fSNeRtZ6WOSjk4f8
 flags:
-  dnd5e:
+  bb1e:
     showTokenPortrait: false
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1732598129404
   modifiedTime: 1745712731392
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

@@ -586,14 +586,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmLightSensitivi
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmLightSensitivi
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715539
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -671,19 +671,19 @@ items:
     img: icons/skills/melee/strike-weapons-orange.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmMultiattack000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmMultiattack000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715539
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -873,7 +873,7 @@ items:
     effects:
       - name: 'Attached: Blinded'
         img: icons/magic/control/orb-web-hold.webp
-        origin: Compendium.dnd-monster-manual.features.Item.mmAttach00000000
+        origin: Compendium.bb-monster-manual.features.Item.mmAttach00000000
         transfer: false
         _id: m1rBdxxAM8FGk5gI
         type: base
@@ -900,7 +900,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -909,19 +909,19 @@ items:
         _key: >-
           !actors.items.effects!mmCloaker0000000.mmAttach00000000.m1rBdxxAM8FGk5gI
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmAttach00000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmAttach00000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715539
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1047,14 +1047,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmTail0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmTail0000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715539
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1117,7 +1117,7 @@ items:
               - somatic
               - material
             spellbook: true
-            uuid: Compendium.dnd5e.spells24.Item.phbsplMirrorImag
+            uuid: Compendium.bb1e.spells24.Item.phbsplMirrorImag
             ability: wis
           name: ''
       uses:
@@ -1129,7 +1129,7 @@ items:
       description:
         value: >-
           <p class="feature">The [[lookup @name lowercase]] casts the
-          <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMirrorImag]{Mirror
+          <em>@UUID[Compendium.bb1e.spells24.Item.phbsplMirrorImag]{Mirror
           Image}</em> spell, requiring no spell components and using Wisdom as
           the spellcasting ability. The spell ends early if the [[lookup @name
           lowercase]] starts or ends its turn in Bright Light.</p>
@@ -1153,19 +1153,19 @@ items:
     img: icons/magic/defensive/illusion-evasion-echo-purple.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmPhantasms00000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmPhantasms00000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715539
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1180,7 +1180,7 @@ items:
           shifting position so it's impossible to track which image is
           real.</p><p>Each time a creature hits you with an attack roll during
           the spell's duration, roll a [[/r
-          (@flags.dnd-players-handbook.mirrorImages)d6kh1cs&gt;2#Duplicate
+          (@flags.bb-players-handbook.mirrorImages)d6kh1cs&gt;2#Duplicate
           destroyed]]{d6 for each} of your remaining duplicates. If any of the
           d6s rolls a 3 or higher, one of the duplicates is hit instead of you,
           and the duplicate is destroyed. The duplicates otherwise ignore all
@@ -1228,8 +1228,8 @@ items:
         mode: prepared
         prepared: false
       activities:
-        dnd5eactivity000:
-          _id: dnd5eactivity000
+        bb1eactivity000:
+          _id: bb1eactivity000
           type: utility
           activation:
             type: action
@@ -1262,7 +1262,7 @@ items:
               choice: false
             override: false
           roll:
-            formula: (@flags.dnd-players-handbook.mirrorImages)d6kh
+            formula: (@flags.bb-players-handbook.mirrorImages)d6kh
             name: ''
             prompt: false
             visible: false
@@ -1275,7 +1275,7 @@ items:
     img: icons/magic/defensive/illusion-evasion-echo-purple.webp
     effects:
       - name: Duplicate A
-        origin: Compendium.dnd5e.spells24.Item.phbsplMirrorImag
+        origin: Compendium.bb1e.spells24.Item.phbsplMirrorImag
         duration:
           rounds: null
           startTime: null
@@ -1291,7 +1291,7 @@ items:
         type: base
         system: {}
         changes:
-          - key: flags.dnd-players-handbook.mirrorImages
+          - key: flags.bb-players-handbook.mirrorImages
             mode: 2
             value: '1'
             priority: null
@@ -1304,7 +1304,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1313,7 +1313,7 @@ items:
         _key: >-
           !actors.items.effects!mmCloaker0000000.jluXgJ7dG39ONk0R.VUqQIaiZoIzxUdf1
       - name: Duplicate B
-        origin: Compendium.dnd5e.spells24.Item.phbsplMirrorImag
+        origin: Compendium.bb1e.spells24.Item.phbsplMirrorImag
         duration:
           rounds: null
           startTime: null
@@ -1329,7 +1329,7 @@ items:
         type: base
         system: {}
         changes:
-          - key: flags.dnd-players-handbook.mirrorImages
+          - key: flags.bb-players-handbook.mirrorImages
             mode: 2
             value: '1'
             priority: null
@@ -1342,7 +1342,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1351,7 +1351,7 @@ items:
         _key: >-
           !actors.items.effects!mmCloaker0000000.jluXgJ7dG39ONk0R.XcTQl9DhT9lC3bxI
       - name: Duplicate C
-        origin: Compendium.dnd5e.spells24.Item.phbsplMirrorImag
+        origin: Compendium.bb1e.spells24.Item.phbsplMirrorImag
         duration:
           rounds: null
           startTime: null
@@ -1367,7 +1367,7 @@ items:
         type: base
         system: {}
         changes:
-          - key: flags.dnd-players-handbook.mirrorImages
+          - key: flags.bb-players-handbook.mirrorImages
             mode: 2
             value: '1'
             priority: null
@@ -1380,7 +1380,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1388,12 +1388,12 @@ items:
           exportSource: null
         _key: >-
           !actors.items.effects!mmCloaker0000000.jluXgJ7dG39ONk0R.uMsGEsbEZ2hckOKW
-      - _id: dnd5espellchange
+      - _id: bb1espellchange
         type: enchantment
         name: Spell Changes
-        img: systems/dnd5e/icons/svg/activity/cast.svg
+        img: systems/bb1e/icons/svg/activity/cast.svg
         origin: >-
-          Compendium.dnd5e.actors24.Actor.mmCloaker0000000.Item.mmPhantasms00000.Activity.4GBMAwbnCOrMQ4Gf
+          Compendium.bb1e.actors24.Actor.mmCloaker0000000.Item.mmPhantasms00000.Activity.4GBMAwbnCOrMQ4Gf
         changes:
           - key: system.activation
             mode: 5
@@ -1435,30 +1435,30 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
           exportSource: null
         _key: >-
-          !actors.items.effects!mmCloaker0000000.jluXgJ7dG39ONk0R.dnd5espellchange
+          !actors.items.effects!mmCloaker0000000.jluXgJ7dG39ONk0R.bb1espellchange
     folder: 3SjcO2acsFnWegp4
     sort: 5700000
     ownership:
       default: 0
     flags:
-      dnd5e:
+      bb1e:
         cachedFor: .Item.mmPhantasms00000.Activity.4GBMAwbnCOrMQ4Gf
     _stats:
-      compendiumSource: Compendium.dnd5e.spells24.Item.phbsplMirrorImag
+      compendiumSource: Compendium.bb1e.spells24.Item.phbsplMirrorImag
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715539
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _id: jluXgJ7dG39ONk0R
     _key: '!actors.items!mmCloaker0000000.jluXgJ7dG39ONk0R'
@@ -1563,7 +1563,7 @@ items:
     img: icons/magic/control/fear-fright-white.webp
     effects:
       - name: Frightened
-        img: systems/dnd5e/icons/svg/statuses/frightened.svg
+        img: systems/bb1e/icons/svg/statuses/frightened.svg
         origin: Item.mmMoan0000000000
         _id: ozk8flGDR2kAITEI
         type: base
@@ -1591,7 +1591,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1600,19 +1600,19 @@ items:
         _key: >-
           !actors.items.effects!mmCloaker0000000.mmMoan0000000000.ozk8flGDR2kAITEI
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmMoan0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmMoan0000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715539
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1624,11 +1624,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1745415408481
   modifiedTime: 1745712715569
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

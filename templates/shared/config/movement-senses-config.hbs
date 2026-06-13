@@ -19,14 +19,14 @@
         {{#if fields.units}}
         {{ formField fields.units value=data.units options=unitsOptions localize=true blank=unitsOptions.blank }}
         {{/if}}
-        {{> "dnd5e.fieldlist" extras }}
+        {{> "bb1e.fieldlist" extras }}
     </fieldset>
     {{#if fields.special}}
     <fieldset class="card">
-        <legend>{{ localize "DND5E.Special" }}</legend>
+        <legend>{{ localize "BB1E.Special" }}</legend>
         <div class="form-group">
             {{ formInput fields.special value=data.special }}
-            <p class="hint">{{ localize "DND5E.SpecialHint" }}</p>
+            <p class="hint">{{ localize "BB1E.SpecialHint" }}</p>
         </div>
     </fieldset>
     {{/if}}

@@ -596,14 +596,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmBound000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmBound000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712726880
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -698,19 +698,19 @@ items:
     img: icons/skills/wounds/injury-stitched-flesh-red.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmRegeneration00
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmRegeneration00
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712726880
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -762,14 +762,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmSpellStoring00
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmSpellStoring00
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712726880
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -847,19 +847,19 @@ items:
     img: icons/skills/melee/strike-weapons-orange.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmMultiattack000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmMultiattack000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712726880
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1007,19 +1007,19 @@ items:
     img: icons/skills/melee/unarmed-punch-fist.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmFist0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmFist0000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712726880
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1081,7 +1081,7 @@ items:
             name: ''
             formula: ''
           name: ''
-          img: systems/dnd5e/icons/svg/monster.svg
+          img: systems/bb1e/icons/svg/monster.svg
       uses:
         spent: 0
         recovery: []
@@ -1156,7 +1156,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1165,19 +1165,19 @@ items:
         _key: >-
           !actors.items.effects!mmShieldGuardian.mmProtection0000.4neflArm7JowxOTM
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmProtection0000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmProtection0000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712726880
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1189,11 +1189,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1745415490996
   modifiedTime: 1745712726917
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

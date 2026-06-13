@@ -9,7 +9,7 @@ system:
       floating in it.</em></p>
 
       <p>When you drink this potion, you gain the effect of the
-      @UUID[Compendium.dnd5e.spells.Item.ppWAAEul0QHtm4er]{Detect Thoughts}
+      @UUID[Compendium.bb1e.spells.Item.ppWAAEul0QHtm4er]{Detect Thoughts}
       spell (save DC 13). </p>
     chat: ''
   source:
@@ -54,8 +54,8 @@ system:
     - mgc
   magicalBonus: null
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: save
       activation:
         type: action
@@ -126,10 +126,10 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.345'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1725037129606
   modifiedTime: 1750697344647
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!Ct9LR9Ft1FG4a6Y1'

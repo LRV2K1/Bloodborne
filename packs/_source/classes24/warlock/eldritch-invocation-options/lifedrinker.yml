@@ -6,7 +6,7 @@ system:
   description:
     value: >-
       <blockquote><p>Prerequisite: Level 9+ Warlock,
-      @UUID[Compendium.dnd5e.classes24.Item.phbinvPactBlade0]{Pact of the Blade}
+      @UUID[Compendium.bb1e.classes24.Item.phbinvPactBlade0]{Pact of the Blade}
       Invocation</p></blockquote><p>Once per turn when you hit a creature with
       your pact weapon, you can deal an extra 1d6 Necrotic, Psychic, or Radiant
       damage (your choice) to the creature, and you can expend one of your Hit
@@ -219,18 +219,18 @@ system:
 effects: []
 folder: BjeMHiqnKNWkWhox
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1735866281378
   modifiedTime: 1752706873052
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

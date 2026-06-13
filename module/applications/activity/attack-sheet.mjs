@@ -16,20 +16,20 @@ export default class AttackSheet extends ActivitySheet {
   static PARTS = {
     ...super.PARTS,
     identity: {
-      template: "systems/dnd5e/templates/activity/attack-identity.hbs",
+      template: "systems/bb1e/templates/activity/attack-identity.hbs",
       templates: [
         ...super.PARTS.identity.templates,
-        "systems/dnd5e/templates/activity/parts/attack-identity.hbs"
+        "systems/bb1e/templates/activity/parts/attack-identity.hbs"
       ]
     },
     effect: {
-      template: "systems/dnd5e/templates/activity/attack-effect.hbs",
+      template: "systems/bb1e/templates/activity/attack-effect.hbs",
       templates: [
         ...super.PARTS.effect.templates,
-        "systems/dnd5e/templates/activity/parts/attack-damage.hbs",
-        "systems/dnd5e/templates/activity/parts/attack-details.hbs",
-        "systems/dnd5e/templates/activity/parts/damage-part.hbs",
-        "systems/dnd5e/templates/activity/parts/damage-parts.hbs"
+        "systems/bb1e/templates/activity/parts/attack-damage.hbs",
+        "systems/bb1e/templates/activity/parts/attack-details.hbs",
+        "systems/bb1e/templates/activity/parts/damage-part.hbs",
+        "systems/bb1e/templates/activity/parts/damage-parts.hbs"
       ]
     }
   };
@@ -45,21 +45,21 @@ export default class AttackSheet extends ActivitySheet {
     const availableAbilities = this.activity.availableAbilities;
     context.abilityOptions = [
       {
-        value: "", label: game.i18n.format("DND5E.DefaultSpecific", {
+        value: "", label: game.i18n.format("BB1E.DefaultSpecific", {
           default: this.activity.attack.type.classification === "spell"
-            ? game.i18n.localize("DND5E.Spellcasting").toLowerCase()
+            ? game.i18n.localize("BB1E.Spellcasting").toLowerCase()
             : availableAbilities.size
               ? game.i18n.getListFormatter({ style: "short", type: "disjunction" }).format(
-                Array.from(availableAbilities).map(a => CONFIG.DND5E.abilities[a].label.toLowerCase())
+                Array.from(availableAbilities).map(a => CONFIG.BB1E.abilities[a].label.toLowerCase())
               )
-              : game.i18n.localize("DND5E.None").toLowerCase()
+              : game.i18n.localize("BB1E.None").toLowerCase()
         })
       },
       { rule: true },
-      { value: "none", label: game.i18n.localize("DND5E.None") },
-      { value: "spellcasting", label: game.i18n.localize("DND5E.Spellcasting") },
-      ...Object.entries(CONFIG.DND5E.abilities).map(([value, config]) => ({
-        value, label: config.label, group: game.i18n.localize("DND5E.Abilities")
+      { value: "none", label: game.i18n.localize("BB1E.None") },
+      { value: "spellcasting", label: game.i18n.localize("BB1E.Spellcasting") },
+      ...Object.entries(CONFIG.BB1E.abilities).map(([value, config]) => ({
+        value, label: config.label, group: game.i18n.localize("BB1E.Abilities")
       }))
     ];
 
@@ -74,23 +74,23 @@ export default class AttackSheet extends ActivitySheet {
   async _prepareIdentityContext(context) {
     context = await super._prepareIdentityContext(context);
 
-    context.attackTypeOptions = Object.entries(CONFIG.DND5E.attackTypes)
+    context.attackTypeOptions = Object.entries(CONFIG.BB1E.attackTypes)
       .map(([value, config]) => ({ value, label: config.label }));
     if ( this.item.system.validAttackTypes?.size ) context.attackTypeOptions.unshift({
       value: "",
-      label: game.i18n.format("DND5E.DefaultSpecific", {
+      label: game.i18n.format("BB1E.DefaultSpecific", {
         default: game.i18n.getListFormatter({ type: "disjunction" }).format(
-          Array.from(this.item.system.validAttackTypes).map(t => CONFIG.DND5E.attackTypes[t].label.toLowerCase())
+          Array.from(this.item.system.validAttackTypes).map(t => CONFIG.BB1E.attackTypes[t].label.toLowerCase())
         )
       })
     });
 
-    context.attackClassificationOptions = Object.entries(CONFIG.DND5E.attackClassifications)
+    context.attackClassificationOptions = Object.entries(CONFIG.BB1E.attackClassifications)
       .map(([value, config]) => ({ value, label: config.label }));
     if ( this.item.system.attackClassification ) context.attackClassificationOptions.unshift({
       value: "",
-      label: game.i18n.format("DND5E.DefaultSpecific", {
-        default: CONFIG.DND5E.attackClassifications[this.item.system.attackClassification].label.toLowerCase()
+      label: game.i18n.format("BB1E.DefaultSpecific", {
+        default: CONFIG.BB1E.attackClassifications[this.item.system.attackClassification].label.toLowerCase()
       })
     });
 

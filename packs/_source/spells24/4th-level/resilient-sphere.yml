@@ -14,7 +14,7 @@ system:
       take an action to push against the sphere's walls and thus roll the sphere
       at up to half the creature's Speed. Similarly, the globe can be picked up
       and moved by other creatures.</p><p>A
-      <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDisintegra]{Disintegrate}</em>
+      <em>@UUID[Compendium.bb1e.spells24.Item.phbsplDisintegra]{Disintegrate}</em>
       spell targeting the globe destroys it without harming anything inside.</p>
     chat: ''
   source:
@@ -118,7 +118,7 @@ img: icons/commodities/gems/pearl-swirl-teal.webp
 effects:
   - name: Enclosed in Sphere
     img: icons/commodities/gems/gem-amber-insect-orange.webp
-    origin: Compendium.dnd5e.spells24.Item.phbsplOtilukesRe
+    origin: Compendium.bb1e.spells24.Item.phbsplOtilukesRe
     transfer: false
     _id: U5UciD171a5jcc7s
     type: base
@@ -144,11 +144,11 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: 1724788188926
       modifiedTime: 1724788504987
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!items.effects!phbsplOtilukesRe.U5UciD171a5jcc7s'
 folder: qi3IbnEwap7mRw4b
@@ -156,17 +156,17 @@ sort: 3900000
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1724425965288
   modifiedTime: 1753380870931
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!phbsplOtilukesRe'

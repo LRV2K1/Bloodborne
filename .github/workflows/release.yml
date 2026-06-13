@@ -95,7 +95,7 @@ jobs:
     - name: Build All
       run: |
         npm run build
-        mv --force dnd5e-compiled.mjs dnd5e.mjs
+        mv --force bb1e-compiled.mjs bb1e.mjs
 
 
     - name: Load Manifest

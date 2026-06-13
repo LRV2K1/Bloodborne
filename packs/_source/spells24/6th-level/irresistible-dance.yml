@@ -115,8 +115,8 @@ type: spell
 img: icons/magic/control/voodoo-doll-pain-damage-green.webp
 effects:
   - name: Irresistible Dance
-    img: systems/dnd5e/icons/svg/statuses/charmed.svg
-    origin: Compendium.dnd5e.spells24.Item.phbsplOttosIrres
+    img: systems/bb1e/icons/svg/statuses/charmed.svg
+    origin: Compendium.bb1e.spells24.Item.phbsplOttosIrres
     transfer: false
     _id: MpToumiJ2o3S16K7
     type: base
@@ -147,16 +147,16 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: 1724789517489
       modifiedTime: 1724789668232
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!items.effects!phbsplOttosIrres.MpToumiJ2o3S16K7'
   - name: Short Dance
     img: icons/magic/time/clock-analog-gray.webp
-    origin: Compendium.dnd5e.spells24.Item.phbsplOttosIrres
+    origin: Compendium.bb1e.spells24.Item.phbsplOttosIrres
     transfer: false
     _id: UhFtBDEZEDpVgz9G
     type: base
@@ -182,11 +182,11 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: 1724789679356
       modifiedTime: 1724789813441
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!items.effects!phbsplOttosIrres.UhFtBDEZEDpVgz9G'
 folder: 8WmlLARx1Df3Ii9v
@@ -194,17 +194,17 @@ sort: 112500
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1724425965394
   modifiedTime: 1753380719688
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!phbsplOttosIrres'

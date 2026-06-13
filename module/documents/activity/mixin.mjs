@@ -38,11 +38,11 @@ export default function ActivityMixin(Base) {
      */
     static metadata = Object.freeze({
       name: "Activity",
-      label: "DOCUMENT.DND5E.Activity",
+      label: "DOCUMENT.BB1E.Activity",
       sheetClass: ActivitySheet,
       usage: {
         actions: {},
-        chatCard: "systems/dnd5e/templates/chat/activity-card.hbs",
+        chatCard: "systems/bb1e/templates/chat/activity-card.hbs",
         dialog: ActivityUsageDialog
       }
     });
@@ -56,12 +56,12 @@ export default function ActivityMixin(Base) {
       foundry.helpers.Localization.localizeDataModel(this);
       const fields = this.schema.fields;
       if ( fields.damage?.fields.parts ) {
-        localizeSchema(fields.damage.fields.parts.element, ["DND5E.DAMAGE.FIELDS.damage.parts"]);
+        localizeSchema(fields.damage.fields.parts.element, ["BB1E.DAMAGE.FIELDS.damage.parts"]);
       }
       if ( fields.consumption ) {
-        localizeSchema(fields.consumption.fields.targets.element, ["DND5E.CONSUMPTION.FIELDS.consumption.targets"]);
+        localizeSchema(fields.consumption.fields.targets.element, ["BB1E.CONSUMPTION.FIELDS.consumption.targets"]);
       }
-      if ( fields.uses ) localizeSchema(fields.uses.fields.recovery.element, ["DND5E.USES.FIELDS.uses.recovery"]);
+      if ( fields.uses ) localizeSchema(fields.uses.fields.recovery.element, ["BB1E.USES.FIELDS.uses.recovery"]);
     }
 
     /* -------------------------------------------- */
@@ -86,7 +86,7 @@ export default function ActivityMixin(Base) {
      * @type {boolean}
      */
     get canUse() {
-      return !this.item.getFlag("dnd5e", "riders.activity")?.includes(this.id);
+      return !this.item.getFlag("bb1e", "riders.activity")?.includes(this.id);
     }
 
     /* -------------------------------------------- */
@@ -96,7 +96,7 @@ export default function ActivityMixin(Base) {
      * @type {string}
      */
     get damageFlavor() {
-      return game.i18n.localize("DND5E.DamageRoll");
+      return game.i18n.localize("BB1E.DamageRoll");
     }
 
     /* -------------------------------------------- */
@@ -130,7 +130,7 @@ export default function ActivityMixin(Base) {
      * @type {Set<string>}
      */
     get validConsumptionTypes() {
-      const types = new Set(Object.keys(CONFIG.DND5E.activityConsumptionTypes));
+      const types = new Set(Object.keys(CONFIG.BB1E.activityConsumptionTypes));
       if ( this.isSpell ) types.delete("spellSlots");
       return types;
     }
@@ -208,11 +208,11 @@ export default function ActivityMixin(Base) {
     async use(usage={}, dialog={}, message={}) {
       if ( !this.item.isEmbedded || this.item.pack ) return;
       if ( !this.item.isOwner ) {
-        ui.notifications.error("DND5E.DocumentUseWarn", { localize: true });
+        ui.notifications.error("BB1E.DocumentUseWarn", { localize: true });
         return;
       }
       if ( !this.canUse ) {
-        ui.notifications.error("DND5E.ACTIVITY.Warning.UsageNotAllowed", { localize: true });
+        ui.notifications.error("BB1E.ACTIVITY.Warning.UsageNotAllowed", { localize: true });
         return;
       }
 
@@ -231,7 +231,7 @@ export default function ActivityMixin(Base) {
         create: true,
         data: {
           flags: {
-            dnd5e: {
+            bb1e: {
               ...this.messageFlags,
               messageType: "usage",
               use: {
@@ -245,7 +245,7 @@ export default function ActivityMixin(Base) {
 
       /**
        * A hook event that fires before an activity usage is configured.
-       * @function dnd5e.preUseActivity
+       * @function bb1e.preUseActivity
        * @memberof hookEvents
        * @param {Activity} activity                           Activity being used.
        * @param {ActivityUseConfiguration} usageConfig        Configuration info for the activation.
@@ -253,7 +253,7 @@ export default function ActivityMixin(Base) {
        * @param {ActivityMessageConfiguration} messageConfig  Configuration info for the created chat message.
        * @returns {boolean}  Explicitly return `false` to prevent activity from being used.
        */
-      if ( Hooks.call("dnd5e.preUseActivity", activity, usageConfig, dialogConfig, messageConfig) === false ) return;
+      if ( Hooks.call("bb1e.preUseActivity", activity, usageConfig, dialogConfig, messageConfig) === false ) return;
 
       // Display configuration window if necessary
       if ( dialogConfig.configure && activity._requiresConfigurationDialog(usageConfig) ) {
@@ -275,11 +275,11 @@ export default function ActivityMixin(Base) {
 
       // Create concentration effect & end previous effects
       if ( usageConfig.concentration?.begin ) {
-        const effect = await item.actor.beginConcentrating(activity, { "flags.dnd5e.scaling": usageConfig.scaling });
+        const effect = await item.actor.beginConcentrating(activity, { "flags.bb1e.scaling": usageConfig.scaling });
         if ( effect ) {
           results.effects ??= [];
           results.effects.push(effect);
-          foundry.utils.setProperty(messageConfig.data, "flags.dnd5e.use.concentrationId", effect.id);
+          foundry.utils.setProperty(messageConfig.data, "flags.bb1e.use.concentrationId", effect.id);
         }
         if ( usageConfig.concentration?.end ) {
           const deleted = await item.actor.endConcentration(usageConfig.concentration.end);
@@ -296,14 +296,14 @@ export default function ActivityMixin(Base) {
 
       /**
        * A hook event that fires when an activity is activated.
-       * @function dnd5e.postUseActivity
+       * @function bb1e.postUseActivity
        * @memberof hookEvents
        * @param {Activity} activity                     Activity being activated.
        * @param {ActivityUseConfiguration} usageConfig  Configuration data for the activation.
        * @param {ActivityUsageResults} results          Final details on the activation.
        * @returns {boolean}  Explicitly return `false` to prevent any subsequent actions from being triggered.
        */
-      if ( Hooks.call("dnd5e.postUseActivity", activity, usageConfig, results) === false ) return results;
+      if ( Hooks.call("bb1e.postUseActivity", activity, usageConfig, results) === false ) return results;
 
       // Trigger any primary action provided by this activity
       if ( usageConfig.subsequentActions !== false ) {
@@ -324,14 +324,14 @@ export default function ActivityMixin(Base) {
     async consume(usageConfig, messageConfig) {
       /**
        * A hook event that fires before an item's resource consumption is calculated.
-       * @function dnd5e.preActivityConsumption
+       * @function bb1e.preActivityConsumption
        * @memberof hookEvents
        * @param {Activity} activity                           Activity being activated.
        * @param {ActivityUseConfiguration} usageConfig        Configuration data for the activation.
        * @param {ActivityMessageConfiguration} messageConfig  Configuration info for the created chat message.
        * @returns {boolean}  Explicitly return `false` to prevent activity from being activated.
        */
-      if ( Hooks.call("dnd5e.preActivityConsumption", this, usageConfig, messageConfig) === false ) return false;
+      if ( Hooks.call("bb1e.preActivityConsumption", this, usageConfig, messageConfig) === false ) return false;
 
       const updates = await this._prepareUsageUpdates(usageConfig);
       if ( !updates ) return false;
@@ -339,7 +339,7 @@ export default function ActivityMixin(Base) {
       /**
        * A hook event that fires after an item's resource consumption is calculated, but before any updates are
        * performed.
-       * @function dnd5e.activityConsumption
+       * @function bb1e.activityConsumption
        * @memberof hookEvents
        * @param {Activity} activity                           Activity being activated.
        * @param {ActivityUseConfiguration} usageConfig        Configuration data for the activation.
@@ -347,19 +347,19 @@ export default function ActivityMixin(Base) {
        * @param {ActivityUsageUpdates} updates                Updates to apply to the actor and other documents.
        * @returns {boolean}  Explicitly return `false` to prevent activity from being activated.
        */
-      if ( Hooks.call("dnd5e.activityConsumption", this, usageConfig, messageConfig, updates) === false ) return false;
+      if ( Hooks.call("bb1e.activityConsumption", this, usageConfig, messageConfig, updates) === false ) return false;
 
       const consumed = await this.#applyUsageUpdates(updates);
       if ( !foundry.utils.isEmpty(consumed) ) {
-        foundry.utils.setProperty(messageConfig, "data.flags.dnd5e.use.consumed", consumed);
+        foundry.utils.setProperty(messageConfig, "data.flags.bb1e.use.consumed", consumed);
       }
       if ( usageConfig.cause?.activity ) {
-        foundry.utils.setProperty(messageConfig, "data.flags.dnd5e.use.cause", usageConfig.cause.activity);
+        foundry.utils.setProperty(messageConfig, "data.flags.bb1e.use.cause", usageConfig.cause.activity);
       }
 
       /**
        * A hook event that fires after an item's resource consumption is calculated and applied.
-       * @function dnd5e.postActivityConsumption
+       * @function bb1e.postActivityConsumption
        * @memberof hookEvents
        * @param {Activity} activity                           Activity being activated.
        * @param {ActivityUseConfiguration} usageConfig        Configuration data for the activation.
@@ -367,7 +367,7 @@ export default function ActivityMixin(Base) {
        * @param {ActivityUsageUpdates} updates                Applied updates to the actor and other documents.
        * @returns {boolean}  Explicitly return `false` to prevent activity from being activated.
        */
-      if ( Hooks.call("dnd5e.postActivityConsumption", this, usageConfig, messageConfig, updates) === false ) return false;
+      if ( Hooks.call("bb1e.postActivityConsumption", this, usageConfig, messageConfig, updates) === false ) return false;
 
       return updates;
     }
@@ -499,7 +499,7 @@ export default function ActivityMixin(Base) {
           || (!linked && hasSpellSlotConsumption);
       }
 
-      const levelingFlag = this.item.getFlag("dnd5e", "spellLevel");
+      const levelingFlag = this.item.getFlag("bb1e", "spellLevel");
       if ( levelingFlag ) {
         // Handle fixed scaling from spell scrolls
         config.scaling = false;
@@ -515,7 +515,7 @@ export default function ActivityMixin(Base) {
 
         if ( this.requiresSpellSlot ) {
           const { level, method } = this.item.system;
-          const model = CONFIG.DND5E.spellcasting[method];
+          const model = CONFIG.BB1E.spellcasting[method];
           config.spell ??= {};
           config.spell.slot ??= linked?.spell?.level
             ? `spell${linked.spell.level}`
@@ -526,13 +526,13 @@ export default function ActivityMixin(Base) {
         config.scaling ??= 0;
       }
 
-      if ( this.requiresConcentration && !game.settings.get("dnd5e", "disableConcentration") ) {
+      if ( this.requiresConcentration && !game.settings.get("bb1e", "disableConcentration") ) {
         config.concentration ??= {};
         config.concentration.begin ??= true;
         const { effects } = this.actor.concentration;
         const limit = this.actor.system.attributes?.concentration?.limit ?? 0;
         if ( limit && (limit <= effects.size) ) config.concentration.end ??= effects.find(e => {
-          const data = e.flags.dnd5e?.item?.data ?? {};
+          const data = e.flags.bb1e?.item?.data ?? {};
           return (data === this.id) || (data._id === this.id);
         })?.id ?? effects.first()?.id ?? null;
       }
@@ -556,22 +556,22 @@ export default function ActivityMixin(Base) {
      * @protected
      */
     async _prepareUsageScaling(usageConfig, messageConfig, item) {
-      const levelingFlag = this.item.getFlag("dnd5e", "spellLevel");
+      const levelingFlag = this.item.getFlag("bb1e", "spellLevel");
       if ( levelingFlag ) {
         usageConfig.scaling = Math.max(0, levelingFlag.value - levelingFlag.base);
       } else if ( this.isSpell ) {
         const level = this.actor.system.spells?.[usageConfig.spell?.slot]?.level;
         if ( level ) {
           usageConfig.scaling = level - item.system.level;
-          foundry.utils.setProperty(messageConfig, "data.flags.dnd5e.use.spellLevel", level);
+          foundry.utils.setProperty(messageConfig, "data.flags.bb1e.use.spellLevel", level);
         }
       }
 
       if ( usageConfig.scaling ) {
-        foundry.utils.setProperty(messageConfig, "data.flags.dnd5e.scaling", usageConfig.scaling);
-        if ( usageConfig.scaling !== item.flags.dnd5e?.scaling ) {
+        foundry.utils.setProperty(messageConfig, "data.flags.bb1e.scaling", usageConfig.scaling);
+        if ( usageConfig.scaling !== item.flags.bb1e?.scaling ) {
           item.actor._embeddedPreparation = true;
-          item.updateSource({ "flags.dnd5e.scaling": usageConfig.scaling });
+          item.updateSource({ "flags.bb1e.scaling": usageConfig.scaling });
           delete item.actor._embeddedPreparation;
           item.prepareFinalAttributes();
         }
@@ -614,11 +614,11 @@ export default function ActivityMixin(Base) {
         const legendary = this.actor.system.resources?.legact;
         if ( legendary && !containsLegendaryConsumption ) {
           let message;
-          if ( legendary.value === 0 ) message = "DND5E.ACTIVATION.Warning.NoActions";
-          else if ( count > legendary.value ) message = "DND5E.ACTIVATION.Warning.NotEnoughActions";
+          if ( legendary.value === 0 ) message = "BB1E.ACTIVATION.Warning.NoActions";
+          else if ( count > legendary.value ) message = "BB1E.ACTIVATION.Warning.NotEnoughActions";
           if ( message ) {
             const err = new ConsumptionError(game.i18n.format(message, {
-              type: game.i18n.localize("DND5E.LegendaryAction.Label"),
+              type: game.i18n.localize("BB1E.LegendaryAction.Label"),
               required: formatNumber(count),
               available: formatNumber(legendary.value)
             }));
@@ -663,7 +663,7 @@ export default function ActivityMixin(Base) {
             updates.rolls.push(...results.rolls);
             // Mark this item for deletion if it is linked to a cast activity that will be deleted
             if ( updates.delete.includes(linkedActivity.item.id)
-              && (this.item.getFlag("dnd5e", "cachedFor") === linkedActivity.relativeUUID) ) {
+              && (this.item.getFlag("bb1e", "cachedFor") === linkedActivity.relativeUUID) ) {
               updates.delete.push(this.item.id);
             }
           } else if ( results?.length ) {
@@ -676,7 +676,7 @@ export default function ActivityMixin(Base) {
       else if ( ((config.consume === true) || config.consume.spellSlot)
         && this.requiresSpellSlot && this.consumption.spellSlot ) {
         const { method } = this.item.system.preparation;
-        const spellcasting = CONFIG.DND5E.spellcasting[method];
+        const spellcasting = CONFIG.BB1E.spellcasting[method];
         const effectiveLevel = this.item.system.level + (config.scaling ?? 0);
         const slot = config.spell?.slot ?? spellcasting?.getSpellSlotKey(effectiveLevel) ?? method;
         const slotData = this.actor.system.spells?.[slot];
@@ -685,7 +685,7 @@ export default function ActivityMixin(Base) {
             const newValue = Math.max(slotData.value - 1, 0);
             foundry.utils.mergeObject(updates.actor, { [`system.spells.${slot}.value`]: newValue });
           } else {
-            const err = new ConsumptionError(game.i18n.format("DND5E.SpellCastNoSlots", {
+            const err = new ConsumptionError(game.i18n.format("BB1E.SpellCastNoSlots", {
               name: this.item.name, level: slotData.label
             }));
             errors.push(err);
@@ -700,13 +700,13 @@ export default function ActivityMixin(Base) {
         if ( config.concentration.end ) {
           const replacedEffect = effects.find(i => i.id === config.concentration.end);
           if ( !replacedEffect ) errors.push(
-            new ConsumptionError(game.i18n.localize("DND5E.ConcentratingMissingItem"))
+            new ConsumptionError(game.i18n.localize("BB1E.ConcentratingMissingItem"))
           );
         }
 
         // Cannot begin more concentrations than the limit
         else if ( effects.size >= this.actor.system.attributes?.concentration?.limit ) errors.push(
-          new ConsumptionError(game.i18n.localize("DND5E.ConcentratingLimited"))
+          new ConsumptionError(game.i18n.localize("BB1E.ConcentratingLimited"))
         );
       }
 
@@ -745,17 +745,17 @@ export default function ActivityMixin(Base) {
       const properties = [...(data.tags ?? []), ...(data.properties ?? [])];
       const supplements = [];
       if ( this.activation.condition ) {
-        supplements.push(`<strong>${game.i18n.localize("DND5E.Trigger")}</strong> ${this.activation.condition}`);
+        supplements.push(`<strong>${game.i18n.localize("BB1E.Trigger")}</strong> ${this.activation.condition}`);
       }
       if ( data.materials?.value ) {
-        supplements.push(`<strong>${game.i18n.localize("DND5E.Materials")}</strong> ${data.materials.value}`);
+        supplements.push(`<strong>${game.i18n.localize("BB1E.Materials")}</strong> ${data.materials.value}`);
       }
       const buttons = this._usageChatButtons(message);
 
       // Include spell level in the subtitle.
       if ( this.item.type === "spell" ) {
-        const spellLevel = foundry.utils.getProperty(message, "data.flags.dnd5e.use.spellLevel");
-        const { spellLevels, spellSchools } = CONFIG.DND5E;
+        const spellLevel = foundry.utils.getProperty(message, "data.flags.bb1e.use.spellLevel");
+        const { spellLevels, spellSchools } = CONFIG.BB1E;
         data.subtitle = [spellLevels[spellLevel], spellSchools[this.item.system.school]?.label].filterJoin(" &bull; ");
       }
 
@@ -805,7 +805,7 @@ export default function ActivityMixin(Base) {
       const buttons = [];
 
       if ( this.target?.template?.type ) buttons.push({
-        label: game.i18n.localize("DND5E.TARGET.Action.PlaceTemplate"),
+        label: game.i18n.localize("BB1E.TARGET.Action.PlaceTemplate"),
         icon: '<i class="fas fa-bullseye" inert></i>',
         dataset: {
           action: "placeTemplate"
@@ -813,13 +813,13 @@ export default function ActivityMixin(Base) {
       });
 
       if ( message.hasConsumption ) buttons.push({
-        label: game.i18n.localize("DND5E.CONSUMPTION.Action.ConsumeResource"),
+        label: game.i18n.localize("BB1E.CONSUMPTION.Action.ConsumeResource"),
         icon: '<i class="fa-solid fa-cubes-stacked" inert></i>',
         dataset: {
           action: "consumeResource"
         }
       }, {
-        label: game.i18n.localize("DND5E.CONSUMPTION.Action.RefundResource"),
+        label: game.i18n.localize("BB1E.CONSUMPTION.Action.RefundResource"),
         icon: '<i class="fa-solid fa-clock-rotate-left"></i>',
         dataset: {
           action: "refundResource"
@@ -838,7 +838,7 @@ export default function ActivityMixin(Base) {
      * @returns {boolean}
      */
     shouldHideChatButton(button, message) {
-      const flag = message.getFlag("dnd5e", "use.consumed");
+      const flag = message.getFlag("bb1e", "use.consumed");
       switch ( button.dataset.action ) {
         case "consumeResource": return !!flag;
         case "refundResource": return !flag;
@@ -868,24 +868,24 @@ export default function ActivityMixin(Base) {
 
       /**
        * A hook event that fires before an activity usage card is created.
-       * @function dnd5e.preCreateUsageMessage
+       * @function bb1e.preCreateUsageMessage
        * @memberof hookEvents
        * @param {Activity} activity                     Activity for which the card will be created.
        * @param {ActivityMessageConfiguration} message  Configuration info for the created message.
        */
-      Hooks.callAll("dnd5e.preCreateUsageMessage", this, messageConfig);
+      Hooks.callAll("bb1e.preCreateUsageMessage", this, messageConfig);
 
       ChatMessage.applyRollMode(messageConfig.data, messageConfig.rollMode);
       const card = messageConfig.create === false ? messageConfig.data : await ChatMessage.create(messageConfig.data);
 
       /**
        * A hook event that fires after an activity usage card is created.
-       * @function dnd5e.postCreateUsageMessage
+       * @function bb1e.postCreateUsageMessage
        * @memberof hookEvents
        * @param {Activity} activity          Activity for which the card was created.
        * @param {ChatMessage5e|object} card  Created card or configuration data if not created.
        */
-      Hooks.callAll("dnd5e.postCreateUsageMessage", this, card);
+      Hooks.callAll("bb1e.postCreateUsageMessage", this, card);
 
       return card;
     }
@@ -948,7 +948,7 @@ export default function ActivityMixin(Base) {
         data: {
           flavor: `${this.item.name} - ${this.damageFlavor}`,
           flags: {
-            dnd5e: {
+            bb1e: {
               ...this.messageFlags,
               messageType: "roll",
               roll: { type: "damage" }
@@ -968,19 +968,19 @@ export default function ActivityMixin(Base) {
       }, {});
       if ( canUpdate && !foundry.utils.isEmpty(lastDamageTypes)
         && (this.actor && this.actor.items.has(this.item.id)) ) {
-        await this.item.setFlag("dnd5e", `last.${this.id}.damageType`, lastDamageTypes);
+        await this.item.setFlag("bb1e", `last.${this.id}.damageType`, lastDamageTypes);
       }
 
       /**
        * A hook event that fires after damage has been rolled.
-       * @function dnd5e.rollDamage
+       * @function bb1e.rollDamage
        * @memberof hookEvents
        * @param {DamageRoll[]} rolls       The resulting rolls.
        * @param {object} [data]
        * @param {Activity} [data.subject]  The activity that performed the roll.
        */
-      Hooks.callAll("dnd5e.rollDamage", rolls, { subject: this });
-      Hooks.callAll("dnd5e.rollDamageV2", rolls, { subject: this });
+      Hooks.callAll("bb1e.rollDamage", rolls, { subject: this });
+      Hooks.callAll("bb1e.rollDamageV2", rolls, { subject: this });
 
       return rolls;
     }
@@ -1013,11 +1013,11 @@ export default function ActivityMixin(Base) {
 
       if ( this.item.isOwner && !compendiumLocked ) {
         entries.push({
-          name: "DND5E.ContextMenuActionEdit",
+          name: "BB1E.ContextMenuActionEdit",
           icon: '<i class="fas fa-pen-to-square fa-fw"></i>',
           callback: () => this.sheet.render({ force: true })
         }, {
-          name: "DND5E.ContextMenuActionDuplicate",
+          name: "BB1E.ContextMenuActionDuplicate",
           icon: '<i class="fas fa-copy fa-fw"></i>',
           callback: () => {
             const createData = this.toObject();
@@ -1025,13 +1025,13 @@ export default function ActivityMixin(Base) {
             this.item.createActivity(createData.type, createData, { renderSheet: false });
           }
         }, {
-          name: "DND5E.ContextMenuActionDelete",
+          name: "BB1E.ContextMenuActionDelete",
           icon: '<i class="fas fa-trash fa-fw"></i>',
           callback: () => this.deleteDialog()
         });
       } else {
         entries.push({
-          name: "DND5E.ContextMenuActionView",
+          name: "BB1E.ContextMenuActionView",
           icon: '<i class="fas fa-eye fa-fw"></i>',
           callback: () => this.sheet.render({ force: true })
         });
@@ -1041,7 +1041,7 @@ export default function ActivityMixin(Base) {
         const uuid = `${this.item.getRelativeUUID(this.actor)}.Activity.${this.id}`;
         const isFavorited = this.actor.system.hasFavorite(uuid);
         entries.push({
-          name: isFavorited ? "DND5E.FavoriteRemove" : "DND5E.Favorite",
+          name: isFavorited ? "BB1E.FavoriteRemove" : "BB1E.Favorite",
           icon: '<i class="fas fa-bookmark fa-fw"></i>',
           condition: () => this.item.isOwner && !compendiumLocked,
           callback: () => {
@@ -1064,8 +1064,8 @@ export default function ActivityMixin(Base) {
      * @param {ChatMessage5e} message  Message associated with the activation.
      */
     async #onChatAction(event, target, message) {
-      const scaling = message.getFlag("dnd5e", "scaling") ?? 0;
-      const item = scaling ? this.item.clone({ "flags.dnd5e.scaling": scaling }, { keepId: true }) : this.item;
+      const scaling = message.getFlag("bb1e", "scaling") ?? 0;
+      const item = scaling ? this.item.clone({ "flags.bb1e.scaling": scaling }, { keepId: true }) : this.item;
       const activity = item.system.activities.get(this.id);
 
       const action = target.dataset.action;
@@ -1111,13 +1111,13 @@ export default function ActivityMixin(Base) {
 
       /**
        * A hook even that fires when the context menu for an Activity is opened.
-       * @function dnd5e.getItemActivityContext
+       * @function bb1e.getItemActivityContext
        * @memberof hookEvents
        * @param {Activity} activity             The Activity.
        * @param {HTMLElement} target            The element that menu was triggered on.
        * @param {ContextMenuEntry[]} menuItems  The context menu entries.
        */
-      Hooks.callAll("dnd5e.getItemActivityContext", activity, target, menuItems);
+      Hooks.callAll("bb1e.getItemActivityContext", activity, target, menuItems);
       ui.context.menuItems = menuItems;
     }
 
@@ -1131,9 +1131,9 @@ export default function ActivityMixin(Base) {
      */
     async #consumeResource(event, target, message) {
       const messageConfig = {};
-      const scaling = message.getFlag("dnd5e", "scaling");
+      const scaling = message.getFlag("bb1e", "scaling");
       const usageConfig = { consume: true, event, scaling };
-      const linkedActivity = this.getLinkedActivity(message.getFlag("dnd5e", "use.cause"));
+      const linkedActivity = this.getLinkedActivity(message.getFlag("bb1e", "use.cause"));
       if ( linkedActivity ) usageConfig.cause = {
         activity: linkedActivity.relativeUUID, resources: linkedActivity.consumption.targets.length > 0
       };
@@ -1150,10 +1150,10 @@ export default function ActivityMixin(Base) {
      * @param {ChatMessage5e} message  Message associated with the activation.
      */
     async #refundResource(event, target, message) {
-      const consumed = message.getFlag("dnd5e", "use.consumed");
+      const consumed = message.getFlag("bb1e", "use.consumed");
       if ( !foundry.utils.isEmpty(consumed) ) {
         await this.refund(consumed);
-        await message.unsetFlag("dnd5e", "use.consumed");
+        await message.unsetFlag("bb1e", "use.consumed");
       }
     }
 
@@ -1172,7 +1172,7 @@ export default function ActivityMixin(Base) {
         }
       } catch(err) {
         Hooks.onError("Activity#placeTemplate", err, {
-          msg: game.i18n.localize("DND5E.TARGET.Warning.PlaceTemplate"),
+          msg: game.i18n.localize("BB1E.TARGET.Warning.PlaceTemplate"),
           log: "error",
           notify: "error"
         });
@@ -1207,7 +1207,7 @@ export default function ActivityMixin(Base) {
      */
     getLinkedActivity(relativeUUID) {
       if ( !this.actor ) return null;
-      relativeUUID ??= this.item.getFlag("dnd5e", "cachedFor");
+      relativeUUID ??= this.item.getFlag("bb1e", "cachedFor");
       return fromUuidSync(relativeUUID, { relative: this.actor, strict: false });
     }
 
@@ -1249,7 +1249,7 @@ export default function ActivityMixin(Base) {
 
     /** @override */
     static _createDialogTypes(parent) {
-      return Object.entries(CONFIG.DND5E.activityTypes)
+      return Object.entries(CONFIG.BB1E.activityTypes)
         .filter(([, { configurable }]) => configurable !== false)
         .map(([k]) => k);
     }

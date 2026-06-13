@@ -60,7 +60,7 @@ export default class AttackActivityData extends BaseActivityData {
   get ability() {
     if ( this.attack.ability === "none" ) return null;
     if ( this.attack.ability === "spellcasting" ) return this.spellcastingAbility;
-    if ( this.attack.ability in CONFIG.DND5E.abilities ) return this.attack.ability;
+    if ( this.attack.ability in CONFIG.BB1E.abilities ) return this.attack.ability;
 
     const availableAbilities = this.availableAbilities;
     if ( !availableAbilities?.size ) return null;
@@ -118,8 +118,8 @@ export default class AttackActivityData extends BaseActivityData {
     );
 
     // Weapon & unarmed attacks uses melee or ranged ability depending on type, or both if actor is an NPC
-    const melee = CONFIG.DND5E.defaultAbilities.meleeAttack;
-    const ranged = CONFIG.DND5E.defaultAbilities.rangedAttack;
+    const melee = CONFIG.BB1E.defaultAbilities.meleeAttack;
+    const ranged = CONFIG.BB1E.defaultAbilities.rangedAttack;
     return new Set([this.attack.type.value === "melee" ? melee : ranged]);
   }
 
@@ -237,21 +237,21 @@ export default class AttackActivityData extends BaseActivityData {
     let attackModeLabel;
     if ( attackMode ) {
       const key = attackMode.split("-").map(s => s.capitalize()).join("");
-      attackModeLabel = game.i18n.localize(`DND5E.ATTACK.Mode.${key}`);
+      attackModeLabel = game.i18n.localize(`BB1E.ATTACK.Mode.${key}`);
     }
     const actionType = this.getActionType(attackMode);
-    let actionTypeLabel = game.i18n.localize(`DND5E.Action${actionType.toUpperCase()}`);
-    const isLegacy = game.settings.get("dnd5e", "rulesVersion") === "legacy";
+    let actionTypeLabel = game.i18n.localize(`BB1E.Action${actionType.toUpperCase()}`);
+    const isLegacy = game.settings.get("bb1e", "rulesVersion") === "legacy";
     const isUnarmed = this.attack.type.classification === "unarmed";
-    if ( isUnarmed ) attackModeLabel = game.i18n.localize("DND5E.ATTACK.Classification.Unarmed");
+    if ( isUnarmed ) attackModeLabel = game.i18n.localize("BB1E.ATTACK.Classification.Unarmed");
     const isSpell = (actionType === "rsak") || (actionType === "msak");
     if ( isLegacy || isSpell ) return [actionTypeLabel, attackModeLabel].filterJoin(" &bull; ");
-    actionTypeLabel = game.i18n.localize(`DND5E.ATTACK.Attack.${actionType}`);
+    actionTypeLabel = game.i18n.localize(`BB1E.ATTACK.Attack.${actionType}`);
     if ( isUnarmed ) return [actionTypeLabel, attackModeLabel].filterJoin(" &bull; ");
-    const weaponType = CONFIG.DND5E.weaponTypeMap[this.item.system.type?.value];
+    const weaponType = CONFIG.BB1E.weaponTypeMap[this.item.system.type?.value];
     const weaponTypeLabel = weaponType
-      ? game.i18n.localize(`DND5E.ATTACK.Weapon.${weaponType.capitalize()}`)
-      : CONFIG.DND5E.weaponTypes[this.item.system.type?.value];
+      ? game.i18n.localize(`BB1E.ATTACK.Weapon.${weaponType.capitalize()}`)
+      : CONFIG.BB1E.weaponTypes[this.item.system.type?.value];
     return [actionTypeLabel, weaponTypeLabel, attackModeLabel].filterJoin(" &bull; ");
   }
 
@@ -306,7 +306,7 @@ export default class AttackActivityData extends BaseActivityData {
     // Handle ammunition
     const ammo = config.ammunition?.system;
     if ( ammo ) {
-      const properties = Array.from(ammo.properties).filter(p => CONFIG.DND5E.itemProperties[p]?.isPhysical);
+      const properties = Array.from(ammo.properties).filter(p => CONFIG.BB1E.itemProperties[p]?.isPhysical);
       if ( this.item.system.properties?.has("mgc") && !properties.includes("mgc") ) properties.push("mgc");
 
       // Add any new physical properties from the ammunition to the damage properties
@@ -360,7 +360,7 @@ export default class AttackActivityData extends BaseActivityData {
     if ( this.validAttackTypes.has("melee") ) {
       let { reach, units } = this.item.system.range;
       if ( !reach ) reach = convertLength(5, "ft", units);
-      parts.push(game.i18n.format("DND5E.RANGE.Formatted.Reach", {
+      parts.push(game.i18n.format("BB1E.RANGE.Formatted.Reach", {
         reach: formatLength(reach, units, { strict: false })
       }));
     }
@@ -374,7 +374,7 @@ export default class AttackActivityData extends BaseActivityData {
         if ( long && (value !== long) ) range = `${value}/${formatLength(long, units, { strict: false })}`;
         else range = formatLength(value, units, { strict: false });
       }
-      parts.push(game.i18n.format("DND5E.RANGE.Formatted.Range", { range }));
+      parts.push(game.i18n.format("BB1E.RANGE.Formatted.Range", { range }));
     }
 
     return game.i18n.getListFormatter({ type: "disjunction" }).format(parts.filter(_ => _));
@@ -420,7 +420,7 @@ export default class AttackActivityData extends BaseActivityData {
       }
     }
 
-    const criticalBonusDice = this.actor?.getFlag("dnd5e", "meleeCriticalDamageDice") ?? 0;
+    const criticalBonusDice = this.actor?.getFlag("bb1e", "meleeCriticalDamageDice") ?? 0;
     if ( (this.getActionType(rollConfig.attackMode) === "mwak") && (parseInt(criticalBonusDice) !== 0) ) {
       foundry.utils.setProperty(roll, "options.critical.bonusDice", criticalBonusDice);
     }

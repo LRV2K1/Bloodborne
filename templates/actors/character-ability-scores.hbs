@@ -19,12 +19,12 @@
         <div class="mod">
             {{#if @root.editable}}
             <button type="button" class="config-button unbutton" data-action="showConfiguration" data-config="ability"
-                    data-tooltip="{{ localize 'DND5E.AbilityConfigure' ability=label }}"
-                    aria-label="{{ localize 'DND5E.AbilityConfigure' ability=label }}">
+                    data-tooltip="{{ localize 'BB1E.AbilityConfigure' ability=label }}"
+                    aria-label="{{ localize 'BB1E.AbilityConfigure' ability=label }}">
                 <i class="fas fa-cog" inert></i>
             </button>
             {{else}}
-            {{ dnd5e-formatModifier mod }}
+            {{ bb1e-formatModifier mod }}
             {{/if}}
         </div>
         <div class="score">

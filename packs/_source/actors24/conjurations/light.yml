@@ -403,7 +403,7 @@ prototypeToken:
   width: 0.5
   height: 0.5
   texture:
-    src: modules/dnd-players-handbook/assets/tokens/empty.webp
+    src: modules/bb-players-handbook/assets/tokens/empty.webp
     anchorX: 0.5
     anchorY: 0.5
     offsetX: 0
@@ -466,7 +466,7 @@ prototypeToken:
     effects: 0
     subject:
       scale: 1
-      texture: modules/dnd-players-handbook/assets/subjects/empty.webp
+      texture: modules/bb-players-handbook/assets/subjects/empty.webp
   flags: {}
   randomImg: false
   turnMarker:
@@ -479,16 +479,16 @@ items: []
 effects: []
 folder: 9mmdDqYZFLIJBacj
 flags:
-  dnd5e:
+  bb1e:
     showTokenPortrait: false
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1725483474001
   modifiedTime: 1740679896700
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 1150000
 ownership:

@@ -30,7 +30,7 @@ export default class EffectsElement extends HTMLElement {
       const effect = this.getEffect(element.dataset);
       if ( !effect ) return;
       ui.context.menuItems = this._getContextOptions(effect);
-      Hooks.call("dnd5e.getActiveEffectContextOptions", effect, ui.context.menuItems);
+      Hooks.call("bb1e.getActiveEffectContextOptions", effect, ui.context.menuItems);
     }, jQuery: true });
   }
 
@@ -77,43 +77,43 @@ export default class EffectsElement extends HTMLElement {
     const categories = {
       enchantment: {
         type: "enchantment",
-        label: game.i18n.localize("DND5E.ENCHANTMENT.Category.General"),
+        label: game.i18n.localize("BB1E.ENCHANTMENT.Category.General"),
         effects: [],
         isEnchantment: true
       },
       temporary: {
         type: "temporary",
-        label: game.i18n.localize("DND5E.EffectTemporary"),
+        label: game.i18n.localize("BB1E.EffectTemporary"),
         effects: []
       },
       enchantmentActive: {
         type: "activeEnchantment",
-        label: game.i18n.localize("DND5E.ENCHANTMENT.Category.Active"),
+        label: game.i18n.localize("BB1E.ENCHANTMENT.Category.Active"),
         effects: [],
         isEnchantment: true
       },
       passive: {
         type: "passive",
-        label: game.i18n.localize("DND5E.EffectPassive"),
+        label: game.i18n.localize("BB1E.EffectPassive"),
         effects: []
       },
       enchantmentInactive: {
         type: "inactiveEnchantment",
-        label: game.i18n.localize("DND5E.ENCHANTMENT.Category.Inactive"),
+        label: game.i18n.localize("BB1E.ENCHANTMENT.Category.Inactive"),
         effects: [],
         isEnchantment: true
       },
       inactive: {
         type: "inactive",
-        label: game.i18n.localize("DND5E.EffectInactive"),
+        label: game.i18n.localize("BB1E.EffectInactive"),
         effects: []
       },
       suppressed: {
         type: "suppressed",
-        label: game.i18n.localize("DND5E.EffectUnavailable"),
+        label: game.i18n.localize("BB1E.EffectUnavailable"),
         effects: [],
         disabled: true,
-        info: [game.i18n.localize("DND5E.EffectUnavailableInfo")]
+        info: [game.i18n.localize("BB1E.EffectUnavailableInfo")]
       }
     };
 
@@ -136,7 +136,7 @@ export default class EffectsElement extends HTMLElement {
     categories.suppressed.hidden = !categories.suppressed.effects.length;
 
     for ( const category of Object.values(categories) ) {
-      category.localizationPrefix = category.isEnchantment ? "DND5E.ENCHANTMENT.Action." : "DND5E.Effect";
+      category.localizationPrefix = category.isEnchantment ? "BB1E.ENCHANTMENT.Action." : "BB1E.Effect";
     }
 
     return categories;
@@ -156,33 +156,33 @@ export default class EffectsElement extends HTMLElement {
     const isConcentrationEffect = (this.document instanceof Actor5e) && this.app._concentration?.effects.has(effect);
     const options = [
       {
-        name: "DND5E.ContextMenuActionEdit",
+        name: "BB1E.ContextMenuActionEdit",
         icon: "<i class='fas fa-edit fa-fw'></i>",
         condition: () => effect.isOwner,
         callback: li => this._onAction(li[0], "edit")
       },
       {
-        name: "DND5E.ContextMenuActionDuplicate",
+        name: "BB1E.ContextMenuActionDuplicate",
         icon: "<i class='fas fa-copy fa-fw'></i>",
         condition: () => effect.isOwner,
         callback: li => this._onAction(li[0], "duplicate")
       },
       {
-        name: "DND5E.ContextMenuActionDelete",
+        name: "BB1E.ContextMenuActionDelete",
         icon: "<i class='fas fa-trash fa-fw'></i>",
         condition: () => effect.isOwner && !isConcentrationEffect,
         callback: li => this._onAction(li[0], "delete")
       },
       {
-        name: effect.disabled ? "DND5E.ContextMenuActionEnable" : "DND5E.ContextMenuActionDisable",
+        name: effect.disabled ? "BB1E.ContextMenuActionEnable" : "BB1E.ContextMenuActionDisable",
         icon: effect.disabled ? "<i class='fas fa-check fa-fw'></i>" : "<i class='fas fa-times fa-fw'></i>",
         group: "state",
         condition: () => effect.isOwner && !isConcentrationEffect,
         callback: li => this._onAction(li[0], "toggle")
       },
       {
-        name: "DND5E.ConcentrationBreak",
-        icon: '<dnd5e-icon src="systems/dnd5e/icons/svg/break-concentration.svg"></dnd5e-icon>',
+        name: "BB1E.ConcentrationBreak",
+        icon: '<bb1e-icon src="systems/bb1e/icons/svg/break-concentration.svg"></bb1e-icon>',
         condition: () => isConcentrationEffect,
         callback: () => this.document.endConcentration(effect),
         group: "state"
@@ -194,7 +194,7 @@ export default class EffectsElement extends HTMLElement {
       const uuid = effect.getRelativeUUID(this.document);
       const isFavorited = this.document.system.hasFavorite(uuid);
       options.push({
-        name: isFavorited ? "DND5E.FavoriteRemove" : "DND5E.Favorite",
+        name: isFavorited ? "BB1E.FavoriteRemove" : "BB1E.Favorite",
         icon: "<i class='fas fa-bookmark fa-fw'></i>",
         condition: () => effect.isOwner,
         callback: li => this._onAction(li[0], isFavorited ? "unfavorite" : "favorite"),
@@ -258,7 +258,7 @@ export default class EffectsElement extends HTMLElement {
    * @protected
    */
   async _onToggleCondition(conditionId) {
-    const existing = this.document.effects.get(staticID(`dnd5e${conditionId}`));
+    const existing = this.document.effects.get(staticID(`bb1e${conditionId}`));
     if ( existing ) return existing.delete();
     const effect = await ActiveEffect.implementation.fromStatusEffect(conditionId);
     return ActiveEffect.implementation.create(effect, { parent: this.document, keepId: true });
@@ -277,7 +277,7 @@ export default class EffectsElement extends HTMLElement {
     const isEnchantment = li.dataset.effectType.startsWith("enchantment");
     return this.document.createEmbeddedDocuments("ActiveEffect", [{
       type: isEnchantment ? "enchantment" : "base",
-      name: isActor ? game.i18n.localize("DND5E.EffectNew") : this.document.name,
+      name: isActor ? game.i18n.localize("BB1E.EffectNew") : this.document.name,
       icon: isActor ? "icons/svg/aura.svg" : this.document.img,
       origin: isEnchantment ? undefined : this.document.uuid,
       "duration.rounds": li.dataset.effectType === "temporary" ? 1 : undefined,
@@ -297,7 +297,7 @@ export default class EffectsElement extends HTMLElement {
     const doc = await fromUuid(uuid);
     if ( !doc ) return;
     if ( !doc.testUserPermission(game.user, "LIMITED") ) {
-      ui.notifications.warn("DND5E.DocumentViewWarn", { localize: true });
+      ui.notifications.warn("BB1E.DocumentViewWarn", { localize: true });
       return;
     }
     doc.sheet.render(true);

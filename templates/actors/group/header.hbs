@@ -3,15 +3,15 @@
     {{!-- Group Actions --}}
     <div class="sheet-header-buttons">
         <button type="button" class="gold-button" data-action="placeMembers" data-tooltip
-                aria-label="{{ localize "DND5E.Group.PlaceMembers" }}">
+                aria-label="{{ localize "BB1E.Group.PlaceMembers" }}">
             <i class="fa-solid fa-location-dot" inert></i>
         </button>
         <button type="button" class="short-rest gold-button" data-action="rest" data-type="short" data-tooltip
-                aria-label="{{ localize 'DND5E.REST.Short.Label' }}">
+                aria-label="{{ localize 'BB1E.REST.Short.Label' }}">
             <i class="fas fa-utensils" inert></i>
         </button>
         <button type="button" class="long-rest gold-button" data-action="rest" data-type="long" data-tooltip
-                aria-label="{{ localize 'DND5E.REST.Long.Label' }}">
+                aria-label="{{ localize 'BB1E.REST.Long.Label' }}">
             <i class="fas fa-campground" inert></i>
         </button>
     </div>
@@ -42,10 +42,10 @@
             {{!-- Movement --}}
             <div class="movement card">
                 <div class="header">
-                    <h3>{{ localize "DND5E.Travel.Label" }}</h3>
+                    <h3>{{ localize "BB1E.Travel.Label" }}</h3>
                     {{#if editable}}
                     <button type="button" class="config-button unbutton" data-action="showConfiguration"
-                            data-config="movement" data-tooltip aria-label="{{ localize "DND5E.MovementConfig" }}">
+                            data-config="movement" data-tooltip aria-label="{{ localize "BB1E.MovementConfig" }}">
                         <i class="fa-solid fa-cog" inert></i>
                     </button>
                     {{else}}
@@ -54,21 +54,21 @@
                 </div>
                 <div class="info">
                     <div>
-                        <span class="label">{{ localize "DND5E.MovementLand" }}</span>
+                        <span class="label">{{ localize "BB1E.MovementLand" }}</span>
                         <span class="value">
-                            {{ dnd5e-numberFormat system.attributes.movement.paces.land blank="—" }}
+                            {{ bb1e-numberFormat system.attributes.movement.paces.land blank="—" }}
                         </span>
                     </div>
                     <div>
-                        <span class="label">{{ localize "DND5E.MovementWater" }}</span>
+                        <span class="label">{{ localize "BB1E.MovementWater" }}</span>
                         <span class="value">
-                            {{ dnd5e-numberFormat system.attributes.movement.paces.water blank="—" }}
+                            {{ bb1e-numberFormat system.attributes.movement.paces.water blank="—" }}
                         </span>
                     </div>
                     <div>
-                        <span class="label">{{ localize "DND5E.MovementAir" }}</span>
+                        <span class="label">{{ localize "BB1E.MovementAir" }}</span>
                         <span class="value">
-                            {{ dnd5e-numberFormat system.attributes.movement.paces.air blank="—" }}
+                            {{ bb1e-numberFormat system.attributes.movement.paces.air blank="—" }}
                         </span>
                     </div>
                 </div>
@@ -77,23 +77,23 @@
             {{!-- XP --}}
             <div class="xp card">
                 <div class="header">
-                    <h3>{{ localize "DND5E.AdvancementTitle" }}</h3>
+                    <h3>{{ localize "BB1E.AdvancementTitle" }}</h3>
                     <button type="button" class="config-button unbutton" data-action="award" data-tooltip
-                            {{#if showXP}}aria-label="{{ localize "DND5E.Group.Distribute.xp" }}"
-                            {{else}}aria-label="{{ localize "DND5E.Group.Distribute.noxp" }}"{{/if}}>
+                            {{#if showXP}}aria-label="{{ localize "BB1E.Group.Distribute.xp" }}"
+                            {{else}}aria-label="{{ localize "BB1E.Group.Distribute.noxp" }}"{{/if}}>
                         <i class="fa-solid fa-trophy" inert></i>
                     </button>
                 </div>
                 <div class="info">
                     {{#if showXP}}
                     <div>
-                        <span class="label">{{ localize "DND5E.ExperiencePoints.Pool" }}</span>
+                        <span class="label">{{ localize "BB1E.ExperiencePoints.Pool" }}</span>
                         <span class="value">
                             {{#if editable}}
                             {{ formInput fields.details.fields.xp.fields.value value=source.details.xp.value }}
                             {{else}}
                             {{#if system.details.xp.value}}
-                            {{ dnd5e-numberFormat system.details.xp.value }}
+                            {{ bb1e-numberFormat system.details.xp.value }}
                             {{else}}
                             &mdash;
                             {{/if}}
@@ -102,8 +102,8 @@
                     </div>
                     {{/if}}
                     <div>
-                        <span class="label">{{ localize "DND5E.LevelAvg" }}</span>
-                        <span class="value">{{ dnd5e-numberFormat system.level blank="—" useGrouping=false }}</span>
+                        <span class="label">{{ localize "BB1E.LevelAvg" }}</span>
+                        <span class="value">{{ bb1e-numberFormat system.level blank="—" useGrouping=false }}</span>
                     </div>
                 </div>
             </div>

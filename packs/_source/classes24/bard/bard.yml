@@ -2,7 +2,7 @@ _id: phbbrdBard000000
 name: Bard
 type: class
 folder: taXfKVJXVI5Z807d
-img: systems/dnd5e/icons/classes/bard.webp
+img: systems/bb1e/icons/classes/bard.webp
 system:
   description:
     value: >-
@@ -22,12 +22,12 @@ system:
       Training</strong></p></th><td><p>Light
       armor</p></td></tr><tr><th><p><strong>Starting
       Equipment</strong></p></th><td><p><em>Choose A or B:</em> (A)
-      @UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Leather Armor},
-      2 @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Daggers},
+      @UUID[Compendium.bb1e.equipment24.Item.phbarmLeatherArm]{Leather Armor},
+      2 @UUID[Compendium.bb1e.equipment24.Item.phbwepDagger0000]{Daggers},
       Musical Instrument of your choice,
-      @UUID[Compendium.dnd5e.equipment24.Item.phbagEntertainer]{Entertainer's
+      @UUID[Compendium.bb1e.equipment24.Item.phbagEntertainer]{Entertainer's
       Pack}, and [[/award 19gp]]; or (B) [[/award
-      90GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbbrdBard000000
+      90GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.bb1e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbbrdBard000000
       inline classes="free-rules-embed"]</p><h2>Becoming a Bard …</h2><h3>As a
       Level 1 Character</h3><ul><li>Gain all the traits in the Core Bard Traits
       table.</li><li>Gain the Bard's level 1 features, which are listed in the
@@ -53,14 +53,14 @@ system:
       sort: 700000
     - type: linked
       count: null
-      key: Compendium.dnd5e.equipment24.Item.phbarmLeatherArm
+      key: Compendium.bb1e.equipment24.Item.phbarmLeatherArm
       requiresProficiency: false
       _id: fEcFnfooD7rSDdEI
       group: tWEfE6HLPbiS0OtF
       sort: 225000
     - type: linked
       count: 2
-      key: Compendium.dnd5e.equipment24.Item.phbwepDagger0000
+      key: Compendium.bb1e.equipment24.Item.phbwepDagger0000
       requiresProficiency: false
       _id: JbNtnwGItIy5pcr1
       group: tWEfE6HLPbiS0OtF
@@ -74,7 +74,7 @@ system:
       sort: 237500
     - type: linked
       count: null
-      key: Compendium.dnd5e.equipment24.Item.phbagEntertainer
+      key: Compendium.bb1e.equipment24.Item.phbagEntertainer
       requiresProficiency: false
       _id: X63sE2GlxSzKzUho
       group: tWEfE6HLPbiS0OtF
@@ -86,9 +86,9 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrdBardicInsp
+          - uuid: Compendium.bb1e.classes24.Item.phbbrdBardicInsp
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrdSpellcasti
+          - uuid: Compendium.bb1e.classes24.Item.phbbrdSpellcasti
             optional: false
         optional: false
         spell: null
@@ -99,9 +99,9 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrdExpertise0
+          - uuid: Compendium.bb1e.classes24.Item.phbbrdExpertise0
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrdJackOfAllT
+          - uuid: Compendium.bb1e.classes24.Item.phbbrdJackOfAllT
             optional: false
         optional: false
         spell: null
@@ -112,7 +112,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrdFontOfInsp
+          - uuid: Compendium.bb1e.classes24.Item.phbbrdFontOfInsp
             optional: false
         optional: false
         spell: null
@@ -141,7 +141,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrdCountercha
+          - uuid: Compendium.bb1e.classes24.Item.phbbrdCountercha
             optional: false
         optional: false
         spell: null
@@ -170,7 +170,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrdMagicalSec
+          - uuid: Compendium.bb1e.classes24.Item.phbbrdMagicalSec
             optional: false
         optional: false
         spell: null
@@ -217,7 +217,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrdSuperiorIn
+          - uuid: Compendium.bb1e.classes24.Item.phbbrdSuperiorIn
             optional: false
         optional: false
         spell: null
@@ -228,7 +228,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrdWordsOfCre
+          - uuid: Compendium.bb1e.classes24.Item.phbbrdWordsOfCre
             optional: false
         optional: false
         spell: null
@@ -361,9 +361,9 @@ system:
       configuration:
         items:
           - optional: false
-            uuid: Compendium.dnd5e.spells24.Item.phbsplPowerWordH
+            uuid: Compendium.bb1e.spells24.Item.phbsplPowerWordH
           - optional: false
-            uuid: Compendium.dnd5e.spells24.Item.phbsplPowerWordK
+            uuid: Compendium.bb1e.spells24.Item.phbsplPowerWordK
         optional: false
         spell:
           ability: []
@@ -504,7 +504,7 @@ system:
           cha: 0
         locked: []
         points: 2
-        recommendation: Compendium.dnd5e.feats24.Item.phbBoonofSpellRe
+        recommendation: Compendium.bb1e.feats24.Item.phbBoonofSpellRe
         max: null
       value:
         type: asi
@@ -530,11 +530,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1735866377962
   modifiedTime: 1752705712593
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

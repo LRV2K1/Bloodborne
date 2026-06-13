@@ -406,7 +406,7 @@ system:
   details:
     biography:
       value: >-
-        <h1>Quasit</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.5VW4pbLF5nwdO7II
+        <h1>Quasit</h1><p>@Embed[Compendium.bb1e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.5VW4pbLF5nwdO7II
         caption=false cite=false classes="no-embed mm free-rules-embed"]</p>
       public: ''
     alignment: Chaotic Evil
@@ -596,14 +596,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmMagicResistanc
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmMagicResistanc
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737667030582
       modifiedTime: 1745712725556
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -743,8 +743,8 @@ items:
     img: icons/skills/melee/shield-damaged-broken-orange.webp
     effects:
       - name: Poisoned
-        img: systems/dnd5e/icons/svg/statuses/poisoned.svg
-        origin: Compendium.dnd5e.actors24.Actor.mmQuasit00000000.Item.mmRend0000000000
+        img: systems/bb1e/icons/svg/statuses/poisoned.svg
+        origin: Compendium.bb1e.actors24.Actor.mmQuasit00000000.Item.mmRend0000000000
         _id: KlXNOgoOPqEV7BoN
         type: base
         system: {}
@@ -771,28 +771,28 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.2.2
           createdTime: 1737667209833
           modifiedTime: 1737667251065
-          lastModifiedBy: dnd5ebuilder0000
+          lastModifiedBy: bb1ebuilder0000
           exportSource: null
         _key: >-
           !actors.items.effects!mmQuasit00000000.mmRend0000000000.KlXNOgoOPqEV7BoN
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmRend0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmRend0000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737667033211
       modifiedTime: 1745712725556
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -850,7 +850,7 @@ items:
               - somatic
               - material
             spellbook: true
-            uuid: Compendium.dnd5e.spells24.Item.phbsplInvisibili
+            uuid: Compendium.bb1e.spells24.Item.phbsplInvisibili
             ability: cha
           name: ''
       uses:
@@ -860,7 +860,7 @@ items:
       description:
         value: >-
           <p class="feature">The [[lookup @name lowercase]] casts
-          <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{Invisibility}</em>
+          <em>@UUID[Compendium.bb1e.spells24.Item.phbsplInvisibili]{Invisibility}</em>
           on itself, requiring no spell components and using Charisma as the
           spellcasting ability.</p>
         chat: ''
@@ -883,19 +883,19 @@ items:
     img: icons/creatures/magical/spirit-undead-ghost-purple.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmInvisibility00
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmInvisibility00
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737667034493
       modifiedTime: 1745712725556
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -957,8 +957,8 @@ items:
         mode: prepared
         prepared: false
       activities:
-        dnd5eactivity000:
-          _id: dnd5eactivity000
+        bb1eactivity000:
+          _id: bb1eactivity000
           type: utility
           activation:
             type: action
@@ -1002,7 +1002,7 @@ items:
     img: icons/creatures/magical/spirit-undead-ghost-purple.webp
     effects:
       - name: Invisible
-        origin: Compendium.dnd5e.spells24.Item.phbsplInvisibili
+        origin: Compendium.bb1e.spells24.Item.phbsplInvisibili
         duration:
           rounds: null
           startTime: null
@@ -1013,7 +1013,7 @@ items:
           startTurn: null
         disabled: false
         flags: {}
-        img: systems/dnd5e/icons/svg/statuses/invisible.svg
+        img: systems/bb1e/icons/svg/statuses/invisible.svg
         _id: 9svfDetqjhsFP3ey
         type: base
         system: {}
@@ -1030,7 +1030,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.2.2
           createdTime: null
           modifiedTime: null
@@ -1038,12 +1038,12 @@ items:
           exportSource: null
         _key: >-
           !actors.items.effects!mmQuasit00000000.32LONl1rUCtttKkg.9svfDetqjhsFP3ey
-      - _id: dnd5espellchange
+      - _id: bb1espellchange
         type: enchantment
         name: Spell Changes
-        img: systems/dnd5e/icons/svg/activity/cast.svg
+        img: systems/bb1e/icons/svg/activity/cast.svg
         origin: >-
-          Compendium.dnd5e.actors24.Actor.mmQuasit00000000.Item.mmInvisibility00.Activity.6BqYzqlxZTtqyPmH
+          Compendium.bb1e.actors24.Actor.mmQuasit00000000.Item.mmInvisibility00.Activity.6BqYzqlxZTtqyPmH
         changes:
           - key: system.ability
             mode: 5
@@ -1081,30 +1081,30 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.2.2
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
           exportSource: null
         _key: >-
-          !actors.items.effects!mmQuasit00000000.32LONl1rUCtttKkg.dnd5espellchange
+          !actors.items.effects!mmQuasit00000000.32LONl1rUCtttKkg.bb1espellchange
     folder: 3SjcO2acsFnWegp4
     sort: 2700000
     ownership:
       default: 0
     flags:
-      dnd5e:
+      bb1e:
         cachedFor: .Item.mmInvisibility00.Activity.6BqYzqlxZTtqyPmH
     _stats:
-      compendiumSource: Compendium.dnd5e.spells24.Item.phbsplInvisibili
+      compendiumSource: Compendium.bb1e.spells24.Item.phbsplInvisibili
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737667034764
       modifiedTime: 1745712725556
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _id: 32LONl1rUCtttKkg
     _key: '!actors.items!mmQuasit00000000.32LONl1rUCtttKkg'
@@ -1166,7 +1166,7 @@ items:
             visible: false
             name: ''
             formula: ''
-          img: systems/dnd5e/icons/svg/monster.svg
+          img: systems/bb1e/icons/svg/monster.svg
       uses:
         spent: 0
         recovery: []
@@ -1198,7 +1198,7 @@ items:
     img: icons/creatures/magical/spirit-undead-horned-blue.webp
     effects:
       - name: Bat Form
-        origin: Compendium.dnd5e.actors24.Actor.mmQuasit00000000.Item.mmShapeshift0000
+        origin: Compendium.bb1e.actors24.Actor.mmQuasit00000000.Item.mmShapeshift0000
         duration:
           rounds: null
           startTime: null
@@ -1229,19 +1229,19 @@ items:
         sort: 0
         _stats:
           compendiumSource: >-
-            Compendium.dnd5e.actors24.Actor.phbmobImp0000000.Item.phbaoiShapeShift.ActiveEffect.Q4RaKl2vHLshyF3B
+            Compendium.bb1e.actors24.Actor.phbmobImp0000000.Item.phbaoiShapeShift.ActiveEffect.Q4RaKl2vHLshyF3B
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.2.2
           createdTime: 1737667572550
           modifiedTime: 1737667572550
-          lastModifiedBy: dnd5ebuilder0000
+          lastModifiedBy: bb1ebuilder0000
           exportSource: null
         _key: >-
           !actors.items.effects!mmQuasit00000000.mmShapeshift0000.4NzZxgY0MLwkXs9D
       - name: Centipede Form
-        origin: Compendium.dnd5e.actors24.Actor.mmQuasit00000000.Item.mmShapeshift0000
+        origin: Compendium.bb1e.actors24.Actor.mmQuasit00000000.Item.mmShapeshift0000
         duration:
           rounds: null
           startTime: null
@@ -1272,19 +1272,19 @@ items:
         sort: 0
         _stats:
           compendiumSource: >-
-            Compendium.dnd5e.actors24.Actor.phbmobImp0000000.Item.phbaoiShapeShift.ActiveEffect.NFMrfbOawWP0jdQ8
+            Compendium.bb1e.actors24.Actor.phbmobImp0000000.Item.phbaoiShapeShift.ActiveEffect.NFMrfbOawWP0jdQ8
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.2.2
           createdTime: 1737667574150
           modifiedTime: 1737667574150
-          lastModifiedBy: dnd5ebuilder0000
+          lastModifiedBy: bb1ebuilder0000
           exportSource: null
         _key: >-
           !actors.items.effects!mmQuasit00000000.mmShapeshift0000.ZC4DrnZ0xxvvTFjf
       - name: Toad Form
-        origin: Compendium.dnd5e.actors24.Actor.mmQuasit00000000.Item.mmShapeshift0000
+        origin: Compendium.bb1e.actors24.Actor.mmQuasit00000000.Item.mmShapeshift0000
         duration:
           rounds: null
           startTime: null
@@ -1315,31 +1315,31 @@ items:
         sort: 0
         _stats:
           compendiumSource: >-
-            Compendium.dnd5e.actors24.Actor.phbmobImp0000000.Item.phbaoiShapeShift.ActiveEffect.LK7QKDKtjaAzAIIv
+            Compendium.bb1e.actors24.Actor.phbmobImp0000000.Item.phbaoiShapeShift.ActiveEffect.LK7QKDKtjaAzAIIv
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.2.2
           createdTime: 1737667576213
           modifiedTime: 1737667576213
-          lastModifiedBy: dnd5ebuilder0000
+          lastModifiedBy: bb1ebuilder0000
           exportSource: null
         _key: >-
           !actors.items.effects!mmQuasit00000000.mmShapeshift0000.tJNkg2riPFHGiBkH
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmShapeshift0000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmShapeshift0000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737667035723
       modifiedTime: 1745712725556
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1444,7 +1444,7 @@ items:
         subtype: ''
     effects:
       - name: Frightened
-        img: systems/dnd5e/icons/svg/statuses/frightened.svg
+        img: systems/bb1e/icons/svg/statuses/frightened.svg
         origin: Item.mmScare000000000
         _id: u8Gu5Oo3a48vKYla
         type: base
@@ -1472,29 +1472,29 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.2.2
           createdTime: null
           modifiedTime: 1737915233066
-          lastModifiedBy: dnd5ebuilder0000
+          lastModifiedBy: bb1ebuilder0000
           exportSource: null
         _key: >-
           !actors.items.effects!mmQuasit00000000.mmScare000000000.u8Gu5Oo3a48vKYla
     folder: 4T18pEvubPMQLzvD
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmScare000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmScare000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737667036749
       modifiedTime: 1745712725556
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1503,16 +1503,16 @@ items:
 effects: []
 folder: 3893ZA5FlQZHzMBd
 flags:
-  dnd5e:
+  bb1e:
     showTokenPortrait: false
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1732598129404
   modifiedTime: 1745712725586
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 125000
 ownership:

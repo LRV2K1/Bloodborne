@@ -22,11 +22,11 @@ system:
       10, can be destroyed one layer at a time, in order from red to violet, by
       means specific to each layer. If a layer is destroyed, it is gone for the
       duration.
-      <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplAntimagicF]{Antimagic
+      <em>@UUID[Compendium.bb1e.spells24.Item.phbsplAntimagicF]{Antimagic
       Field}</em> has no effect on the wall, and
-      <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Dispel
+      <em>@UUID[Compendium.bb1e.spells24.Item.phbsplDispelMagi]{Dispel
       Magic}</em> can affect only the violet
-      layer.</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.phbPrismaticLaye
+      layer.</p><p>@Embed[Compendium.bb1e.tables24.RollTable.phbPrismaticLaye
       rangeLabel="Order"]</p>
     chat: ''
   source:
@@ -308,8 +308,8 @@ type: spell
 img: icons/magic/defensive/barrier-shield-dome-blue-purple.webp
 effects:
   - name: Prismatic Blinding
-    img: systems/dnd5e/icons/svg/statuses/blinded.svg
-    origin: Compendium.dnd5e.spells24.Item.phbsplPrismaticW
+    img: systems/bb1e/icons/svg/statuses/blinded.svg
+    origin: Compendium.bb1e.spells24.Item.phbsplPrismaticW
     transfer: false
     _id: iuIlP2Br3aHDUjai
     type: base
@@ -336,16 +336,16 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: 1725381814256
       modifiedTime: 1725381899493
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!items.effects!phbsplPrismaticW.iuIlP2Br3aHDUjai'
   - name: Restrained (Indigo)
-    img: systems/dnd5e/icons/svg/statuses/restrained.svg
-    origin: Compendium.dnd5e.spells24.Item.phbsplPrismaticW
+    img: systems/bb1e/icons/svg/statuses/restrained.svg
+    origin: Compendium.bb1e.spells24.Item.phbsplPrismaticW
     transfer: false
     _id: CbAuJQPoOViKebWs
     type: base
@@ -366,7 +366,7 @@ effects:
       end of each of its turns. If it successfully saves three times, the
       condition ends. If it fails three times, it has the
       &amp;Reference[Petrified] condition until it is freed by an effect like
-      the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater
+      the <em>@UUID[Compendium.bb1e.spells24.Item.phbsplGreaterRes]{Greater
       Restoration}</em> spell.</p>
     tint: '#ffffff'
     statuses:
@@ -377,16 +377,16 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: 1725384160913
       modifiedTime: 1725384505640
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!items.effects!phbsplPrismaticW.CbAuJQPoOViKebWs'
   - name: Blinded (Violet)
-    img: systems/dnd5e/icons/svg/statuses/blinded.svg
-    origin: Compendium.dnd5e.spells24.Item.phbsplPrismaticW
+    img: systems/bb1e/icons/svg/statuses/blinded.svg
+    origin: Compendium.bb1e.spells24.Item.phbsplPrismaticW
     transfer: false
     _id: EIaFpuWAfQKSkFyp
     type: base
@@ -416,11 +416,11 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: 1725384515817
       modifiedTime: 1725384631185
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!items.effects!phbsplPrismaticW.EIaFpuWAfQKSkFyp'
 folder: iG0Zia8jh6uK39TB
@@ -428,17 +428,17 @@ sort: 100782
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1724425967242
   modifiedTime: 1753140361848
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!phbsplPrismaticW'

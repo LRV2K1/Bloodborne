@@ -78,7 +78,7 @@ system:
         visible: false
         name: Roll
         formula: 1d4
-      img: systems/dnd5e/icons/svg/dice/d4.svg
+      img: systems/bb1e/icons/svg/dice/d4.svg
   enchant: {}
   identifier: boon-of-spell-recall
   advancement:
@@ -115,11 +115,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1745522919901
   modifiedTime: 1752706702401
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

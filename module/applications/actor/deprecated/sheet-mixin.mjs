@@ -10,7 +10,7 @@ import DragDropApplicationMixin from "../../mixins/drag-drop-mixin.mjs";
 export default function ActorSheetMixin(Base) {
   foundry.utils.logCompatibilityWarning(
     "The `ActorSheetMixin` application has been deprecated and integrated into `BaseActorSheet`.",
-    { since: "DnD5e 5.0", until: "DnD5e 5.2", once: true }
+    { since: "BB1e 5.0", until: "BB1e 5.2", once: true }
   );
   return class ActorSheet extends DragDropApplicationMixin(Base) {
 

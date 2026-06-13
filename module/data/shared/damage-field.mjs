@@ -133,9 +133,9 @@ export class DamageData extends foundry.abstract.DataModel {
    * @returns {number|null}
    */
   steppedDenomination(steps=1) {
-    return CONFIG.DND5E.dieSteps[Math.min(
-      CONFIG.DND5E.dieSteps.indexOf(this.denomination) + steps,
-      CONFIG.DND5E.dieSteps.length - 1
+    return CONFIG.BB1E.dieSteps[Math.min(
+      CONFIG.BB1E.dieSteps.indexOf(this.denomination) + steps,
+      CONFIG.BB1E.dieSteps.length - 1
     )] ?? null;
   }
 }

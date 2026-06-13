@@ -37,28 +37,28 @@ export default class SpellListJournalPageData extends foundry.abstract.TypeDataM
   static defineSchema() {
     return {
       type: new StringField({
-        initial: "class", label: "JOURNALENTRYPAGE.DND5E.SpellList.Type.Label"
+        initial: "class", label: "JOURNALENTRYPAGE.BB1E.SpellList.Type.Label"
       }),
-      identifier: new IdentifierField({ label: "DND5E.Identifier" }),
+      identifier: new IdentifierField({ label: "BB1E.Identifier" }),
       grouping: new StringField({
         initial: "level", choices: this.GROUPING_MODES,
-        label: "JOURNALENTRYPAGE.DND5E.SpellList.Grouping.Label",
-        hint: "JOURNALENTRYPAGE.DND5E.SpellList.Grouping.Hint"
+        label: "JOURNALENTRYPAGE.BB1E.SpellList.Grouping.Label",
+        hint: "JOURNALENTRYPAGE.BB1E.SpellList.Grouping.Hint"
       }),
       description: new SchemaField({
-        value: new HTMLField({ textSearch: true, label: "DND5E.Description" })
+        value: new HTMLField({ textSearch: true, label: "BB1E.Description" })
       }),
-      spells: new SetField(new StringField(), { label: "DND5E.ItemTypeSpellPl" }),
+      spells: new SetField(new StringField(), { label: "BB1E.ItemTypeSpellPl" }),
       unlinkedSpells: new ArrayField(new SchemaField({
         _id: new DocumentIdField({ initial: () => foundry.utils.randomID() }),
-        identifier: new IdentifierField({ label: "DND5E.Identifier" }),
+        identifier: new IdentifierField({ label: "BB1E.Identifier" }),
         name: new StringField({ required: true, label: "Name" }),
         system: new SchemaField({
-          level: new NumberField({ min: 0, integer: true, label: "DND5E.Level" }),
-          school: new StringField({ label: "DND5E.School" })
+          level: new NumberField({ min: 0, integer: true, label: "BB1E.Level" }),
+          school: new StringField({ label: "BB1E.School" })
         }),
         source: new SourceField({license: false, revision: false, rules: false, uuid: new StringField()})
-      }), { label: "JOURNALENTRYPAGE.DND5E.SpellList.UnlinkedSpells.Label" })
+      }), { label: "JOURNALENTRYPAGE.BB1E.SpellList.UnlinkedSpells.Label" })
     };
   }
 
@@ -69,10 +69,10 @@ export default class SpellListJournalPageData extends foundry.abstract.TypeDataM
    * @enum {string}
    */
   static GROUPING_MODES = {
-    none: "JOURNALENTRYPAGE.DND5E.SpellList.Grouping.None",
-    alphabetical: "JOURNALENTRYPAGE.DND5E.SpellList.Grouping.Alphabetical",
-    level: "JOURNALENTRYPAGE.DND5E.SpellList.Grouping.Level",
-    school: "JOURNALENTRYPAGE.DND5E.SpellList.Grouping.School"
+    none: "JOURNALENTRYPAGE.BB1E.SpellList.Grouping.None",
+    alphabetical: "JOURNALENTRYPAGE.BB1E.SpellList.Grouping.Alphabetical",
+    level: "JOURNALENTRYPAGE.BB1E.SpellList.Grouping.Level",
+    school: "JOURNALENTRYPAGE.BB1E.SpellList.Grouping.School"
   };
 
   /* -------------------------------------------- */

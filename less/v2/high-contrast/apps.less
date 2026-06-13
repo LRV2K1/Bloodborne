@@ -1,21 +1,21 @@
-.dnd5e-flag-high-contrast .dnd5e2,
-.dnd5e2.dnd5e-flag-high-contrast {
+.bb1e-flag-high-contrast .bb1e2,
+.bb1e2.bb1e-flag-high-contrast {
   &.sheet {
     --color-text-dark-primary: #000000;
-    --dnd5e-color-gold: #e3ce9e;
-    --dnd5e-color-scrollbar: var(--dnd5e-color-maroon);
+    --bb1e-color-gold: #e3ce9e;
+    --bb1e-color-scrollbar: var(--bb1e-color-maroon);
   }
 
-  .card { border-color: var(--dnd5e-color-dark); }
+  .card { border-color: var(--bb1e-color-dark); }
 
   .pill-lg {
-    border-color: var(--dnd5e-color-dark);
+    border-color: var(--bb1e-color-dark);
     &.empty { opacity: .5; }
   }
 
   .meter .label :is(.value, .max) {
-    text-shadow: 0 0 2px var(--dnd5e-color-dark);
-    filter: drop-shadow(0 0 2px var(--dnd5e-color-dark));
+    text-shadow: 0 0 2px var(--bb1e-color-dark);
+    filter: drop-shadow(0 0 2px var(--bb1e-color-dark));
   }
 }
 
@@ -23,16 +23,16 @@
 /*  Custom Elements                   */
 /* ---------------------------------- */
 
-.dnd5e-flag-high-contrast item-list-controls search {
-  border: var(--dnd5e-border-dark);
+.bb1e-flag-high-contrast item-list-controls search {
+  border: var(--bb1e-border-dark);
   .filter-list{
     & > li:hover button { font-weight: bold; }
   }
 }
 
-.dnd5e-flag-high-contrast .effects-element {
+.bb1e-flag-high-contrast .effects-element {
   .conditions-list .condition {
-    --border-style: var(--dnd5e-border-dark);
+    --border-style: var(--bb1e-border-dark);
     span { color: var(--color-text-dark-5); }
     &.active span { color: var(--color-text-dark-1); }
   }
@@ -42,47 +42,47 @@
 /*  Light Mode                        */
 /* ---------------------------------- */
 
-.dnd5e-flag-high-contrast:is(.dnd5e-theme-light, .theme-light) .dnd5e2,
-.dnd5e2.dnd5e-flag-high-contrast.dnd5e-theme-light {
+.bb1e-flag-high-contrast:is(.bb1e-theme-light, .theme-light) .bb1e2,
+.bb1e2.bb1e-flag-high-contrast.bb1e-theme-light {
   &.sheet {
     --filigree-background-color: #ffffff;
-    --filigree-border-color: var(--dnd5e-color-dark);
-    --dnd5e-background-card: #ffffff;
-    --dnd5e-background-parchment: #ffffff;
-    --dnd5e-border-dark: 1px solid #000;
-    --proficiency-cycle-enabled-color: color-mix(in oklab, var(--dnd5e-color-blue), black 20%);
-    --proficiency-cycle-disabled-color: var(--dnd5e-color-dark);
+    --filigree-border-color: var(--bb1e-color-dark);
+    --bb1e-background-card: #ffffff;
+    --bb1e-background-parchment: #ffffff;
+    --bb1e-border-dark: 1px solid #000;
+    --proficiency-cycle-enabled-color: color-mix(in oklab, var(--bb1e-color-blue), black 20%);
+    --proficiency-cycle-disabled-color: var(--bb1e-color-dark);
   }
 }
 
-.dnd5e-flag-high-contrast.dnd5e-theme-light item-list-controls search {
+.bb1e-flag-high-contrast.bb1e-theme-light item-list-controls search {
   .filter-list .filter-item.active::after { color: var(--color-text-dark-3); }
-  .dropdown:focus-within .filter { color: var(--dnd5e-color-dark); }
+  .dropdown:focus-within .filter { color: var(--bb1e-color-dark); }
 }
 
 /* ---------------------------------- */
 /*  Dark Mode                         */
 /* ---------------------------------- */
 
-.dnd5e-flag-high-contrast:is(.dnd5e-theme-dark, .theme-dark) .dnd5e2,
-.dnd5e2.dnd5e-flag-high-contrast.dnd5e-theme-dark {
+.bb1e-flag-high-contrast:is(.bb1e-theme-dark, .theme-dark) .bb1e2,
+.bb1e2.bb1e-flag-high-contrast.bb1e-theme-dark {
   &.sheet {
     --color-text-dark-primary: #fff;
     --color-text-dark-secondary: var(--color-text-light-3);
-    --dnd5e-background-card: #000000;
-    --dnd5e-background-parchment: #000000;
-    --dnd5e-border-dark: 1px solid #999;
-    --dnd5e-color-blue-white: #fff;
-    --dnd5e-color-card: #fff;
+    --bb1e-background-card: #000000;
+    --bb1e-background-parchment: #000000;
+    --bb1e-border-dark: 1px solid #999;
+    --bb1e-color-blue-white: #fff;
+    --bb1e-color-card: #fff;
     --filigree-background-color: #000000;
     --filigree-border-color: #999;
     --proficiency-cycle-enabled-color: unset;
     --proficiency-cycle-disabled-color: unset;
   }
 
-  .card { border: var(--dnd5e-border-dark); }
+  .card { border: var(--bb1e-border-dark); }
 }
 
-.dnd5e-flag-high-contrast:is(.dnd5e-theme-dark, .theme-dark) item-list-controls search {
+.bb1e-flag-high-contrast:is(.bb1e-theme-dark, .theme-dark) item-list-controls search {
   .filter-control:not(.active) { color: var(--color-text-light-6); }
 }

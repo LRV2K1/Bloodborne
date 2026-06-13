@@ -64,8 +64,8 @@ system:
     mode: prepared
     prepared: false
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: utility
       activation:
         type: action
@@ -111,17 +111,17 @@ sort: 1400000
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1724425961075
   modifiedTime: 1753380812382
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!phbsplLeomundsTi'

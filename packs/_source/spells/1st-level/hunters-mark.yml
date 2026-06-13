@@ -60,8 +60,8 @@ system:
     - vocal
     - concentration
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: damage
       activation:
         type: action
@@ -119,14 +119,14 @@ system:
   identifier: hunters-mark
 sort: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 img: icons/magic/perception/eye-ringed-glow-angry-small-red.webp
 effects:
   - name: Hunter's Mark
-    origin: Compendium.dnd5e.spells.Item.0xmXiPiuYws1OGcX
+    origin: Compendium.bb1e.spells.Item.0xmXiPiuYws1OGcX
     duration:
       startTime: null
       seconds: 3600
@@ -148,7 +148,7 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: null
@@ -163,10 +163,10 @@ folder: ERuXllkhTQF51rDJ
 _stats:
   duplicateSource: null
   coreVersion: '13.345'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1725037345248
   modifiedTime: 1750441443962
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!0xmXiPiuYws1OGcX'

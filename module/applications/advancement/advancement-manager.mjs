@@ -46,7 +46,7 @@ export default class AdvancementManager extends Application5e {
     classes: ["advancement", "manager", "themed", "theme-light"], // TODO: Remove when flows converted to App V2.
     window: {
       icon: "fa-solid fa-forward",
-      title: "DND5E.ADVANCEMENT.Manager.Title.Default"
+      title: "BB1E.ADVANCEMENT.Manager.Title.Default"
     },
     actions: {
       complete: AdvancementManager.#process,
@@ -66,7 +66,7 @@ export default class AdvancementManager extends Application5e {
   /** @override */
   static PARTS = {
     manager: {
-      template: "systems/dnd5e/templates/advancement/advancement-manager.hbs"
+      template: "systems/bb1e/templates/advancement/advancement-manager.hbs"
     }
   };
 
@@ -109,12 +109,12 @@ export default class AdvancementManager extends Application5e {
     // Class/Subclass level
     let level = this.step.flow.level;
     if ( this.step.class && ["class", "subclass"].includes(item.type) ) level = this.step.class.level;
-    if ( level ) parts.push(game.i18n.format("DND5E.AdvancementLevelHeader", { level }));
+    if ( level ) parts.push(game.i18n.format("BB1E.AdvancementLevelHeader", { level }));
 
     // Step Count
     const visibleSteps = this.steps.filter(s => !s.automatic);
     const visibleIndex = visibleSteps.indexOf(this.step);
-    if ( visibleIndex >= 0 ) parts.push(game.i18n.format("DND5E.ADVANCEMENT.Manager.Steps", {
+    if ( visibleIndex >= 0 ) parts.push(game.i18n.format("BB1E.ADVANCEMENT.Manager.Steps", {
       current: visibleIndex + 1,
       total: visibleSteps.length
     }));
@@ -502,7 +502,7 @@ export default class AdvancementManager extends Application5e {
       actor: this.clone,
       // Keep styles from non-converted flow applications functioning
       // Should be removed when V1 of `AdvancementFlow` is deprecated
-      flowClasses: this.step.flow instanceof Application ? "dnd5e advancement flow" : "",
+      flowClasses: this.step.flow instanceof Application ? "bb1e advancement flow" : "",
       flowId: this.step.flow.id,
       steps: {
         current: visibleIndex + 1,
@@ -529,11 +529,11 @@ export default class AdvancementManager extends Application5e {
 
     /**
      * A hook event that fires when an AdvancementManager is about to be processed.
-     * @function dnd5e.preAdvancementManagerRender
+     * @function bb1e.preAdvancementManagerRender
      * @memberof hookEvents
      * @param {AdvancementManager} advancementManager The advancement manager about to be rendered
      */
-    const allowed = Hooks.call("dnd5e.preAdvancementManagerRender", this);
+    const allowed = Hooks.call("bb1e.preAdvancementManagerRender", this);
 
     // Abort if not allowed
     if ( allowed === false ) return this;
@@ -574,15 +574,15 @@ export default class AdvancementManager extends Application5e {
     if ( !options.skipConfirmation ) {
       return new foundry.applications.api.Dialog({
         window: {
-          title: `${game.i18n.localize("DND5E.ADVANCEMENT.Manager.ClosePrompt.Title")}: ${this.actor.name}`
+          title: `${game.i18n.localize("BB1E.ADVANCEMENT.Manager.ClosePrompt.Title")}: ${this.actor.name}`
         },
         position: { width: 400 },
-        content: game.i18n.localize("DND5E.ADVANCEMENT.Manager.ClosePrompt.Message"),
+        content: game.i18n.localize("BB1E.ADVANCEMENT.Manager.ClosePrompt.Message"),
         buttons: [
           {
             action: "stop",
             icon: "fas fa-times",
-            label: game.i18n.localize("DND5E.ADVANCEMENT.Manager.ClosePrompt.Action.Stop"),
+            label: game.i18n.localize("BB1E.ADVANCEMENT.Manager.ClosePrompt.Action.Stop"),
             default: true,
             callback: () => {
               this.#visualizer?.close();
@@ -592,7 +592,7 @@ export default class AdvancementManager extends Application5e {
           {
             action: "continue",
             icon: "fas fa-chevron-right",
-            label: game.i18n.localize("DND5E.ADVANCEMENT.Manager.ClosePrompt.Action.Continue")
+            label: game.i18n.localize("BB1E.ADVANCEMENT.Manager.ClosePrompt.Action.Continue")
           }
         ]
       }).render({ force: true });
@@ -654,7 +654,7 @@ export default class AdvancementManager extends Application5e {
         // Apply changes based on step type
         if ( (type === "delete") && this.step.item ) {
           if ( this.step.flow?.retainedData?.retainedItems ) {
-            this.step.flow.retainedData.retainedItems[this.step.item.flags.dnd5e?.sourceId] = this.step.item.toObject();
+            this.step.flow.retainedData.retainedItems[this.step.item.flags.bb1e?.sourceId] = this.step.item.toObject();
           }
           this.clone.items.delete(this.step.item.id);
         } else if ( (type === "delete") && this.step.advancement ) {
@@ -831,8 +831,8 @@ export default class AdvancementManager extends Application5e {
    */
   async #restart(event) {
     const restart = await foundry.applications.api.Dialog.confirm({
-      window: { title: game.i18n.localize("DND5E.ADVANCEMENT.Manager.RestartPrompt.Title") },
-      content: `<p>${game.i18n.localize("DND5E.ADVANCEMENT.Manager.RestartPrompt.Message")}</p>`
+      window: { title: game.i18n.localize("BB1E.ADVANCEMENT.Manager.RestartPrompt.Title") },
+      content: `<p>${game.i18n.localize("BB1E.ADVANCEMENT.Manager.RestartPrompt.Message")}</p>`
     });
     if ( !restart ) return;
     // While there is still a renderable step.
@@ -868,7 +868,7 @@ export default class AdvancementManager extends Application5e {
     /**
      * A hook event that fires at the final stage of a character's advancement process, before actor and item updates
      * are applied.
-     * @function dnd5e.preAdvancementManagerComplete
+     * @function bb1e.preAdvancementManagerComplete
      * @memberof hookEvents
      * @param {AdvancementManager} advancementManager  The advancement manager.
      * @param {object} actorUpdates                    Updates to the actor.
@@ -876,7 +876,7 @@ export default class AdvancementManager extends Application5e {
      * @param {object[]} toUpdate                      Items that will be updated on the actor.
      * @param {string[]} toDelete                      IDs of items that will be deleted on the actor.
      */
-    if ( Hooks.call("dnd5e.preAdvancementManagerComplete", this, updates, toCreate, toUpdate, toDelete) === false ) {
+    if ( Hooks.call("bb1e.preAdvancementManagerComplete", this, updates, toCreate, toUpdate, toDelete) === false ) {
       log("AdvancementManager completion was prevented by the 'preAdvancementManagerComplete' hook.");
       return this.close({ skipConfirmation: true });
     }
@@ -891,11 +891,11 @@ export default class AdvancementManager extends Application5e {
 
     /**
      * A hook event that fires when an AdvancementManager is done modifying an actor.
-     * @function dnd5e.advancementManagerComplete
+     * @function bb1e.advancementManagerComplete
      * @memberof hookEvents
      * @param {AdvancementManager} advancementManager The advancement manager that just completed
      */
-    Hooks.callAll("dnd5e.advancementManagerComplete", this);
+    Hooks.callAll("bb1e.advancementManagerComplete", this);
 
     // Close prompt
     return this.close({ skipConfirmation: true });
@@ -928,7 +928,7 @@ class AdvancementVisualizer extends Application5e {
   /** @override */
   static PARTS = {
     steps: {
-      template: "systems/dnd5e/templates/advancement/advancement-visualizer.hbs"
+      template: "systems/bb1e/templates/advancement/advancement-visualizer.hbs"
     }
   };
 

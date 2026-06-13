@@ -177,7 +177,7 @@ img: icons/skills/ranged/arrow-flying-poisoned-green.webp
 effects:
   - name: Lingering Acid
     img: icons/magic/acid/dissolve-arm-flesh.webp
-    origin: Compendium.dnd5e.spells24.Item.phbsplMelfsAcidA
+    origin: Compendium.bb1e.spells24.Item.phbsplMelfsAcidA
     transfer: false
     _id: NgglkyjzTbDh5Loa
     type: base
@@ -204,11 +204,11 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.1
       createdTime: 1726502703941
       modifiedTime: 1726502874630
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!items.effects!phbsplMelfsAcidA.NgglkyjzTbDh5Loa'
 folder: 3SjcO2acsFnWegp4
@@ -216,17 +216,17 @@ sort: 1900000
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1724425963336
   modifiedTime: 1753380702066
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!phbsplMelfsAcidA'

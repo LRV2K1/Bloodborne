@@ -26,21 +26,21 @@ export default class MovementField extends foundry.data.fields.SchemaField {
   constructor(fields={}, { initialUnits=null, ...options }={}) {
     const numberConfig = { required: true, nullable: true, min: 0, step: 0.1, initial: null };
     fields = {
-      burrow: new NumberField({ ...numberConfig, label: "DND5E.MovementBurrow", speed: true }),
-      climb: new NumberField({ ...numberConfig, label: "DND5E.MovementClimb", speed: true }),
-      fly: new NumberField({ ...numberConfig, label: "DND5E.MovementFly", speed: true }),
-      swim: new NumberField({ ...numberConfig, label: "DND5E.MovementSwim", speed: true }),
-      walk: new NumberField({ ...numberConfig, label: "DND5E.MovementWalk", speed: true }),
+      burrow: new NumberField({ ...numberConfig, label: "BB1E.MovementBurrow", speed: true }),
+      climb: new NumberField({ ...numberConfig, label: "BB1E.MovementClimb", speed: true }),
+      fly: new NumberField({ ...numberConfig, label: "BB1E.MovementFly", speed: true }),
+      swim: new NumberField({ ...numberConfig, label: "BB1E.MovementSwim", speed: true }),
+      walk: new NumberField({ ...numberConfig, label: "BB1E.MovementWalk", speed: true }),
       special: new StringField(),
       units: new StringField({
-        required: true, nullable: true, blank: false, initial: initialUnits, label: "DND5E.MovementUnits"
+        required: true, nullable: true, blank: false, initial: initialUnits, label: "BB1E.MovementUnits"
       }),
-      hover: new BooleanField({ required: true, label: "DND5E.MovementHover" }),
-      ignoredDifficultTerrain: new SetField(new StringField(), { label: "DND5E.MovementIgnoredDifficultTerrain" }),
+      hover: new BooleanField({ required: true, label: "BB1E.MovementHover" }),
+      ignoredDifficultTerrain: new SetField(new StringField(), { label: "BB1E.MovementIgnoredDifficultTerrain" }),
       ...fields
     };
     Object.entries(fields).forEach(([k, v]) => !v ? delete fields[k] : null);
-    super(fields, { label: "DND5E.Movement", ...options });
+    super(fields, { label: "BB1E.Movement", ...options });
   }
 
   /* -------------------------------------------- */
@@ -52,7 +52,7 @@ export default class MovementField extends foundry.data.fields.SchemaField {
    * @returns {{ advantage: boolean, disadvantage: boolean }}
    */
   static getTravelPaceMode(pace, skill) {
-    const config = CONFIG.DND5E.skills[skill];
+    const config = CONFIG.BB1E.skills[skill];
     return {
       advantage: config?.pace?.advantage?.has(pace) ?? false,
       disadvantage: config?.pace?.disadvantage?.has(pace) ?? false
@@ -69,8 +69,8 @@ export default class MovementField extends foundry.data.fields.SchemaField {
   static prepareData(field) {
     this.paces = {};
     const { pace, units } = this;
-    const paceConfig = CONFIG.DND5E.travelPace[pace];
-    const unitConfig = CONFIG.DND5E.movementUnits[units];
+    const paceConfig = CONFIG.BB1E.travelPace[pace];
+    const unitConfig = CONFIG.BB1E.movementUnits[units];
     if ( !unitConfig ) return;
     Object.entries(this).forEach(([k, v]) => {
       if ( !field.getField(k)?.options.speed ) return;
@@ -80,7 +80,7 @@ export default class MovementField extends foundry.data.fields.SchemaField {
         perDay = Math.round(inFeet * .8);
       }
       if ( pace ) {
-        const isStandard = (unitConfig.type === "imperial") && (perDay === CONFIG.DND5E.travelPace.normal.standard);
+        const isStandard = (unitConfig.type === "imperial") && (perDay === CONFIG.BB1E.travelPace.normal.standard);
         if ( isStandard ) this.paces[k] = paceConfig?.standard ?? perDay;
         else this.paces[k] = Math.floor(perDay * (paceConfig?.multiplier ?? 1));
       }

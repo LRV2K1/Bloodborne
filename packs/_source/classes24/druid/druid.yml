@@ -2,7 +2,7 @@ _id: phbdrdDruid00000
 name: Druid
 type: class
 folder: 5WSAEI5S847BwZ8e
-img: systems/dnd5e/icons/classes/druid.webp
+img: systems/bb1e/icons/classes/druid.webp
 system:
   description:
     value: >-
@@ -22,15 +22,15 @@ system:
       scope="row"><p><strong>Armor Training</strong></p></th><td><p>Light armor
       and Shields</p></td></tr><tr><th scope="row"><p><strong>Starting
       Equipment</strong></p></th><td><p><em>Choose A or B:</em> (A)
-      @UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Leather Armor},
-      @UUID[Compendium.dnd5e.equipment24.Item.phbarmShield0000]{Shield},
-      @UUID[Compendium.dnd5e.equipment24.Item.phbwepSickle0000]{Sickle},
-      @UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Druidic Focus}
-      (@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Quarterstaff}),
-      @UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Explorer's
-      Pack}, @UUID[Compendium.dnd5e.equipment24.Item.phbtulHerbalismK]{Herbalism
+      @UUID[Compendium.bb1e.equipment24.Item.phbarmLeatherArm]{Leather Armor},
+      @UUID[Compendium.bb1e.equipment24.Item.phbarmShield0000]{Shield},
+      @UUID[Compendium.bb1e.equipment24.Item.phbwepSickle0000]{Sickle},
+      @UUID[Compendium.bb1e.equipment24.Item.phbagDruidicFocu]{Druidic Focus}
+      (@UUID[Compendium.bb1e.equipment24.Item.phbwepQuartersta]{Quarterstaff}),
+      @UUID[Compendium.bb1e.equipment24.Item.phbagExplorersPa]{Explorer's
+      Pack}, @UUID[Compendium.bb1e.equipment24.Item.phbtulHerbalismK]{Herbalism
       Kit}, and [[/award 9GP]]; or (B) [[/award
-      50GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbdrdDruid00000
+      50GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.bb1e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbdrdDruid00000
       inline classes="free-rules-embed"]</p><h2>Becoming a Druid …</h2><h3>As a
       Level 1 Character</h3><ul><li>Gain all the traits in the Core Druid Traits
       table.</li><li>Gain the Druid's level 1 features, which are listed in the
@@ -55,21 +55,21 @@ system:
       sort: 100000
     - type: linked
       count: null
-      key: Compendium.dnd5e.equipment24.Item.phbarmLeatherArm
+      key: Compendium.bb1e.equipment24.Item.phbarmLeatherArm
       requiresProficiency: false
       _id: rkPZmPWx6nzImWwC
       group: SE7gQkJVBVBLku2Z
       sort: 200000
     - type: linked
       count: null
-      key: Compendium.dnd5e.equipment24.Item.phbarmShield0000
+      key: Compendium.bb1e.equipment24.Item.phbarmShield0000
       requiresProficiency: false
       _id: 9zoKn2Wfan8s4Zrw
       group: SE7gQkJVBVBLku2Z
       sort: 300000
     - type: linked
       count: null
-      key: Compendium.dnd5e.equipment24.Item.phbwepSickle0000
+      key: Compendium.bb1e.equipment24.Item.phbwepSickle0000
       requiresProficiency: false
       _id: CVZKjmb4PIYJViPx
       group: SE7gQkJVBVBLku2Z
@@ -81,21 +81,21 @@ system:
       sort: 500000
     - type: linked
       count: null
-      key: Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa
+      key: Compendium.bb1e.equipment24.Item.phbafcStaffalsoa
       requiresProficiency: false
       _id: QSpEE9Vk7jat3iJF
       group: LSQ0jJVeVhuSyjFF
       sort: 800000
     - type: linked
       count: null
-      key: Compendium.dnd5e.equipment24.Item.phbagExplorersPa
+      key: Compendium.bb1e.equipment24.Item.phbagExplorersPa
       requiresProficiency: false
       _id: anr8GUJzm5gPRqAR
       group: SE7gQkJVBVBLku2Z
       sort: 600000
     - type: linked
       count: null
-      key: Compendium.dnd5e.equipment24.Item.phbtulHerbalismK
+      key: Compendium.bb1e.equipment24.Item.phbtulHerbalismK
       requiresProficiency: false
       _id: f6RriL1CTIForH9O
       group: SE7gQkJVBVBLku2Z
@@ -111,11 +111,11 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbdrdSpellcasti
+          - uuid: Compendium.bb1e.classes24.Item.phbdrdSpellcasti
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbdrdDruidic000
+          - uuid: Compendium.bb1e.classes24.Item.phbdrdDruidic000
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbdrdPrimalOrde
+          - uuid: Compendium.bb1e.classes24.Item.phbdrdPrimalOrde
             optional: false
         optional: false
         spell:
@@ -133,9 +133,9 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbdrdWildShape0
+          - uuid: Compendium.bb1e.classes24.Item.phbdrdWildShape0
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbdrdWildCompan
+          - uuid: Compendium.bb1e.classes24.Item.phbdrdWildCompan
             optional: false
         optional: false
         spell: null
@@ -146,7 +146,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbdrdWildResurg
+          - uuid: Compendium.bb1e.classes24.Item.phbdrdWildResurg
             optional: false
         optional: false
         spell: null
@@ -157,7 +157,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbdrdElementalF
+          - uuid: Compendium.bb1e.classes24.Item.phbdrdElementalF
             optional: false
         optional: false
         spell: null
@@ -168,7 +168,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbdrdImprovedEl
+          - uuid: Compendium.bb1e.classes24.Item.phbdrdImprovedEl
             optional: false
         optional: false
         spell: null
@@ -180,7 +180,7 @@ system:
       configuration:
         items:
           - optional: false
-            uuid: Compendium.dnd5e.classes24.Item.phbdrdBeastSpell
+            uuid: Compendium.bb1e.classes24.Item.phbdrdBeastSpell
         optional: false
         spell: null
       value: {}
@@ -190,7 +190,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbdrdArchdruid0
+          - uuid: Compendium.bb1e.classes24.Item.phbdrdArchdruid0
             optional: false
         optional: false
         spell: null
@@ -387,7 +387,7 @@ system:
       configuration:
         items:
           - optional: false
-            uuid: Compendium.dnd5e.spells24.Item.phbsplSpeakwithA
+            uuid: Compendium.bb1e.spells24.Item.phbsplSpeakwithA
         optional: false
         spell:
           ability: []
@@ -411,8 +411,8 @@ system:
         allowDrops: false
         type: feat
         pool:
-          - uuid: Compendium.dnd5e.classes24.Item.phbPrimalOrderMa
-          - uuid: Compendium.dnd5e.classes24.Item.phbPrimalOrderWa
+          - uuid: Compendium.bb1e.classes24.Item.phbPrimalOrderMa
+          - uuid: Compendium.bb1e.classes24.Item.phbPrimalOrderWa
         spell: null
         restriction:
           type: class
@@ -435,8 +435,8 @@ system:
         allowDrops: false
         type: feat
         pool:
-          - uuid: Compendium.dnd5e.classes24.Item.phbFuryPotentSpe
-          - uuid: Compendium.dnd5e.classes24.Item.phbFuryPrimalStr
+          - uuid: Compendium.bb1e.classes24.Item.phbFuryPotentSpe
+          - uuid: Compendium.bb1e.classes24.Item.phbFuryPrimalStr
         spell: null
         restriction:
           type: class
@@ -582,7 +582,7 @@ system:
           cha: 0
         locked: []
         points: 2
-        recommendation: Compendium.dnd5e.feats24.Item.phbBoonofDimensi
+        recommendation: Compendium.bb1e.feats24.Item.phbBoonofDimensi
         max: null
       value:
         type: asi
@@ -608,11 +608,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1735866366918
   modifiedTime: 1752705792156
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

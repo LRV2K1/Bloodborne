@@ -632,19 +632,19 @@ items:
     img: icons/magic/earth/barrier-stone-explosion-red.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmAberrantGround
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmAberrantGround
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712719771
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -798,19 +798,19 @@ items:
     img: icons/creatures/slimes/slime-face-teeth-purple.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmGibbering00000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmGibbering00000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712719771
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -942,8 +942,8 @@ items:
     img: icons/creatures/abilities/fangs-teeth-bite.webp
     effects:
       - name: Prone
-        img: systems/dnd5e/icons/svg/statuses/prone.svg
-        origin: Compendium.dnd5e.actors24.Actor.mmGibberingMouth.Item.mmBite0000000000
+        img: systems/bb1e/icons/svg/statuses/prone.svg
+        origin: Compendium.bb1e.actors24.Actor.mmGibberingMouth.Item.mmBite0000000000
         transfer: false
         _id: curEfZRyYfOUrImr
         type: base
@@ -970,7 +970,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -979,19 +979,19 @@ items:
         _key: >-
           !actors.items.effects!mmGibberingMouth.mmBite0000000000.curEfZRyYfOUrImr
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmBite0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmBite0000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712719771
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1110,8 +1110,8 @@ items:
     img: icons/magic/light/projectile-smoke-yellow.webp
     effects:
       - name: Blinded
-        img: systems/dnd5e/icons/svg/statuses/blinded.svg
-        origin: Compendium.dnd-monster-manual.features.Item.mmBlindingSpittl
+        img: systems/bb1e/icons/svg/statuses/blinded.svg
+        origin: Compendium.bb-monster-manual.features.Item.mmBlindingSpittl
         transfer: false
         _id: ZsONDi9D0HnUuZKa
         type: base
@@ -1136,10 +1136,10 @@ items:
         flags: {}
         _stats:
           compendiumSource: >-
-            Compendium.dnd-monster-manual.features.Item.mmBlindingFlash0.ActiveEffect.ru1Dxgrjeu1wB0QP
+            Compendium.bb-monster-manual.features.Item.mmBlindingFlash0.ActiveEffect.ru1Dxgrjeu1wB0QP
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -1148,19 +1148,19 @@ items:
         _key: >-
           !actors.items.effects!mmGibberingMouth.mmBlindingSpittl.ZsONDi9D0HnUuZKa
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmBlindingSpittl
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmBlindingSpittl
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712719771
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1172,11 +1172,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1745415408481
   modifiedTime: 1745712719798
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

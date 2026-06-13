@@ -14,7 +14,7 @@ const { ForeignDocumentField, NumberField, SchemaField, StringField } = foundry.
  * @property {object} price
  * @property {number} price.value         Item's cost in the specified denomination.
  * @property {string} price.denomination  Currency denomination used to determine price.
- * @property {string} rarity              Item rarity as defined in `DND5E.itemRarity`.
+ * @property {string} rarity              Item rarity as defined in `BB1E.itemRarity`.
  * @mixin
  */
 export default class PhysicalItemTemplate extends SystemDataModel {
@@ -22,28 +22,28 @@ export default class PhysicalItemTemplate extends SystemDataModel {
   static defineSchema() {
     return {
       container: new ForeignDocumentField(foundry.documents.BaseItem, {
-        idOnly: true, label: "DND5E.Container"
+        idOnly: true, label: "BB1E.Container"
       }),
       quantity: new NumberField({
-        required: true, nullable: false, integer: true, initial: 1, min: 0, label: "DND5E.Quantity"
+        required: true, nullable: false, integer: true, initial: 1, min: 0, label: "BB1E.Quantity"
       }),
       weight: new SchemaField({
         value: new NumberField({
-          required: true, nullable: false, initial: 0, min: 0, label: "DND5E.Weight"
+          required: true, nullable: false, initial: 0, min: 0, label: "BB1E.Weight"
         }),
         units: new StringField({
-          required: true, blank: false, label: "DND5E.UNITS.WEIGHT.Label", initial: () => defaultUnits("weight")
+          required: true, blank: false, label: "BB1E.UNITS.WEIGHT.Label", initial: () => defaultUnits("weight")
         })
-      }, {label: "DND5E.Weight"}),
+      }, {label: "BB1E.Weight"}),
       price: new SchemaField({
         value: new NumberField({
-          required: true, nullable: false, initial: 0, min: 0, label: "DND5E.Price"
+          required: true, nullable: false, initial: 0, min: 0, label: "BB1E.Price"
         }),
         denomination: new StringField({
-          required: true, blank: false, initial: "gp", label: "DND5E.Currency"
+          required: true, blank: false, initial: "gp", label: "BB1E.Currency"
         })
-      }, {label: "DND5E.Price"}),
-      rarity: new StringField({required: true, blank: true, label: "DND5E.Rarity"})
+      }, {label: "BB1E.Price"}),
+      rarity: new StringField({required: true, blank: true, label: "BB1E.Rarity"})
     };
   }
 
@@ -64,18 +64,18 @@ export default class PhysicalItemTemplate extends SystemDataModel {
   static get compendiumBrowserPhysicalItemFilters() {
     return [
       ["price", {
-        label: "DND5E.Price",
+        label: "BB1E.Price",
         type: "range",
         config: {
           keyPath: "system.price.value"
         }
       }],
       ["rarity", {
-        label: "DND5E.Rarity",
+        label: "BB1E.Rarity",
         type: "set",
         config: {
-          blank: game.i18n.localize("DND5E.ItemRarityMundane").capitalize(),
-          choices: Object.entries(CONFIG.DND5E.itemRarity).reduce((obj, [key, label]) => {
+          blank: game.i18n.localize("BB1E.ItemRarityMundane").capitalize(),
+          choices: Object.entries(CONFIG.BB1E.itemRarity).reduce((obj, [key, label]) => {
             obj[key] = { label: label.capitalize() };
             return obj;
           }, {}),
@@ -95,8 +95,8 @@ export default class PhysicalItemTemplate extends SystemDataModel {
    */
   get priceLabel() {
     const { value, denomination } = this.price;
-    const hasPrice = value && (denomination in CONFIG.DND5E.currencies);
-    return hasPrice ? `${value} ${CONFIG.DND5E.currencies[denomination].label}` : null;
+    const hasPrice = value && (denomination in CONFIG.BB1E.currencies);
+    return hasPrice ? `${value} ${CONFIG.BB1E.currencies[denomination].label}` : null;
   }
 
   /* -------------------------------------------- */
@@ -117,12 +117,12 @@ export default class PhysicalItemTemplate extends SystemDataModel {
    */
   get physicalItemSheetFields() {
     return [{
-      label: CONFIG.DND5E.itemRarity[this.rarity],
+      label: CONFIG.BB1E.itemRarity[this.rarity],
       value: this._source.rarity,
       requiresIdentification: true,
       field: this.schema.getField("rarity"),
-      choices: CONFIG.DND5E.itemRarity,
-      blank: "DND5E.Rarity",
+      choices: CONFIG.BB1E.itemRarity,
+      blank: "BB1E.Rarity",
       classes: "item-rarity"
     }];
   }
@@ -135,10 +135,10 @@ export default class PhysicalItemTemplate extends SystemDataModel {
    * Prepare physical item properties.
    */
   preparePhysicalData() {
-    if ( !("gp" in CONFIG.DND5E.currencies) ) return;
+    if ( !("gp" in CONFIG.BB1E.currencies) ) return;
     const { value, denomination } = this.price;
-    const { conversion } = CONFIG.DND5E.currencies[denomination] ?? {};
-    const { gp } = CONFIG.DND5E.currencies;
+    const { conversion } = CONFIG.BB1E.currencies[denomination] ?? {};
+    const { gp } = CONFIG.BB1E.currencies;
     if ( conversion ) {
       const multiplier = gp.conversion / conversion;
       this.price.valueInGP = Math.floor(value * multiplier);
@@ -178,9 +178,9 @@ export default class PhysicalItemTemplate extends SystemDataModel {
    * @param {object} source  The candidate source data from which the model will be constructed.
    */
   static #migrateRarity(source) {
-    if ( !("rarity" in source) || CONFIG.DND5E.itemRarity[source.rarity] ) return;
-    source.rarity = Object.keys(CONFIG.DND5E.itemRarity).find(key =>
-      CONFIG.DND5E.itemRarity[key].toLowerCase() === source.rarity.toLowerCase()
+    if ( !("rarity" in source) || CONFIG.BB1E.itemRarity[source.rarity] ) return;
+    source.rarity = Object.keys(CONFIG.BB1E.itemRarity).find(key =>
+      CONFIG.BB1E.itemRarity[key].toLowerCase() === source.rarity.toLowerCase()
     ) ?? "";
   }
 

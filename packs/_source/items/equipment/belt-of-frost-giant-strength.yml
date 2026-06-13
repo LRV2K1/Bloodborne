@@ -60,7 +60,7 @@ system:
   attuned: false
   identifier: belt-of-frost-giant-strength
 effects:
-  - origin: Compendium.dnd5e.items.ORKf6RRcalrdD6Qp
+  - origin: Compendium.bb1e.items.ORKf6RRcalrdD6Qp
     duration:
       startTime: null
       seconds: null
@@ -86,7 +86,7 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: null
@@ -105,10 +105,10 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.345'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1725037177048
   modifiedTime: 1750697344647
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!ORKf6RRcalrdD6Qp'

@@ -1,5 +1,5 @@
 {
-"DOCUMENT.DND5E": {
+"DOCUMENT.BB1E": {
   "Activity": "Activity",
   "Advancement": "Advancement",
   "Warning": {
@@ -57,21 +57,21 @@
 "TYPES.Item.weaponPl": "Weapons",
 
 "TYPES.RegionBehavior": {
-  "dnd5e.difficultTerrain": "Difficult Terrain",
-  "dnd5e.rotateArea": "Rotate Area"
+  "bb1e.difficultTerrain": "Difficult Terrain",
+  "bb1e.rotateArea": "Rotate Area"
 },
 
-"DND5E.title": "Dungeon & Dragons Fifth Edition",
-"DND5E.AbbreviationCR": "CR",
-"DND5E.AbbreviationConc": "Conc.",
-"DND5E.AbbreviationDC": "DC",
-"DND5E.AbbreviationKg": "kg",
-"DND5E.AbbreviationLR": "LR",
-"DND5E.AbbreviationLevel": "Lvl",
-"DND5E.AbbreviationLbs": "lbs.",
-"DND5E.AbbreviationSR": "SR",
+"BB1E.title": "Dungeon & Dragons Fifth Edition",
+"BB1E.AbbreviationCR": "CR",
+"BB1E.AbbreviationConc": "Conc.",
+"BB1E.AbbreviationDC": "DC",
+"BB1E.AbbreviationKg": "kg",
+"BB1E.AbbreviationLR": "LR",
+"BB1E.AbbreviationLevel": "Lvl",
+"BB1E.AbbreviationLbs": "lbs.",
+"BB1E.AbbreviationSR": "SR",
 
-"DND5E.ABILITY": {
+"BB1E.ABILITY": {
   "Configure": {
     "CheckLabel": "{ability} Check",
     "SaveLabel": "{ability} Save",
@@ -90,66 +90,66 @@
   }
 },
 
-"DND5E.Ability": "Ability",
-"DND5E.Abilities": "Abilities",
-"DND5E.AbilityStr": "Strength",
-"DND5E.AbilityStrAbbr": "str",
-"DND5E.AbilityCon": "Constitution",
-"DND5E.AbilityConAbbr": "con",
-"DND5E.AbilityDex": "Dexterity",
-"DND5E.AbilityDexAbbr": "dex",
-"DND5E.AbilityInt": "Intelligence",
-"DND5E.AbilityIntAbbr": "int",
-"DND5E.AbilityWis": "Wisdom",
-"DND5E.AbilityWisAbbr": "wis",
-"DND5E.AbilityCha": "Charisma",
-"DND5E.AbilityChaAbbr": "cha",
-"DND5E.AbilityHon": "Honor",
-"DND5E.AbilityHonAbbr": "hon",
-"DND5E.AbilitySan": "Sanity",
-"DND5E.AbilitySanAbbr": "san",
-"DND5E.AbilityScore": "Ability Score",
-"DND5E.AbilityScoreShort": "Score",
-"DND5E.AbilityScorePl": "Ability Scores",
-"DND5E.AbilityScoreL": "{ability} Score",
-"DND5E.AbilityScoreMax": "Maximum Ability Score",
-"DND5E.AbilityScoreMaxShort": "Maximum",
-"DND5E.AbilityModifier": "Ability Modifier",
-"DND5E.AbilityModifierShort": "Mod",
-"DND5E.AbilityPromptText": "What type of {ability} check?",
-"DND5E.AbilityPromptTitle": "{ability} Ability Check",
-"DND5E.AbilityUseChargesLabel": "{value} Charges",
-"DND5E.AbilityUseConsumableLabel": "{max} per {per}",
-"DND5E.AbilityUseCast": "Cast Spell",
-"DND5E.AbilityUseUse": "Use Ability",
-"DND5E.AbilityUseConfig": "Usage Configuration",
-"DND5E.AbilityBonuses": "Ability Bonuses",
-"DND5E.AbilityConfigure": "Configure {ability}",
-"DND5E.AbilityConfigureTitle": "Configure {ability} Saving Throws and Checks",
-"DND5E.AbilitySaveConfigure": "{ability} Saving Throws",
-"DND5E.AbilityCheckConfigure": "{ability} Ability Checks",
-"DND5E.AbilityCheckConfigurationHint": "Configure check bonuses.",
-"DND5E.AbilityConfigurationHint": "Configure ability saving throw proficiency, saving throw bonuses, and check bonuses.",
-"DND5E.AbilityCheckBonus": "Check Bonus",
-"DND5E.AbilityCheckGlobalBonusHint": "This bonus applies to all ability checks made by this actor.",
-"DND5E.Action": "Action",
-"DND5E.ActionAbbr": "A",
-"DND5E.ActionPl": "Actions",
-"DND5E.ActionAbil": "Ability Check",
-"DND5E.ActionEnch": "Enchant",
-"DND5E.ActionHeal": "Heal",
-"DND5E.ActionMSAK": "Melee Spell Attack",
-"DND5E.ActionMWAK": "Melee Weapon Attack",
-"DND5E.ActionOther": "Other",
-"DND5E.ActionRSAK": "Ranged Spell Attack",
-"DND5E.ActionRWAK": "Ranged Weapon Attack",
-"DND5E.ActionSave": "Saving Throw",
-"DND5E.ActionSumm": "Summon",
-"DND5E.ActionUtil": "Utility",
-"DND5E.ActionWarningNoItem": "The requested item {item} no longer exists on Actor {name}",
-"DND5E.ActionWarningNoToken": "You must have one or more controlled Tokens in order to use this option.",
+"BB1E.Ability": "Ability",
+"BB1E.Abilities": "Abilities",
+"BB1E.AbilityStr": "Strength",
+"BB1E.AbilityStrAbbr": "str",
+"BB1E.AbilityCon": "Constitution",
+"BB1E.AbilityConAbbr": "con",
+"BB1E.AbilityDex": "Dexterity",
+"BB1E.AbilityDexAbbr": "dex",
+"BB1E.AbilityInt": "Intelligence",
+"BB1E.AbilityIntAbbr": "int",
+"BB1E.AbilityWis": "Wisdom",
+"BB1E.AbilityWisAbbr": "wis",
+"BB1E.AbilityCha": "Charisma",
+"BB1E.AbilityChaAbbr": "cha",
+"BB1E.AbilityHon": "Honor",
+"BB1E.AbilityHonAbbr": "hon",
+"BB1E.AbilitySan": "Sanity",
+"BB1E.AbilitySanAbbr": "san",
+"BB1E.AbilityScore": "Ability Score",
+"BB1E.AbilityScoreShort": "Score",
+"BB1E.AbilityScorePl": "Ability Scores",
+"BB1E.AbilityScoreL": "{ability} Score",
+"BB1E.AbilityScoreMax": "Maximum Ability Score",
+"BB1E.AbilityScoreMaxShort": "Maximum",
+"BB1E.AbilityModifier": "Ability Modifier",
+"BB1E.AbilityModifierShort": "Mod",
+"BB1E.AbilityPromptText": "What type of {ability} check?",
+"BB1E.AbilityPromptTitle": "{ability} Ability Check",
+"BB1E.AbilityUseChargesLabel": "{value} Charges",
+"BB1E.AbilityUseConsumableLabel": "{max} per {per}",
+"BB1E.AbilityUseCast": "Cast Spell",
+"BB1E.AbilityUseUse": "Use Ability",
+"BB1E.AbilityUseConfig": "Usage Configuration",
+"BB1E.AbilityBonuses": "Ability Bonuses",
+"BB1E.AbilityConfigure": "Configure {ability}",
+"BB1E.AbilityConfigureTitle": "Configure {ability} Saving Throws and Checks",
+"BB1E.AbilitySaveConfigure": "{ability} Saving Throws",
+"BB1E.AbilityCheckConfigure": "{ability} Ability Checks",
+"BB1E.AbilityCheckConfigurationHint": "Configure check bonuses.",
+"BB1E.AbilityConfigurationHint": "Configure ability saving throw proficiency, saving throw bonuses, and check bonuses.",
+"BB1E.AbilityCheckBonus": "Check Bonus",
+"BB1E.AbilityCheckGlobalBonusHint": "This bonus applies to all ability checks made by this actor.",
+"BB1E.Action": "Action",
+"BB1E.ActionAbbr": "A",
+"BB1E.ActionPl": "Actions",
+"BB1E.ActionAbil": "Ability Check",
+"BB1E.ActionEnch": "Enchant",
+"BB1E.ActionHeal": "Heal",
+"BB1E.ActionMSAK": "Melee Spell Attack",
+"BB1E.ActionMWAK": "Melee Weapon Attack",
+"BB1E.ActionOther": "Other",
+"BB1E.ActionRSAK": "Ranged Spell Attack",
+"BB1E.ActionRWAK": "Ranged Weapon Attack",
+"BB1E.ActionSave": "Saving Throw",
+"BB1E.ActionSumm": "Summon",
+"BB1E.ActionUtil": "Utility",
+"BB1E.ActionWarningNoItem": "The requested item {item} no longer exists on Actor {name}",
+"BB1E.ActionWarningNoToken": "You must have one or more controlled Tokens in order to use this option.",
 
-"DND5E.ACTIVATION": {
+"BB1E.ACTIVATION": {
   "FIELDS": {
     "activation": {
       "label": "Activation",
@@ -246,7 +246,7 @@
   }
 },
 
-"DND5E.ACTIVEEFFECT": {
+"BB1E.ACTIVEEFFECT": {
   "AttributeKeyTooltip": "For a list of common keys, see <a href=\"{url}\">the wiki</a>.",
   "FIELDS": {
     "statuses": {
@@ -256,7 +256,7 @@
   }
 },
 
-"DND5E.ACTIVITY": {
+"BB1E.ACTIVITY": {
   "Action": {
     "Create": "Create Activity",
     "Delete": "Delete Activity"
@@ -295,7 +295,7 @@
   }
 },
 
-"DND5E.ACTOR": {
+"BB1E.ACTOR": {
   "Warning": {
     "CreateActor": "You must have 'Create New Actors' permission in order to summon directly from a compendium.",
     "InvalidItem": "{itemType} items cannot be added to a {actorType}.",
@@ -304,14 +304,14 @@
   }
 },
 
-"DND5E.ActiveEffectOverrideWarning": "This value is being modified by an Active Effect and cannot be edited. Disable the effect to edit it.",
-"DND5E.Add": "Add",
-"DND5E.AdditionalControls": "Additional Controls",
-"DND5E.AdditionalSettings": "Additional Settings",
-"DND5E.AddEmbeddedItemPromptHint": "Do you want to add these items to your character sheet?",
-"DND5E.Advanced": "Advanced",
+"BB1E.ActiveEffectOverrideWarning": "This value is being modified by an Active Effect and cannot be edited. Disable the effect to edit it.",
+"BB1E.Add": "Add",
+"BB1E.AdditionalControls": "Additional Controls",
+"BB1E.AdditionalSettings": "Additional Settings",
+"BB1E.AddEmbeddedItemPromptHint": "Do you want to add these items to your character sheet?",
+"BB1E.Advanced": "Advanced",
 
-"DND5E.ADVANCEMENT": {
+"BB1E.ADVANCEMENT": {
   "AbilityScoreImprovement": {
     "Action": {
       "Select": "Select Feat"
@@ -706,64 +706,64 @@
   }
 },
 
-"DND5E.AdvancementChoices": "choices",
-"DND5E.AdvancementClassRestriction": "Class Restriction",
-"DND5E.AdvancementClassRestrictionNone": "All Classes",
-"DND5E.AdvancementClassRestrictionPrimary": "Original Class Only",
-"DND5E.AdvancementClassRestrictionSecondary": "Multiclass Only",
-"DND5E.AdvancementConfigurationActionDisable": "Disable Configuration",
-"DND5E.AdvancementConfigurationActionEnable": "Enable Configuration",
-"DND5E.AdvancementConfigurationModeDisabled": "Configuration Disabled",
-"DND5E.AdvancementConfigurationModeEnabled": "Configuration Enabled",
-"DND5E.AdvancementConfigureTitle": "Configure {item} Advancement",
-"DND5E.AdvancementConfigureAllowDrops": "Allow Drops",
-"DND5E.AdvancementConfigureAllowDropsHint": "Should players be able to drop their own choices into this advancement?",
-"DND5E.AdvancementConfigureDropAreaHint": "Drop Items here to add them to the pool from which a player can choose.",
-"DND5E.AdvancementConfiguredComplete": "Fully Configured",
-"DND5E.AdvancementConfiguredIncomplete": "Not Configured",
-"DND5E.AdvancementCustomIcon": "Custom Icon",
-"DND5E.AdvancementCustomTitle": "Custom Title",
-"DND5E.AdvancementDeleteConfirmationLabel": "Remove advancement changes",
-"DND5E.AdvancementDeleteConfirmationMessage": "Deleting this item will also delete all advancement choices made for it. These changes will be removed from your character as long as the checkbox below is checked.",
-"DND5E.AdvancementDeleteConfirmationTitle": "Confirm Deletion",
-"DND5E.AdvancementFlowDropAreaHint": "Drop an Item here to choose it.",
-"DND5E.AdvancementHint": "Hint",
-"DND5E.AdvancementItemTypeInvalidWarning": "{type} items cannot be added with this advancement type.",
-"DND5E.AdvancementLevelHeader": "Level {level}",
-"DND5E.AdvancementLevelAnyHeader": "Any Level",
-"DND5E.AdvancementLevelNoneHeader": "No Level",
-"DND5E.AdvancementLevelDownConfirmationMessage": "Leveling this class down will also undo all advancement choices made for it. These changes will be removed from your character as long as the checkbox below is checked.",
-"DND5E.AdvancementLevelDownConfirmationTitle": "Confirm Leveling Down",
-"DND5E.AdvancementModifyChoices": "Modify Choices",
-"DND5E.AdvancementSaveButton": "Save Advancement",
-"DND5E.AdvancementSelectionCreateButton": "Create Advancement",
-"DND5E.AdvancementSelectionTitle": "Select Advancement Type",
-"DND5E.AdvancementTitle": "Advancement",
-"DND5E.Advantage": "Advantage",
-"DND5E.AdvantageMode": "Advantage Mode",
-"DND5E.Age": "Age",
-"DND5E.Alignment": "Alignment",
-"DND5E.AlignmentCE": "Chaotic Evil",
-"DND5E.AlignmentCG": "Chaotic Good",
-"DND5E.AlignmentCN": "Chaotic Neutral",
-"DND5E.AlignmentLE": "Lawful Evil",
-"DND5E.AlignmentLG": "Lawful Good",
-"DND5E.AlignmentLN": "Lawful Neutral",
-"DND5E.AlignmentNE": "Neutral Evil",
-"DND5E.AlignmentNG": "Neutral Good",
-"DND5E.AlignmentTN": "True Neutral",
-"DND5E.Amount": "Amount",
-"DND5E.Appearance": "Appearance",
-"DND5E.Apply": "Apply",
-"DND5E.Attunement": "Attunement",
-"DND5E.AttunementMax": "Maximum Attuned Items",
-"DND5E.AttunementNone": "Attunement Not Required",
-"DND5E.AttunementOptional": "Optional Attunement",
-"DND5E.AttunementRequired": "Attunement Required",
-"DND5E.AttunementAttuned": "Attuned",
-"DND5E.AttunementOverride": "Override attunement",
-"DND5E.Attuned": "Attuned",
-"DND5E.AreaOfEffect": {
+"BB1E.AdvancementChoices": "choices",
+"BB1E.AdvancementClassRestriction": "Class Restriction",
+"BB1E.AdvancementClassRestrictionNone": "All Classes",
+"BB1E.AdvancementClassRestrictionPrimary": "Original Class Only",
+"BB1E.AdvancementClassRestrictionSecondary": "Multiclass Only",
+"BB1E.AdvancementConfigurationActionDisable": "Disable Configuration",
+"BB1E.AdvancementConfigurationActionEnable": "Enable Configuration",
+"BB1E.AdvancementConfigurationModeDisabled": "Configuration Disabled",
+"BB1E.AdvancementConfigurationModeEnabled": "Configuration Enabled",
+"BB1E.AdvancementConfigureTitle": "Configure {item} Advancement",
+"BB1E.AdvancementConfigureAllowDrops": "Allow Drops",
+"BB1E.AdvancementConfigureAllowDropsHint": "Should players be able to drop their own choices into this advancement?",
+"BB1E.AdvancementConfigureDropAreaHint": "Drop Items here to add them to the pool from which a player can choose.",
+"BB1E.AdvancementConfiguredComplete": "Fully Configured",
+"BB1E.AdvancementConfiguredIncomplete": "Not Configured",
+"BB1E.AdvancementCustomIcon": "Custom Icon",
+"BB1E.AdvancementCustomTitle": "Custom Title",
+"BB1E.AdvancementDeleteConfirmationLabel": "Remove advancement changes",
+"BB1E.AdvancementDeleteConfirmationMessage": "Deleting this item will also delete all advancement choices made for it. These changes will be removed from your character as long as the checkbox below is checked.",
+"BB1E.AdvancementDeleteConfirmationTitle": "Confirm Deletion",
+"BB1E.AdvancementFlowDropAreaHint": "Drop an Item here to choose it.",
+"BB1E.AdvancementHint": "Hint",
+"BB1E.AdvancementItemTypeInvalidWarning": "{type} items cannot be added with this advancement type.",
+"BB1E.AdvancementLevelHeader": "Level {level}",
+"BB1E.AdvancementLevelAnyHeader": "Any Level",
+"BB1E.AdvancementLevelNoneHeader": "No Level",
+"BB1E.AdvancementLevelDownConfirmationMessage": "Leveling this class down will also undo all advancement choices made for it. These changes will be removed from your character as long as the checkbox below is checked.",
+"BB1E.AdvancementLevelDownConfirmationTitle": "Confirm Leveling Down",
+"BB1E.AdvancementModifyChoices": "Modify Choices",
+"BB1E.AdvancementSaveButton": "Save Advancement",
+"BB1E.AdvancementSelectionCreateButton": "Create Advancement",
+"BB1E.AdvancementSelectionTitle": "Select Advancement Type",
+"BB1E.AdvancementTitle": "Advancement",
+"BB1E.Advantage": "Advantage",
+"BB1E.AdvantageMode": "Advantage Mode",
+"BB1E.Age": "Age",
+"BB1E.Alignment": "Alignment",
+"BB1E.AlignmentCE": "Chaotic Evil",
+"BB1E.AlignmentCG": "Chaotic Good",
+"BB1E.AlignmentCN": "Chaotic Neutral",
+"BB1E.AlignmentLE": "Lawful Evil",
+"BB1E.AlignmentLG": "Lawful Good",
+"BB1E.AlignmentLN": "Lawful Neutral",
+"BB1E.AlignmentNE": "Neutral Evil",
+"BB1E.AlignmentNG": "Neutral Good",
+"BB1E.AlignmentTN": "True Neutral",
+"BB1E.Amount": "Amount",
+"BB1E.Appearance": "Appearance",
+"BB1E.Apply": "Apply",
+"BB1E.Attunement": "Attunement",
+"BB1E.AttunementMax": "Maximum Attuned Items",
+"BB1E.AttunementNone": "Attunement Not Required",
+"BB1E.AttunementOptional": "Optional Attunement",
+"BB1E.AttunementRequired": "Attunement Required",
+"BB1E.AttunementAttuned": "Attuned",
+"BB1E.AttunementOverride": "Override attunement",
+"BB1E.Attuned": "Attuned",
+"BB1E.AreaOfEffect": {
   "Label": "Area of Effect",
   "Size": {
     "Label": "Size",
@@ -774,30 +774,30 @@
     "Width": "Width"
   }
 },
-"DND5E.Armor": "Armor",
-"DND5E.ArmorClass": "Armor Class",
-"DND5E.ArmorClassEquipment": "Equipped Armor",
-"DND5E.ArmorClassFlat": "Flat",
-"DND5E.ArmorClassUnarmored": "Unarmored",
-"DND5E.ArmorClassNatural": "Natural Armor",
-"DND5E.ArmorClassMage": "Mage Armor",
-"DND5E.ArmorClassMotionless": "Armor Class while Motionless",
-"DND5E.ArmorClassDraconic": "Draconic Resilience",
-"DND5E.ArmorClassUnarmoredMonk": "Unarmored Defense (Monk)",
-"DND5E.ArmorClassUnarmoredBarbarian": "Unarmored Defense (Barbarian)",
-"DND5E.ArmorClassUnarmoredBard": "Unarmored Defense (Bard)",
-"DND5E.ArmorClassCustom": "Custom Formula",
-"DND5E.ArmorConfig": "Configure Armor",
-"DND5E.ArmorConfigHint": "Fill in the above box to override automatically calculated armor class.",
-"DND5E.ArmorClassCalculation": "Calculation",
-"DND5E.ArmorClassFormula": "Formula",
-"DND5E.ArmorHeavyProficiency": "Heavy",
-"DND5E.ArmorLightProficiency": "Light",
-"DND5E.ArmorMediumProficiency": "Medium",
-"DND5E.ArmorValue": "Armor Value",
-"DND5E.AC": "AC",
+"BB1E.Armor": "Armor",
+"BB1E.ArmorClass": "Armor Class",
+"BB1E.ArmorClassEquipment": "Equipped Armor",
+"BB1E.ArmorClassFlat": "Flat",
+"BB1E.ArmorClassUnarmored": "Unarmored",
+"BB1E.ArmorClassNatural": "Natural Armor",
+"BB1E.ArmorClassMage": "Mage Armor",
+"BB1E.ArmorClassMotionless": "Armor Class while Motionless",
+"BB1E.ArmorClassDraconic": "Draconic Resilience",
+"BB1E.ArmorClassUnarmoredMonk": "Unarmored Defense (Monk)",
+"BB1E.ArmorClassUnarmoredBarbarian": "Unarmored Defense (Barbarian)",
+"BB1E.ArmorClassUnarmoredBard": "Unarmored Defense (Bard)",
+"BB1E.ArmorClassCustom": "Custom Formula",
+"BB1E.ArmorConfig": "Configure Armor",
+"BB1E.ArmorConfigHint": "Fill in the above box to override automatically calculated armor class.",
+"BB1E.ArmorClassCalculation": "Calculation",
+"BB1E.ArmorClassFormula": "Formula",
+"BB1E.ArmorHeavyProficiency": "Heavy",
+"BB1E.ArmorLightProficiency": "Light",
+"BB1E.ArmorMediumProficiency": "Medium",
+"BB1E.ArmorValue": "Armor Value",
+"BB1E.AC": "AC",
 
-"DND5E.ATTACK": {
+"BB1E.ATTACK": {
   "Title": {
     "one": "Attack",
     "other": "Attacks"
@@ -888,16 +888,16 @@
   }
 },
 
-"DND5E.Attack": "Attack",
-"DND5E.AttackPl": "Attacks",
-"DND5E.AttackRoll": "Attack Roll",
-"DND5E.Attributes": "Attributes",
-"DND5E.AttrConcentration": {
+"BB1E.Attack": "Attack",
+"BB1E.AttackPl": "Attacks",
+"BB1E.AttackRoll": "Attack Roll",
+"BB1E.Attributes": "Attributes",
+"BB1E.AttrConcentration": {
   "Limit": "Limit"
 },
-"DND5E.Automatic": "Automatic",
-"DND5E.AutomaticValue": "Automatic ({value})",
-"DND5E.Award": {
+"BB1E.Automatic": "Automatic",
+"BB1E.AutomaticValue": "Automatic ({value})",
+"BB1E.Award": {
   "Title": "Distribute Award",
   "Action": "Award",
   "Distribution": {
@@ -910,11 +910,11 @@
   "NotGMError": "The /award command is only available to GMs.",
   "UnrecognizedWarning": "Unable to parse {commands}. The /award command should be used with XP & currencies values such as '/award 10gp 50xp'."
 },
-"DND5E.Background": "Background",
-"DND5E.BackgroundAdd": "Add Background",
-"DND5E.BackgroundName": "Background Name",
+"BB1E.Background": "Background",
+"BB1E.BackgroundAdd": "Add Background",
+"BB1E.BackgroundName": "Background Name",
 
-"DND5E.Bastion": {
+"BB1E.Bastion": {
   "Action": {
     "BastionTurn": "Advance Bastion Turn"
   },
@@ -969,19 +969,19 @@
   }
 },
 
-"DND5E.Biography": "Biography",
-"DND5E.BiographyPublic": "Public Biography",
-"DND5E.BiopgrahyPublicEdit": "Edit Public Biography",
-"DND5E.Bonds": "Bonds",
-"DND5E.Bonus": "Bonus",
-"DND5E.BonusAction": "Bonus Action",
-"DND5E.BonusActionAbbr": "BA",
-"DND5E.BonusAttack": "Attack Bonus",
-"DND5E.BonusDamage": "Damage Bonus",
-"DND5E.BonusSaveForm": "Update Bonuses",
-"DND5E.BonusTitle": "Configure Actor Bonuses",
+"BB1E.Biography": "Biography",
+"BB1E.BiographyPublic": "Public Biography",
+"BB1E.BiopgrahyPublicEdit": "Edit Public Biography",
+"BB1E.Bonds": "Bonds",
+"BB1E.Bonus": "Bonus",
+"BB1E.BonusAction": "Bonus Action",
+"BB1E.BonusActionAbbr": "BA",
+"BB1E.BonusAttack": "Attack Bonus",
+"BB1E.BonusDamage": "Damage Bonus",
+"BB1E.BonusSaveForm": "Update Bonuses",
+"BB1E.BonusTitle": "Configure Actor Bonuses",
 
-"DND5E.BONUSES": {
+"BB1E.BONUSES": {
   "FIELDS": {
     "bonuses": {
       "label": "Global Bonuses",
@@ -1044,7 +1044,7 @@
   }
 },
 
-"DND5E.CAST": {
+"BB1E.CAST": {
   "Title": "Cast",
   "FIELDS": {
     "spell": {
@@ -1096,10 +1096,10 @@
   }
 },
 
-"DND5E.Casting": "Casting",
-"DND5E.Conditions": "Conditions",
+"BB1E.Casting": "Casting",
+"BB1E.Conditions": "Conditions",
 
-"DND5E.CONTAINER": {
+"BB1E.CONTAINER": {
   "Details": "Container Details",
   "FIELDS": {
     "capacity": {
@@ -1132,7 +1132,7 @@
   }
 },
 
-"DND5E.Controls": {
+"BB1E.Controls": {
   "Hint": "Enable various hints throughout the UI for certain mouse and keyboard controls.",
   "LeftClick": "Left Click",
   "LockHint": "Middle-click to lock",
@@ -1142,20 +1142,20 @@
     "FastForwardHint": "<kbd>Shift</kbd> + <left-click> the item to skip this dialog"
   }
 },
-"DND5E.Challenge": "Challenge",
-"DND5E.ChallengeRating": "Challenge Rating",
-"DND5E.Charged": "Charged",
-"DND5E.Charges": "Charges",
-"DND5E.ChatContextDamage": "Apply As Damage",
-"DND5E.ChatContextHealing": "Apply As Healing",
-"DND5E.ChatContextTempHP": "Apply As Temporary HP",
-"DND5E.ChatContextDoubleDamage": "Apply Double As Damage",
-"DND5E.ChatContextHalfDamage": "Apply Half As Damage",
-"DND5E.ChatContextSelectHit": "Select Hit Targets",
-"DND5E.ChatContextSelectMiss": "Select Missed Targets",
-"DND5E.ChatFlavor": "Chat Message Flavor",
+"BB1E.Challenge": "Challenge",
+"BB1E.ChallengeRating": "Challenge Rating",
+"BB1E.Charged": "Charged",
+"BB1E.Charges": "Charges",
+"BB1E.ChatContextDamage": "Apply As Damage",
+"BB1E.ChatContextHealing": "Apply As Healing",
+"BB1E.ChatContextTempHP": "Apply As Temporary HP",
+"BB1E.ChatContextDoubleDamage": "Apply Double As Damage",
+"BB1E.ChatContextHalfDamage": "Apply Half As Damage",
+"BB1E.ChatContextSelectHit": "Select Hit Targets",
+"BB1E.ChatContextSelectMiss": "Select Missed Targets",
+"BB1E.ChatFlavor": "Chat Message Flavor",
 
-"DND5E.CHATMESSAGE": {
+"BB1E.CHATMESSAGE": {
   "Activities": "Activities",
   "Deltas": {
     "Recovery": "Recovery"
@@ -1172,7 +1172,7 @@
   }
 },
 
-"DND5E.CHECK": {
+"BB1E.CHECK": {
   "Title": "Check",
   "FIELDS": {
     "check": {
@@ -1201,9 +1201,9 @@
   "ThisTool": "This Tool"
 },
 
-"DND5E.CheckBonus": "Check Bonus",
+"BB1E.CheckBonus": "Check Bonus",
 
-"DND5E.CLASS": {
+"BB1E.CLASS": {
   "Multiclass": {
     "Title": "Multiclassing"
   },
@@ -1237,32 +1237,32 @@
   }
 },
 
-"DND5E.ClassAdd": "Add Class",
-"DND5E.ClassIdentifier": "Class Identifier",
-"DND5E.ClassIdentifierHint": "This class's data will be accessible using <strong>@classes.{identifier}</strong> in roll formulas.",
-"DND5E.ClassLevels": "Class Levels",
-"DND5E.ClassMakeOriginal": "Original Class",
-"DND5E.ClassMakeOriginalHint": "First class taken by character used to determine certain class traits when multiclassing.",
-"DND5E.ClassName": "Class Name",
-"DND5E.ClassOriginal": "Original Class",
-"DND5E.ClassSaves": "Saving Throws",
-"DND5E.Confirm": "Confirm",
+"BB1E.ClassAdd": "Add Class",
+"BB1E.ClassIdentifier": "Class Identifier",
+"BB1E.ClassIdentifierHint": "This class's data will be accessible using <strong>@classes.{identifier}</strong> in roll formulas.",
+"BB1E.ClassLevels": "Class Levels",
+"BB1E.ClassMakeOriginal": "Original Class",
+"BB1E.ClassMakeOriginalHint": "First class taken by character used to determine certain class traits when multiclassing.",
+"BB1E.ClassName": "Class Name",
+"BB1E.ClassOriginal": "Original Class",
+"BB1E.ClassSaves": "Saving Throws",
+"BB1E.Confirm": "Confirm",
 
-"DND5E.COMBAT": {
+"BB1E.COMBAT": {
   "Group": {
     "ActiveCount": "{current} of {combatants}",
     "Title": "{name} Group"
   }
 },
 
-"DND5E.COMBATANT": {
+"BB1E.COMBATANT": {
   "Counted": {
     "one": "{number} combatant",
     "other": "{number} combatants"
   }
 },
 
-"DND5E.CompendiumBrowser": {
+"BB1E.CompendiumBrowser": {
   "Title": "Compendium Browser",
   "Action": {
     "Open": "Open Compendium Browser"
@@ -1316,98 +1316,98 @@
   },
   "Locked": "Locked"
 },
-"DND5E.ComponentMaterial": "Material",
-"DND5E.ComponentMaterialAbbr": "M",
-"DND5E.ComponentSomatic": "Somatic",
-"DND5E.ComponentSomaticAbbr": "S",
-"DND5E.ComponentVerbal": "Verbal",
-"DND5E.ComponentVerbalAbbr": "V",
-"DND5E.Components": "Components",
-"DND5E.Container": "Container",
-"DND5E.ContainerDeleteMessage": "This container will be permanently deleted and cannot be recovered and the {count} items contained within will be moved out.",
-"DND5E.ContainerDeleteContents": "Also delete all items within the container.",
-"DND5E.ContainerMaxDepth": "Containers cannot be nested more than {depth} levels deep.",
-"DND5E.ContainerRecursiveError": "Containers cannot contain themselves.",
-"DND5E.Contents": "Contents",
-"DND5E.ContextMenuActionEdit": "Edit",
-"DND5E.ContextMenuActionDuplicate": "Duplicate",
-"DND5E.ContextMenuActionDelete": "Delete",
-"DND5E.ContextMenuActionEquip": "Equip",
-"DND5E.ContextMenuActionUnequip": "Unequip",
-"DND5E.ContextMenuActionPrepare": "Prepare",
-"DND5E.ContextMenuActionExpendCharge": "Uncharge",
-"DND5E.ContextMenuActionCharge": "Charge",
-"DND5E.ContextMenuActionUnprepare": "Unprepare",
-"DND5E.ContextMenuActionAttune": "Attune",
-"DND5E.ContextMenuActionUnattune": "Unattune",
-"DND5E.ContextMenuActionEnable": "Enable",
-"DND5E.ContextMenuActionDisable": "Disable",
-"DND5E.ContextMenuActionView": "View",
-"DND5E.Contiguous": "Contiguous",
-"DND5E.ConBlinded": "Blinded",
-"DND5E.ConCharmed": "Charmed",
-"DND5E.ConDeafened": "Deafened",
-"DND5E.ConDiseased": "Diseased",
-"DND5E.CONDITIONS": {
+"BB1E.ComponentMaterial": "Material",
+"BB1E.ComponentMaterialAbbr": "M",
+"BB1E.ComponentSomatic": "Somatic",
+"BB1E.ComponentSomaticAbbr": "S",
+"BB1E.ComponentVerbal": "Verbal",
+"BB1E.ComponentVerbalAbbr": "V",
+"BB1E.Components": "Components",
+"BB1E.Container": "Container",
+"BB1E.ContainerDeleteMessage": "This container will be permanently deleted and cannot be recovered and the {count} items contained within will be moved out.",
+"BB1E.ContainerDeleteContents": "Also delete all items within the container.",
+"BB1E.ContainerMaxDepth": "Containers cannot be nested more than {depth} levels deep.",
+"BB1E.ContainerRecursiveError": "Containers cannot contain themselves.",
+"BB1E.Contents": "Contents",
+"BB1E.ContextMenuActionEdit": "Edit",
+"BB1E.ContextMenuActionDuplicate": "Duplicate",
+"BB1E.ContextMenuActionDelete": "Delete",
+"BB1E.ContextMenuActionEquip": "Equip",
+"BB1E.ContextMenuActionUnequip": "Unequip",
+"BB1E.ContextMenuActionPrepare": "Prepare",
+"BB1E.ContextMenuActionExpendCharge": "Uncharge",
+"BB1E.ContextMenuActionCharge": "Charge",
+"BB1E.ContextMenuActionUnprepare": "Unprepare",
+"BB1E.ContextMenuActionAttune": "Attune",
+"BB1E.ContextMenuActionUnattune": "Unattune",
+"BB1E.ContextMenuActionEnable": "Enable",
+"BB1E.ContextMenuActionDisable": "Disable",
+"BB1E.ContextMenuActionView": "View",
+"BB1E.Contiguous": "Contiguous",
+"BB1E.ConBlinded": "Blinded",
+"BB1E.ConCharmed": "Charmed",
+"BB1E.ConDeafened": "Deafened",
+"BB1E.ConDiseased": "Diseased",
+"BB1E.CONDITIONS": {
   "RiderConditions": {
     "label": "Separate Status Conditions",
     "hint": "When this Active Effect is applied, these additional status conditions will be applied separately."
   }
 },
-"DND5E.ConExhaustion": "Exhaustion",
-"DND5E.ConFrightened": "Frightened",
-"DND5E.ConGrappled": "Grappled",
-"DND5E.ConImm": "Condition Immunities",
-"DND5E.ConIncapacitated": "Incapacitated",
-"DND5E.ConInvisible": "Invisible",
-"DND5E.ConParalyzed": "Paralyzed",
-"DND5E.ConPetrified": "Petrified",
-"DND5E.ConPoisoned": "Poisoned",
-"DND5E.ConProne": "Prone",
-"DND5E.ConRestrained": "Restrained",
-"DND5E.ConStunned": "Stunned",
-"DND5E.ConUnconscious": "Unconscious",
-"DND5E.Concentration": "Concentration",
-"DND5E.ConcentrationAbbr": "C",
-"DND5E.ConcentrationBreak": "Break Concentration",
-"DND5E.ConcentrationBreakWarning": "Breaking concentration on an effect that is active on other creatures requires an active GM to be present.",
-"DND5E.ConcentrationBonus": "Concentration Bonus",
-"DND5E.ConcentrationDuration": "Concentration, up to {duration}",
-"DND5E.ConcentratingOn": "You are maintaining concentration on the effects of the '{name}' {type}.",
-"DND5E.ConcentratingEndChoice": "You are concentrating on effects from more than one source. Pick which effect to end.",
-"DND5E.ConcentratingMissingItem": "The effect that is concentrated on and to be replaced does not exist.",
-"DND5E.ConcentratingLimited": "You are not able to begin concentrating on an additional effect.",
-"DND5E.ConcentrationLimit": "Concentration Limit",
-"DND5E.ConcentratingEnd": "End Concentration",
-"DND5E.ConcentratingItemless": "Concentration With No Source",
-"DND5E.ConcentratingWarnLimit": "You cannot maintain concentration on more effects!",
-"DND5E.ConcentratingWarnLimitOptional": "You may end concentration on one of your maintained effects to use this item.",
-"DND5E.ConcentratingWarnLimitZero": "You are not able to maintain concentration on any effects!",
-"DND5E.ConcentrationConfigurationHint": "Configure concentration modifiers and bonuses which apply to this creature.",
-"DND5E.ConsumeTitle": "Resource Consumption",
-"DND5E.ConsumeAmount": "Consumption Amount",
-"DND5E.ConsumeHint": {
+"BB1E.ConExhaustion": "Exhaustion",
+"BB1E.ConFrightened": "Frightened",
+"BB1E.ConGrappled": "Grappled",
+"BB1E.ConImm": "Condition Immunities",
+"BB1E.ConIncapacitated": "Incapacitated",
+"BB1E.ConInvisible": "Invisible",
+"BB1E.ConParalyzed": "Paralyzed",
+"BB1E.ConPetrified": "Petrified",
+"BB1E.ConPoisoned": "Poisoned",
+"BB1E.ConProne": "Prone",
+"BB1E.ConRestrained": "Restrained",
+"BB1E.ConStunned": "Stunned",
+"BB1E.ConUnconscious": "Unconscious",
+"BB1E.Concentration": "Concentration",
+"BB1E.ConcentrationAbbr": "C",
+"BB1E.ConcentrationBreak": "Break Concentration",
+"BB1E.ConcentrationBreakWarning": "Breaking concentration on an effect that is active on other creatures requires an active GM to be present.",
+"BB1E.ConcentrationBonus": "Concentration Bonus",
+"BB1E.ConcentrationDuration": "Concentration, up to {duration}",
+"BB1E.ConcentratingOn": "You are maintaining concentration on the effects of the '{name}' {type}.",
+"BB1E.ConcentratingEndChoice": "You are concentrating on effects from more than one source. Pick which effect to end.",
+"BB1E.ConcentratingMissingItem": "The effect that is concentrated on and to be replaced does not exist.",
+"BB1E.ConcentratingLimited": "You are not able to begin concentrating on an additional effect.",
+"BB1E.ConcentrationLimit": "Concentration Limit",
+"BB1E.ConcentratingEnd": "End Concentration",
+"BB1E.ConcentratingItemless": "Concentration With No Source",
+"BB1E.ConcentratingWarnLimit": "You cannot maintain concentration on more effects!",
+"BB1E.ConcentratingWarnLimitOptional": "You may end concentration on one of your maintained effects to use this item.",
+"BB1E.ConcentratingWarnLimitZero": "You are not able to maintain concentration on any effects!",
+"BB1E.ConcentrationConfigurationHint": "Configure concentration modifiers and bonuses which apply to this creature.",
+"BB1E.ConsumeTitle": "Resource Consumption",
+"BB1E.ConsumeAmount": "Consumption Amount",
+"BB1E.ConsumeHint": {
   "Attribute": "Attribute to consume (e.g. currency.gp)",
   "Item": "UUID of target in compendium"
 },
-"DND5E.ConsumeTarget": "Consumption Target",
-"DND5E.ConsumeType": "Consumption Category",
-"DND5E.ConsumeAmmunition": "Ammunition",
-"DND5E.ConsumeAttribute": "Attribute",
-"DND5E.ConsumeHitDice": "Hit Dice",
-"DND5E.ConsumeHitDiceLargest": "Largest Available",
-"DND5E.ConsumeHitDiceLargestLong": "Largest Hit Dice Available",
-"DND5E.ConsumeHitDiceSmallest": "Smallest Available",
-"DND5E.ConsumeHitDiceSmallestLong": "Smallest Hit Dice Available",
-"DND5E.ConsumeMaterial": "Material",
-"DND5E.ConsumeCharges": "Item Uses",
-"DND5E.ConsumeResource": "Consume Resource?",
-"DND5E.ConsumeRecharge": "Consume Recharge?",
-"DND5E.ConsumeScaling": "Resource Scaling",
-"DND5E.ConsumeScalingLabel": "Use Resources",
-"DND5E.ConsumeScalingTooltip": "If checked, consuming additional resources will increase the level the spell is cast at.",
+"BB1E.ConsumeTarget": "Consumption Target",
+"BB1E.ConsumeType": "Consumption Category",
+"BB1E.ConsumeAmmunition": "Ammunition",
+"BB1E.ConsumeAttribute": "Attribute",
+"BB1E.ConsumeHitDice": "Hit Dice",
+"BB1E.ConsumeHitDiceLargest": "Largest Available",
+"BB1E.ConsumeHitDiceLargestLong": "Largest Hit Dice Available",
+"BB1E.ConsumeHitDiceSmallest": "Smallest Available",
+"BB1E.ConsumeHitDiceSmallestLong": "Smallest Hit Dice Available",
+"BB1E.ConsumeMaterial": "Material",
+"BB1E.ConsumeCharges": "Item Uses",
+"BB1E.ConsumeResource": "Consume Resource?",
+"BB1E.ConsumeRecharge": "Consume Recharge?",
+"BB1E.ConsumeScaling": "Resource Scaling",
+"BB1E.ConsumeScalingLabel": "Use Resources",
+"BB1E.ConsumeScalingTooltip": "If checked, consuming additional resources will increase the level the spell is cast at.",
 
-"DND5E.CONSUMABLE": {
+"BB1E.CONSUMABLE": {
   "FIELDS": {
     "damage": {
       "label": "Ammunition Damage",
@@ -1470,13 +1470,13 @@
   }
 },
 
-"DND5E.ConsumableUseWarnStart": "This consumable has",
-"DND5E.ConsumableUseWarnEnd": "of the current unit",
-"DND5E.ConsumableUnitWarn": "units remaining",
-"DND5E.ConsumableLastChargeWarn": "This is the last charge of this unit and consuming it will also reduce the item's quantity by 1",
-"DND5E.ConsumableWithoutCharges": "available units to use",
+"BB1E.ConsumableUseWarnStart": "This consumable has",
+"BB1E.ConsumableUseWarnEnd": "of the current unit",
+"BB1E.ConsumableUnitWarn": "units remaining",
+"BB1E.ConsumableLastChargeWarn": "This is the last charge of this unit and consuming it will also reduce the item's quantity by 1",
+"BB1E.ConsumableWithoutCharges": "available units to use",
 
-"DND5E.CONSUMPTION": {
+"BB1E.CONSUMPTION": {
   "FIELDS": {
     "consumption": {
       "label": "Consumption",
@@ -1619,69 +1619,69 @@
   }
 },
 
-"DND5E.Consumed": "Consumed",
-"DND5E.Copy": "Copy Text",
-"DND5E.Copied": "Copied {value}",
-"DND5E.Cover": "Cover",
-"DND5E.CoverHalf": "Half",
-"DND5E.CoverThreeQuarters": "Three Quarters",
-"DND5E.CoverTotal": "Total",
-"DND5E.Cost": "Cost",
-"DND5E.CostGP": "Cost (GP)",
-"DND5E.CreatureAberration": "Aberration",
-"DND5E.CreatureAberrationPl": "Aberrations",
-"DND5E.CreatureBeast": "Beast",
-"DND5E.CreatureBeastPl": "Beasts",
-"DND5E.CreatureCelestial": "Celestial",
-"DND5E.CreatureCelestialPl": "Celestials",
-"DND5E.CreatureConstruct": "Construct",
-"DND5E.CreatureConstructPl": "Constructs",
-"DND5E.CreatureDragon": "Dragon",
-"DND5E.CreatureDragonPl": "Dragons",
-"DND5E.CreatureElemental": "Elemental",
-"DND5E.CreatureElementalPl": "Elementals",
-"DND5E.CreatureFey": "Fey",
-"DND5E.CreatureFeyPl": "Fey",
-"DND5E.CreatureFiend": "Fiend",
-"DND5E.CreatureFiendPl": "Fiends",
-"DND5E.CreatureGiant": "Giant",
-"DND5E.CreatureGiantPl": "Giants",
-"DND5E.CreatureHumanoid": "Humanoid",
-"DND5E.CreatureHumanoidPl": "Humanoids",
-"DND5E.CreatureMonstrosity": "Monstrosity",
-"DND5E.CreatureMonstrosityPl": "Monstrosities",
-"DND5E.CreatureOoze": "Ooze",
-"DND5E.CreatureOozePl": "Oozes",
-"DND5E.CreaturePlant": "Plant",
-"DND5E.CreaturePlantPl": "Plants",
-"DND5E.CreatureType": "Creature Type",
-"DND5E.CreatureTypeTitle": "Configure Creature Type",
-"DND5E.CreatureSwarm": "Swarm",
-"DND5E.CreatureSwarmSize": "Swarm Size",
-"DND5E.CreatureSwarmPhrase": "Swarm of {size} {type}",
-"DND5E.CreatureTag": "{size} {type}, {alignment}",
-"DND5E.CreatureTypeConfig": "Configure Creature Type",
-"DND5E.CreatureTypeSelectorCustom": "Custom Type",
-"DND5E.CreatureTypeSelectorSubtype": "Subtype",
-"DND5E.CreatureUndead": "Undead",
-"DND5E.CreatureUndeadPl": "Undead",
-"DND5E.Crewed": "Crewed",
-"DND5E.Critical": "Critical",
-"DND5E.CriticalHit": "Critical Hit",
-"DND5E.PowerfulCritical": "Powerful Critical",
-"DND5E.CRLabel": "CR {cr}",
-"DND5E.Currency": "Currency",
-"DND5E.CurrencyAbbrCP": "cp",
-"DND5E.CurrencyAbbrEP": "ep",
-"DND5E.CurrencyAbbrGP": "gp",
-"DND5E.CurrencyAbbrPP": "pp",
-"DND5E.CurrencyAbbrSP": "sp",
-"DND5E.CurrencyCP": "Copper",
-"DND5E.CurrencyEP": "Electrum",
-"DND5E.CurrencyGP": "Gold",
-"DND5E.CurrencyPP": "Platinum",
-"DND5E.CurrencySP": "Silver",
-"DND5E.CurrencyManager": {
+"BB1E.Consumed": "Consumed",
+"BB1E.Copy": "Copy Text",
+"BB1E.Copied": "Copied {value}",
+"BB1E.Cover": "Cover",
+"BB1E.CoverHalf": "Half",
+"BB1E.CoverThreeQuarters": "Three Quarters",
+"BB1E.CoverTotal": "Total",
+"BB1E.Cost": "Cost",
+"BB1E.CostGP": "Cost (GP)",
+"BB1E.CreatureAberration": "Aberration",
+"BB1E.CreatureAberrationPl": "Aberrations",
+"BB1E.CreatureBeast": "Beast",
+"BB1E.CreatureBeastPl": "Beasts",
+"BB1E.CreatureCelestial": "Celestial",
+"BB1E.CreatureCelestialPl": "Celestials",
+"BB1E.CreatureConstruct": "Construct",
+"BB1E.CreatureConstructPl": "Constructs",
+"BB1E.CreatureDragon": "Dragon",
+"BB1E.CreatureDragonPl": "Dragons",
+"BB1E.CreatureElemental": "Elemental",
+"BB1E.CreatureElementalPl": "Elementals",
+"BB1E.CreatureFey": "Fey",
+"BB1E.CreatureFeyPl": "Fey",
+"BB1E.CreatureFiend": "Fiend",
+"BB1E.CreatureFiendPl": "Fiends",
+"BB1E.CreatureGiant": "Giant",
+"BB1E.CreatureGiantPl": "Giants",
+"BB1E.CreatureHumanoid": "Humanoid",
+"BB1E.CreatureHumanoidPl": "Humanoids",
+"BB1E.CreatureMonstrosity": "Monstrosity",
+"BB1E.CreatureMonstrosityPl": "Monstrosities",
+"BB1E.CreatureOoze": "Ooze",
+"BB1E.CreatureOozePl": "Oozes",
+"BB1E.CreaturePlant": "Plant",
+"BB1E.CreaturePlantPl": "Plants",
+"BB1E.CreatureType": "Creature Type",
+"BB1E.CreatureTypeTitle": "Configure Creature Type",
+"BB1E.CreatureSwarm": "Swarm",
+"BB1E.CreatureSwarmSize": "Swarm Size",
+"BB1E.CreatureSwarmPhrase": "Swarm of {size} {type}",
+"BB1E.CreatureTag": "{size} {type}, {alignment}",
+"BB1E.CreatureTypeConfig": "Configure Creature Type",
+"BB1E.CreatureTypeSelectorCustom": "Custom Type",
+"BB1E.CreatureTypeSelectorSubtype": "Subtype",
+"BB1E.CreatureUndead": "Undead",
+"BB1E.CreatureUndeadPl": "Undead",
+"BB1E.Crewed": "Crewed",
+"BB1E.Critical": "Critical",
+"BB1E.CriticalHit": "Critical Hit",
+"BB1E.PowerfulCritical": "Powerful Critical",
+"BB1E.CRLabel": "CR {cr}",
+"BB1E.Currency": "Currency",
+"BB1E.CurrencyAbbrCP": "cp",
+"BB1E.CurrencyAbbrEP": "ep",
+"BB1E.CurrencyAbbrGP": "gp",
+"BB1E.CurrencyAbbrPP": "pp",
+"BB1E.CurrencyAbbrSP": "sp",
+"BB1E.CurrencyCP": "Copper",
+"BB1E.CurrencyEP": "Electrum",
+"BB1E.CurrencyGP": "Gold",
+"BB1E.CurrencyPP": "Platinum",
+"BB1E.CurrencySP": "Silver",
+"BB1E.CurrencyManager": {
   "Title": "Manage Currency",
   "Convert": {
     "Label": "Convert",
@@ -1698,9 +1698,9 @@
     "Half": "Half"
   }
 },
-"DND5E.Current": "Current",
+"BB1E.Current": "Current",
 
-"DND5E.DAMAGE": {
+"BB1E.DAMAGE": {
   "Title": "Damage",
   "FIELDS": {
     "damage": {
@@ -1783,14 +1783,14 @@
   }
 },
 
-"DND5E.DamImm": "Damage Immunities",
-"DND5E.DamMod": "Damage Modification",
-"DND5E.DamRes": "Damage Resistances",
-"DND5E.DamVuln": "Damage Vulnerabilities",
-"DND5E.Damage": "Damage",
-"DND5E.DamageAcid": "Acid",
-"DND5E.DamageAll": "All Damage",
-"DND5E.DamageApplication": {
+"BB1E.DamImm": "Damage Immunities",
+"BB1E.DamMod": "Damage Modification",
+"BB1E.DamRes": "Damage Resistances",
+"BB1E.DamVuln": "Damage Vulnerabilities",
+"BB1E.Damage": "Damage",
+"BB1E.DamageAcid": "Acid",
+"BB1E.DamageAll": "All Damage",
+"BB1E.DamageApplication": {
   "Change": {
     "Modification": "{type} Modification",
     "Immunity": "{type} Immunity",
@@ -1800,87 +1800,87 @@
   "Downgrading": "Downgrading {source} to Resistance",
   "Ignoring": "Ignoring {source}"
 },
-"DND5E.DamageBludgeoning": "Bludgeoning",
-"DND5E.DamageCold": "Cold",
-"DND5E.DamageFire": "Fire",
-"DND5E.DamageForce": "Force",
-"DND5E.DamageLightning": "Lightning",
-"DND5E.DamageModification": {
+"BB1E.DamageBludgeoning": "Bludgeoning",
+"BB1E.DamageCold": "Cold",
+"BB1E.DamageFire": "Fire",
+"BB1E.DamageForce": "Force",
+"BB1E.DamageLightning": "Lightning",
+"BB1E.DamageModification": {
   "Label": "Damage Modification",
   "Hint": "Formulas for amounts that will be added to typed damage applied to this actor. Negative values will reduce the damage taken.",
   "BypassHint": "These weapon properties will bypass damage modification for physical damage."
 },
-"DND5E.DamageNecrotic": "Necrotic",
-"DND5E.DamagePiercing": "Piercing",
-"DND5E.DamagePhysical": "Non-Magical Physical",
-"DND5E.DamagePhysicalBypass": "Physical Bypasses",
-"DND5E.DamagePhysicalBypassHint": "These weapon properties will bypass damage resistance for physical damage.",
-"DND5E.DamagePhysicalBypasses": "{damageTypes} from attacks that are not {bypassTypes}",
-"DND5E.DamagePhysicalBypassesShort": "Bypassed by {type} Sources",
-"DND5E.DamagePoison": "Poison",
-"DND5E.DamagePsychic": "Psychic",
-"DND5E.DamageRadiant": "Radiant",
-"DND5E.DamageRoll": "Damage Roll",
-"DND5E.DamageSlashing": "Slashing",
-"DND5E.DamageThreshold": "Damage Threshold",
-"DND5E.DamageThunder": "Thunder",
-"DND5E.DamageType": "Damage Type",
-"DND5E.DamageTypes": "Damage Types",
-"DND5E.Dawn": "Dawn",
-"DND5E.Day": "Day",
-"DND5E.DeathSave": "Death Saves",
-"DND5E.DeathSaveBonus": "Death Save Bonus",
-"DND5E.DeathSaveConfigure": "Configure Death Saves",
-"DND5E.DeathSaveCriticalSuccess": "{name} critically succeeded on a death saving throw and has regained 1 Hit Point!",
-"DND5E.DeathSaveHide": "Hide Death Saves",
-"DND5E.DeathSaveShow": "Show Death Saves",
-"DND5E.DeathSaveSuccess": "{name} has survived with 3 death save successes and is now stable!",
-"DND5E.DeathSaveSuccessLabel": "Death Save Success",
-"DND5E.DeathSaveSuccessLabelN.one": "1st death save success",
-"DND5E.DeathSaveSuccessLabelN.two": "2nd death save success",
-"DND5E.DeathSaveSuccessLabelN.few": "3rd death save success",
-"DND5E.DeathSaveSuccesses": "Successes",
-"DND5E.DeathSaveFailure": "{name} has died with 3 death save failures!",
-"DND5E.DeathSaveFailureLabel": "Death Save Failure",
-"DND5E.DeathSaveFailureLabelN.one": "1st death save failure",
-"DND5E.DeathSaveFailureLabelN.two": "2nd death save failure",
-"DND5E.DeathSaveFailureLabelN.few": "3rd death save failure",
-"DND5E.DeathSaveFailures": "Failures",
-"DND5E.DeathSaveRoll": "Roll a Death Saving Throw",
-"DND5E.DeathSavingThrow": "Death Saving Throw",
-"DND5E.DeathSaveUnnecessary": "You do not need to roll death saves because you have a positive number of hit points or have already reached 3 successes or failures.",
-"DND5E.Default": "Default",
-"DND5E.DefaultSpecific": "Default ({default})",
-"DND5E.DefaultAbilityCheck": "Default Ability Check",
-"DND5E.Denomination": "Denomination",
-"DND5E.Description": "Description",
-"DND5E.DescriptionChat": "Chat Description",
-"DND5E.DescriptionEdit": "Edit {description}",
-"DND5E.DescriptionSummary": "Summary Description",
-"DND5E.DescriptionUnidentified": "Unidentified Description",
-"DND5E.Details": "Details",
-"DND5E.DetailsEdit": "Edit Details",
-"DND5E.Die": "Die",
-"DND5E.Dimensions": "Dimensions",
-"DND5E.Disadvantage": "Disadvantage",
-"DND5E.Discord": "Discord",
-"DND5E.Disclaimer": "Disclaimer",
-"DND5E.DisplayCard": "Display in Chat",
-"DND5E.DistAny": "Any",
-"DND5E.DistFt": "Feet",
-"DND5E.DistFtAbbr": "ft",
-"DND5E.DistKm": "Kilometers",
-"DND5E.DistKmAbbr": "km",
-"DND5E.DistM": "Meters",
-"DND5E.DistMAbbr": "m",
-"DND5E.DistMi": "Miles",
-"DND5E.DistMiAbbr": "mi",
-"DND5E.DistSelf": "Self",
-"DND5E.DistTouch": "Touch",
-"DND5E.DocumentUseWarn": "You lack permission to use an item on this document.",
-"DND5E.DocumentViewWarn": "You lack permission to view this document.",
+"BB1E.DamageNecrotic": "Necrotic",
+"BB1E.DamagePiercing": "Piercing",
+"BB1E.DamagePhysical": "Non-Magical Physical",
+"BB1E.DamagePhysicalBypass": "Physical Bypasses",
+"BB1E.DamagePhysicalBypassHint": "These weapon properties will bypass damage resistance for physical damage.",
+"BB1E.DamagePhysicalBypasses": "{damageTypes} from attacks that are not {bypassTypes}",
+"BB1E.DamagePhysicalBypassesShort": "Bypassed by {type} Sources",
+"BB1E.DamagePoison": "Poison",
+"BB1E.DamagePsychic": "Psychic",
+"BB1E.DamageRadiant": "Radiant",
+"BB1E.DamageRoll": "Damage Roll",
+"BB1E.DamageSlashing": "Slashing",
+"BB1E.DamageThreshold": "Damage Threshold",
+"BB1E.DamageThunder": "Thunder",
+"BB1E.DamageType": "Damage Type",
+"BB1E.DamageTypes": "Damage Types",
+"BB1E.Dawn": "Dawn",
+"BB1E.Day": "Day",
+"BB1E.DeathSave": "Death Saves",
+"BB1E.DeathSaveBonus": "Death Save Bonus",
+"BB1E.DeathSaveConfigure": "Configure Death Saves",
+"BB1E.DeathSaveCriticalSuccess": "{name} critically succeeded on a death saving throw and has regained 1 Hit Point!",
+"BB1E.DeathSaveHide": "Hide Death Saves",
+"BB1E.DeathSaveShow": "Show Death Saves",
+"BB1E.DeathSaveSuccess": "{name} has survived with 3 death save successes and is now stable!",
+"BB1E.DeathSaveSuccessLabel": "Death Save Success",
+"BB1E.DeathSaveSuccessLabelN.one": "1st death save success",
+"BB1E.DeathSaveSuccessLabelN.two": "2nd death save success",
+"BB1E.DeathSaveSuccessLabelN.few": "3rd death save success",
+"BB1E.DeathSaveSuccesses": "Successes",
+"BB1E.DeathSaveFailure": "{name} has died with 3 death save failures!",
+"BB1E.DeathSaveFailureLabel": "Death Save Failure",
+"BB1E.DeathSaveFailureLabelN.one": "1st death save failure",
+"BB1E.DeathSaveFailureLabelN.two": "2nd death save failure",
+"BB1E.DeathSaveFailureLabelN.few": "3rd death save failure",
+"BB1E.DeathSaveFailures": "Failures",
+"BB1E.DeathSaveRoll": "Roll a Death Saving Throw",
+"BB1E.DeathSavingThrow": "Death Saving Throw",
+"BB1E.DeathSaveUnnecessary": "You do not need to roll death saves because you have a positive number of hit points or have already reached 3 successes or failures.",
+"BB1E.Default": "Default",
+"BB1E.DefaultSpecific": "Default ({default})",
+"BB1E.DefaultAbilityCheck": "Default Ability Check",
+"BB1E.Denomination": "Denomination",
+"BB1E.Description": "Description",
+"BB1E.DescriptionChat": "Chat Description",
+"BB1E.DescriptionEdit": "Edit {description}",
+"BB1E.DescriptionSummary": "Summary Description",
+"BB1E.DescriptionUnidentified": "Unidentified Description",
+"BB1E.Details": "Details",
+"BB1E.DetailsEdit": "Edit Details",
+"BB1E.Die": "Die",
+"BB1E.Dimensions": "Dimensions",
+"BB1E.Disadvantage": "Disadvantage",
+"BB1E.Discord": "Discord",
+"BB1E.Disclaimer": "Disclaimer",
+"BB1E.DisplayCard": "Display in Chat",
+"BB1E.DistAny": "Any",
+"BB1E.DistFt": "Feet",
+"BB1E.DistFtAbbr": "ft",
+"BB1E.DistKm": "Kilometers",
+"BB1E.DistKmAbbr": "km",
+"BB1E.DistM": "Meters",
+"BB1E.DistMAbbr": "m",
+"BB1E.DistMi": "Miles",
+"BB1E.DistMiAbbr": "mi",
+"BB1E.DistSelf": "Self",
+"BB1E.DistTouch": "Touch",
+"BB1E.DocumentUseWarn": "You lack permission to use an item on this document.",
+"BB1E.DocumentViewWarn": "You lack permission to view this document.",
 
-"DND5E.DURATION": {
+"BB1E.DURATION": {
   "FIELDS": {
     "duration": {
       "label": "Duration",
@@ -1908,16 +1908,16 @@
   }
 },
 
-"DND5E.Duration": "Duration",
-"DND5E.DurationPermanent": "Permanent",
-"DND5E.DurationTime": "Time",
-"DND5E.DurationType": "Duration Type",
-"DND5E.DurationUnits": "Duration Units",
-"DND5E.DurationValue": "Duration Value",
-"DND5E.Dusk": "Dusk",
-"DND5E.Effect": "Effect",
-"DND5E.Effects": "Effects",
-"DND5E.EFFECT": {
+"BB1E.Duration": "Duration",
+"BB1E.DurationPermanent": "Permanent",
+"BB1E.DurationTime": "Time",
+"BB1E.DurationType": "Duration Type",
+"BB1E.DurationUnits": "Duration Units",
+"BB1E.DurationValue": "Duration Value",
+"BB1E.Dusk": "Dusk",
+"BB1E.Effect": "Effect",
+"BB1E.Effects": "Effects",
+"BB1E.EFFECT": {
   "Action": {
     "Create": "Create Effect",
     "Delete": "Delete Effect",
@@ -1926,12 +1926,12 @@
   "Empty": "No associated effects. Use the <i class=\"fas fa-plus\"></i> button above to create one, or select an existing effect from the drop-down.",
   "Label": "Available Effects"
 },
-"DND5E.EffectsApplyTokens": "Apply to selected tokens",
-"DND5E.EffectApplyWarningConcentration": "Applying an effect that is being concentrated on by another character requires GM permissions.",
-"DND5E.EffectApplyWarningOwnership": "Effects cannot be applied to tokens you are not the owner of.",
-"DND5E.EffectsSearch": "Search effects",
+"BB1E.EffectsApplyTokens": "Apply to selected tokens",
+"BB1E.EffectApplyWarningConcentration": "Applying an effect that is being concentrated on by another character requires GM permissions.",
+"BB1E.EffectApplyWarningOwnership": "Effects cannot be applied to tokens you are not the owner of.",
+"BB1E.EffectsSearch": "Search effects",
 
-"DND5E.ENCHANT": {
+"BB1E.ENCHANT": {
   "Title": "Enchant",
   "FIELDS": {
     "effects.element": {
@@ -2018,7 +2018,7 @@
   }
 },
 
-"DND5E.ENCHANTMENT": {
+"BB1E.ENCHANTMENT": {
   "Action": {
     "Apply": "Apply Enchantment",
     "Disable": "Disable Enchantment",
@@ -2062,7 +2062,7 @@
   }
 },
 
-"DND5E.ENCOUNTER": {
+"BB1E.ENCOUNTER": {
   "Action": {
     "Award": "Award XP & Currency"
   },
@@ -2079,9 +2079,9 @@
   }
 },
 
-"DND5E.Environment": "Environment",
+"BB1E.Environment": "Environment",
 
-"DND5E.EQUIPMENT": {
+"BB1E.EQUIPMENT": {
   "Type": {
     "Clothing": {
       "Label": "Clothing"
@@ -2107,18 +2107,18 @@
   }
 },
 
-"DND5E.EquipmentBonus": "Magical Bonus",
-"DND5E.EquipmentHeavy": "Heavy Armor",
-"DND5E.EquipmentLight": "Light Armor",
-"DND5E.EquipmentMedium": "Medium Armor",
-"DND5E.EquipmentNatural": "Natural Armor",
-"DND5E.EquipmentShield": "Shield",
-"DND5E.EquipmentShieldProficiency": "Shields",
-"DND5E.Equipped": "Equipped",
-"DND5E.Exhaustion": "Exhaustion",
-"DND5E.ExhaustionLevel": "Exhaustion Level {n}",
+"BB1E.EquipmentBonus": "Magical Bonus",
+"BB1E.EquipmentHeavy": "Heavy Armor",
+"BB1E.EquipmentLight": "Light Armor",
+"BB1E.EquipmentMedium": "Medium Armor",
+"BB1E.EquipmentNatural": "Natural Armor",
+"BB1E.EquipmentShield": "Shield",
+"BB1E.EquipmentShieldProficiency": "Shields",
+"BB1E.Equipped": "Equipped",
+"BB1E.Exhaustion": "Exhaustion",
+"BB1E.ExhaustionLevel": "Exhaustion Level {n}",
 
-"DND5E.ExperiencePoints": {
+"BB1E.ExperiencePoints": {
   "Abbreviation": "XP",
   "Boons": {
     "one": "{number} Boon",
@@ -2136,9 +2136,9 @@
   "Value": "XP Value"
 },
 
-"DND5E.Expertise": "Expertise",
+"BB1E.Expertise": "Expertise",
 
-"DND5E.FACILITY": {
+"BB1E.FACILITY": {
   "Action": {
     "DeleteDefender": "Delete Defender",
     "DeleteOccupant": "Delete Occupant",
@@ -2392,13 +2392,13 @@
   }
 },
 
-"DND5E.Favorite": "Favorite",
-"DND5E.FavoriteDrop": "Drop Favorite",
-"DND5E.FavoriteRemove": "Remove Favorite",
-"DND5E.Favorites": "Favorites",
-"DND5E.FeatureActionRecharge": "Action Recharge",
+"BB1E.Favorite": "Favorite",
+"BB1E.FavoriteDrop": "Drop Favorite",
+"BB1E.FavoriteRemove": "Remove Favorite",
+"BB1E.Favorites": "Favorites",
+"BB1E.FeatureActionRecharge": "Action Recharge",
 
-"DND5E.FEATURE": {
+"BB1E.FEATURE": {
   "FIELDS": {
     "cover": {
       "label": "Cover",
@@ -2416,7 +2416,7 @@
   }
 },
 
-"DND5E.Feature": {
+"BB1E.Feature": {
   "Background": "Background Feature",
   "Class": {
     "Label": "Class Feature",
@@ -2457,23 +2457,23 @@
     "Label": "Vehicle Feature"
   }
 },
-"DND5E.Focus": {
+"BB1E.Focus": {
   "Label": "Spellcasting Focus",
   "Arcane": "Arcane Focus",
   "Druidic": "Druidic Focus",
   "Holy": "Holy Focus"
 },
-"DND5E.Loot.Art": "Art Object",
-"DND5E.Loot.Gear": "Adventuring Gear",
-"DND5E.Loot.Gem": "Gemstone",
-"DND5E.Loot.Junk": "Junk",
-"DND5E.Loot.Material": "Material",
-"DND5E.Loot.Resource": "Resource",
-"DND5E.Loot.Treasure": "Treasure",
-"DND5E.Flaws": "Flaws",
-"DND5E.FormulaCannotContainDiceError": "{name} formula cannot contain dice expressions.",
+"BB1E.Loot.Art": "Art Object",
+"BB1E.Loot.Gear": "Adventuring Gear",
+"BB1E.Loot.Gem": "Gemstone",
+"BB1E.Loot.Junk": "Junk",
+"BB1E.Loot.Material": "Material",
+"BB1E.Loot.Resource": "Resource",
+"BB1E.Loot.Treasure": "Treasure",
+"BB1E.Flaws": "Flaws",
+"BB1E.FormulaCannotContainDiceError": "{name} formula cannot contain dice expressions.",
 
-"DND5E.FORWARD": {
+"BB1E.FORWARD": {
   "Title": "Forward",
   "FIELDS": {
     "activity": {
@@ -2485,104 +2485,104 @@
   }
 },
 
-"DND5E.EffectCreate": "Create Effect",
-"DND5E.EffectToggle": "Toggle Effect",
-"DND5E.EffectEdit": "Edit Effect",
-"DND5E.EffectEnable": "Enable Effect",
-"DND5E.EffectDelete": "Delete Effect",
-"DND5E.EffectDisable": "Disable Effect",
-"DND5E.EffectTemporary": "Temporary Effects",
-"DND5E.EffectPassive": "Passive Effects",
-"DND5E.EffectInactive": "Inactive Effects",
-"DND5E.EffectNew": "New Effect",
-"DND5E.EffectType": {
+"BB1E.EffectCreate": "Create Effect",
+"BB1E.EffectToggle": "Toggle Effect",
+"BB1E.EffectEdit": "Edit Effect",
+"BB1E.EffectEnable": "Enable Effect",
+"BB1E.EffectDelete": "Delete Effect",
+"BB1E.EffectDisable": "Disable Effect",
+"BB1E.EffectTemporary": "Temporary Effects",
+"BB1E.EffectPassive": "Passive Effects",
+"BB1E.EffectInactive": "Inactive Effects",
+"BB1E.EffectNew": "New Effect",
+"BB1E.EffectType": {
   "Inactive": "Inactive",
   "Passive": "Passive",
   "Temporary": "Temporary",
   "Unavailable": "Unavailable"
 },
-"DND5E.EffectUnavailable": "Unavailable Effects",
-"DND5E.EffectUnavailableInfo": "Source item must be equipped or attuned to activate these",
-"DND5E.Encumbrance": "Encumbrance",
-"DND5E.Eyes": "Eyes",
-"DND5E.Faith": "Faith",
-"DND5E.FeatureActive": "Active Abilities",
-"DND5E.FeatureAdd": "Create Feature",
-"DND5E.FeatureAttack": "Feature Attack",
-"DND5E.FeaturePassive": "Passive Abilities",
-"DND5E.FeatureRechargeOn": "Recharge On",
-"DND5E.FeatureRechargeResult": "1d6 Result",
-"DND5E.FeatureSearch": "Search features",
-"DND5E.FeatureUsage": "Feature Usage",
-"DND5E.Features": "Features",
-"DND5E.FeaturesBackground": "Background Features",
-"DND5E.FeaturesClass": "{class} Features",
-"DND5E.FeaturesOther": "Other Features",
-"DND5E.Feats": "Feats",
-"DND5E.FeetAbbr": "ft.",
-"DND5E.Filter": "Filter",
-"DND5E.FilterClear": "Clear Filters",
-"DND5E.FilterGroupCategory": "Group by Category",
-"DND5E.FilterGroupOrigin": "Group by Origin",
-"DND5E.FilterGroupAction": "Group by Action",
-"DND5E.FilterNoSpells": "No spells found for this set of filters.",
-"DND5E.NoSpellLevels": "This character has no spellcaster levels, but you may add spells manually.",
+"BB1E.EffectUnavailable": "Unavailable Effects",
+"BB1E.EffectUnavailableInfo": "Source item must be equipped or attuned to activate these",
+"BB1E.Encumbrance": "Encumbrance",
+"BB1E.Eyes": "Eyes",
+"BB1E.Faith": "Faith",
+"BB1E.FeatureActive": "Active Abilities",
+"BB1E.FeatureAdd": "Create Feature",
+"BB1E.FeatureAttack": "Feature Attack",
+"BB1E.FeaturePassive": "Passive Abilities",
+"BB1E.FeatureRechargeOn": "Recharge On",
+"BB1E.FeatureRechargeResult": "1d6 Result",
+"BB1E.FeatureSearch": "Search features",
+"BB1E.FeatureUsage": "Feature Usage",
+"BB1E.Features": "Features",
+"BB1E.FeaturesBackground": "Background Features",
+"BB1E.FeaturesClass": "{class} Features",
+"BB1E.FeaturesOther": "Other Features",
+"BB1E.Feats": "Feats",
+"BB1E.FeetAbbr": "ft.",
+"BB1E.Filter": "Filter",
+"BB1E.FilterClear": "Clear Filters",
+"BB1E.FilterGroupCategory": "Group by Category",
+"BB1E.FilterGroupOrigin": "Group by Origin",
+"BB1E.FilterGroupAction": "Group by Action",
+"BB1E.FilterNoSpells": "No spells found for this set of filters.",
+"BB1E.NoSpellLevels": "This character has no spellcaster levels, but you may add spells manually.",
 
-"DND5E.FLAGS": {
+"BB1E.FLAGS": {
   "EnhancedDualWielding": {
     "Name": "Enhanced Dual Wielding",
     "Hint": "Allow bonus action extra attacks using any melee weapon without the Two-Handed property."
   }
 },
 
-"DND5E.FlagsInstructions": "Configure character features and traits which fine-tune behaviors of the D&D Fifth Edition system.",
-"DND5E.FlagsSave": "Update Special Traits",
-"DND5E.FlagsTitle": "Configure Special Traits",
-"DND5E.FlagsDiamondSoul": "Diamond Soul",
-"DND5E.FlagsDiamondSoulHint": "Gain proficiency to all saving throws.",
-"DND5E.FlagsPowerfulBuild": "Powerful Build",
-"DND5E.FlagsPowerfulBuildHint": "Provides increased carrying capacity.",
-"DND5E.FlagsElvenAccuracy": "Elven Accuracy",
-"DND5E.FlagsElvenAccuracyHint": "Roll an extra d20 with advantage to Dex, Int, Wis, or Cha.",
-"DND5E.FlagsHalflingLucky": "Halfling Lucky",
-"DND5E.FlagsHalflingLuckyHint": "Reroll ones when rolling d20 checks.",
-"DND5E.FlagsHalflingNimbleness": "Halfling Nimbleness",
-"DND5E.FlagsHalflingNimblenessHint": "Movement through larger creatures is not blocked.",
-"DND5E.FlagsAlert": "Alert Feat",
-"DND5E.FlagsAlertHint": "Proficient in Initiative rolls.",
-"DND5E.FlagsAlertHintLegacy": "Provides +5 to Initiative.",
-"DND5E.FlagsJOAT": "Jack of All Trades",
-"DND5E.FlagsJOATHint": "Half-Proficiency to Ability Checks in which you are not already Proficient.",
-"DND5E.FlagsObservant": "Observant Feat",
-"DND5E.FlagsObservantHint": "Provides a +5 to passive Perception and Investigation.",
-"DND5E.FlagsTavernBrawler": "Tavern Brawler Feat",
-"DND5E.FlagsTavernBrawlerHint": "Proficient with improvised weapons.",
-"DND5E.FlagsReliableTalent": "Reliable Talent",
-"DND5E.FlagsReliableTalentHint": "Rogues Reliable Talent Feature.",
-"DND5E.FlagsRemarkableAthlete": "Remarkable Athlete",
-"DND5E.FlagsRemarkableAthleteHint": "Half-Proficiency (rounded-up) to physical Ability Checks and Initiative.",
-"DND5E.FlagsWeaponCritThreshold": "Weapon Critical Hit Threshold",
-"DND5E.FlagsWeaponCritThresholdHint": "An expanded critical hit threshold for weapon attacks.",
-"DND5E.FlagsSpellCritThreshold": "Spell Critical Hit Threshold",
-"DND5E.FlagsSpellCritThresholdHint": "An expanded critical hit threshold for spell attacks.",
-"DND5E.FlagsMeleeCriticalDice": "Melee Critical Damage Dice",
-"DND5E.FlagsMeleeCriticalDiceHint": "A number of additional damage dice added to melee weapon critical hits.",
-"DND5E.FlagsToolExpertise": "Tool Expertise",
-"DND5E.FlagsToolExpertiseHint": "Doubles your proficiency bonus for any ability check you make that uses your proficiency with a tool.",
-"DND5E.Flat": "Flat",
-"DND5E.Formula": "Formula",
-"DND5E.FormulaMalformedError": "Problem preparing the {property} formula within {name}.",
-"DND5E.FormulaMissingReferenceWarn": "The {property} formula within {name} has references to missing data: {references}",
-"DND5E.Gear": "Gear",
-"DND5E.Gender": "Gender",
-"DND5E.GlobalBonus": "Global Bonus",
-"DND5E.GrantedAbilities": "Granted Abilities",
-"DND5E.GroupInventory": "Inventory",
-"DND5E.GroupHP": "Aggregate Hit Points",
-"DND5E.GroupSummary": "A group of {members}",
-"DND5E.GroupSummaryEmpty": "Empty group",
-"DND5E.GroupControls": "Controls",
-"DND5E.Group": {
+"BB1E.FlagsInstructions": "Configure character features and traits which fine-tune behaviors of the D&D Fifth Edition system.",
+"BB1E.FlagsSave": "Update Special Traits",
+"BB1E.FlagsTitle": "Configure Special Traits",
+"BB1E.FlagsDiamondSoul": "Diamond Soul",
+"BB1E.FlagsDiamondSoulHint": "Gain proficiency to all saving throws.",
+"BB1E.FlagsPowerfulBuild": "Powerful Build",
+"BB1E.FlagsPowerfulBuildHint": "Provides increased carrying capacity.",
+"BB1E.FlagsElvenAccuracy": "Elven Accuracy",
+"BB1E.FlagsElvenAccuracyHint": "Roll an extra d20 with advantage to Dex, Int, Wis, or Cha.",
+"BB1E.FlagsHalflingLucky": "Halfling Lucky",
+"BB1E.FlagsHalflingLuckyHint": "Reroll ones when rolling d20 checks.",
+"BB1E.FlagsHalflingNimbleness": "Halfling Nimbleness",
+"BB1E.FlagsHalflingNimblenessHint": "Movement through larger creatures is not blocked.",
+"BB1E.FlagsAlert": "Alert Feat",
+"BB1E.FlagsAlertHint": "Proficient in Initiative rolls.",
+"BB1E.FlagsAlertHintLegacy": "Provides +5 to Initiative.",
+"BB1E.FlagsJOAT": "Jack of All Trades",
+"BB1E.FlagsJOATHint": "Half-Proficiency to Ability Checks in which you are not already Proficient.",
+"BB1E.FlagsObservant": "Observant Feat",
+"BB1E.FlagsObservantHint": "Provides a +5 to passive Perception and Investigation.",
+"BB1E.FlagsTavernBrawler": "Tavern Brawler Feat",
+"BB1E.FlagsTavernBrawlerHint": "Proficient with improvised weapons.",
+"BB1E.FlagsReliableTalent": "Reliable Talent",
+"BB1E.FlagsReliableTalentHint": "Rogues Reliable Talent Feature.",
+"BB1E.FlagsRemarkableAthlete": "Remarkable Athlete",
+"BB1E.FlagsRemarkableAthleteHint": "Half-Proficiency (rounded-up) to physical Ability Checks and Initiative.",
+"BB1E.FlagsWeaponCritThreshold": "Weapon Critical Hit Threshold",
+"BB1E.FlagsWeaponCritThresholdHint": "An expanded critical hit threshold for weapon attacks.",
+"BB1E.FlagsSpellCritThreshold": "Spell Critical Hit Threshold",
+"BB1E.FlagsSpellCritThresholdHint": "An expanded critical hit threshold for spell attacks.",
+"BB1E.FlagsMeleeCriticalDice": "Melee Critical Damage Dice",
+"BB1E.FlagsMeleeCriticalDiceHint": "A number of additional damage dice added to melee weapon critical hits.",
+"BB1E.FlagsToolExpertise": "Tool Expertise",
+"BB1E.FlagsToolExpertiseHint": "Doubles your proficiency bonus for any ability check you make that uses your proficiency with a tool.",
+"BB1E.Flat": "Flat",
+"BB1E.Formula": "Formula",
+"BB1E.FormulaMalformedError": "Problem preparing the {property} formula within {name}.",
+"BB1E.FormulaMissingReferenceWarn": "The {property} formula within {name} has references to missing data: {references}",
+"BB1E.Gear": "Gear",
+"BB1E.Gender": "Gender",
+"BB1E.GlobalBonus": "Global Bonus",
+"BB1E.GrantedAbilities": "Granted Abilities",
+"BB1E.GroupInventory": "Inventory",
+"BB1E.GroupHP": "Aggregate Hit Points",
+"BB1E.GroupSummary": "A group of {members}",
+"BB1E.GroupSummaryEmpty": "Empty group",
+"BB1E.GroupControls": "Controls",
+"BB1E.Group": {
   "Action": {
     "Remove": "Remove Member",
     "View": "View Member"
@@ -2618,7 +2618,7 @@
     "other": "Vehicles"
   }
 },
-"DND5E.Habitat": {
+"BB1E.Habitat": {
   "Categories": {
     "Any": "Any",
     "Arctic": "Arctic",
@@ -2643,10 +2643,10 @@
   },
   "Subtype": "{type} ({subtype})"
 },
-"DND5E.Hair": "Hair",
-"DND5E.HalfProficient": "Half Proficient",
+"BB1E.Hair": "Hair",
+"BB1E.HalfProficient": "Half Proficient",
 
-"DND5E.HEAL": {
+"BB1E.HEAL": {
   "Title": "Heal",
   "FIELDS": {
     "healing": {
@@ -2697,12 +2697,12 @@
   }
 },
 
-"DND5E.Healing": "Healing",
-"DND5E.HealingRoll": "Healing Roll",
-"DND5E.HealingTemp": "Temporary Hit Points",
-"DND5E.Height": "Height",
+"BB1E.Healing": "Healing",
+"BB1E.HealingRoll": "Healing Roll",
+"BB1E.HealingTemp": "Temporary Hit Points",
+"BB1E.Height": "Height",
 
-"DND5E.HITPOINTS": {
+"BB1E.HITPOINTS": {
   "Counted": {
     "one": "{number} hit point",
     "other": "{number} hit points"
@@ -2712,26 +2712,26 @@
   }
 },
 
-"DND5E.HitPoints": "Hit Points",
-"DND5E.HitPointsBonusLevel": "Per Level Bonus",
-"DND5E.HitPointsBonusOverall": "Overall Bonus",
-"DND5E.HitPointsConfig": "Configure Hit Points",
-"DND5E.HitPointsCurrent": "Current Hit Points",
-"DND5E.HitPointsMax": "Maximum Hit Points",
-"DND5E.HitPointsMin": "Minimum Hit Points",
-"DND5E.HitPointsOverride": "Maximum Override",
-"DND5E.HitPointsOverrideHint": "Override automatically calculated hit points, ignoring any HP from classes, bonuses, and ability modifier.",
-"DND5E.HitPointsTemp": "Temporary Hit Points",
-"DND5E.HitPointsTempShort": "Temporary HP",
-"DND5E.HitPointsTempMax": "Temporary Maximum",
-"DND5E.HitPointsTempMaxHint": "Temporary change to the maximum HP.",
-"DND5E.HitPointsTempMaxShort": "Temp Max HP",
-"DND5E.HP": "HP",
-"DND5E.HPFormula": "Health Formula",
-"DND5E.HPFormulaError": "The provided hit point formula could not be evaluated.",
-"DND5E.HPFormulaRollMessage": "Roll Hit Point Formula",
+"BB1E.HitPoints": "Hit Points",
+"BB1E.HitPointsBonusLevel": "Per Level Bonus",
+"BB1E.HitPointsBonusOverall": "Overall Bonus",
+"BB1E.HitPointsConfig": "Configure Hit Points",
+"BB1E.HitPointsCurrent": "Current Hit Points",
+"BB1E.HitPointsMax": "Maximum Hit Points",
+"BB1E.HitPointsMin": "Minimum Hit Points",
+"BB1E.HitPointsOverride": "Maximum Override",
+"BB1E.HitPointsOverrideHint": "Override automatically calculated hit points, ignoring any HP from classes, bonuses, and ability modifier.",
+"BB1E.HitPointsTemp": "Temporary Hit Points",
+"BB1E.HitPointsTempShort": "Temporary HP",
+"BB1E.HitPointsTempMax": "Temporary Maximum",
+"BB1E.HitPointsTempMaxHint": "Temporary change to the maximum HP.",
+"BB1E.HitPointsTempMaxShort": "Temp Max HP",
+"BB1E.HP": "HP",
+"BB1E.HPFormula": "Health Formula",
+"BB1E.HPFormulaError": "The provided hit point formula could not be evaluated.",
+"BB1E.HPFormulaRollMessage": "Roll Hit Point Formula",
 
-"DND5E.HITDICE": {
+"BB1E.HITDICE": {
   "Abbreviation": "HD",
   "Action": {
     "Decrease": "Decrease",
@@ -2745,114 +2745,114 @@
   }
 },
 
-"DND5E.HitDie": "Hit Die",
-"DND5E.HitDice": "Hit Dice",
-"DND5E.HitDiceConfig": "Adjust Hit Dice",
-"DND5E.HitDiceConfigHint": "Adjust remaining hit dice levels for each class.",
-"DND5E.HitDiceMax": "Maximum Hit Dice",
-"DND5E.HitDiceRemaining": "Remaining Hit Dice",
-"DND5E.HitDiceRoll": "Roll Hit Dice",
-"DND5E.HitDiceWarn": "{name} has no available {formula} Hit Dice remaining!",
-"DND5E.HitDiceNPCWarn": "{name} has no available Hit Dice remaining!",
-"DND5E.Ideals": "Ideals",
-"DND5E.Identified": "Identified",
-"DND5E.Identifier": "Identifier",
-"DND5E.IdentifierError": "An identifier can only contain letters (a-z), numbers (0-9), dashes (-), and underscores (_).",
-"DND5E.Identify": "Identify",
-"DND5E.Immunities": "Immunities",
-"DND5E.Initiative": "Initiative",
-"DND5E.InitiativeAbbr": "Init",
-"DND5E.InitiativeBonus": "Initiative Bonus",
-"DND5E.InitiativeRoll": "Initiative Roll",
-"DND5E.InitiativeConfig": "Configure Initiative",
-"DND5E.InitiativeConfigHint": "Configure initiative modifiers and bonuses which apply to this Actor.",
-"DND5E.Inspiration": "Inspiration",
-"DND5E.Inventory": "Inventory",
-"DND5E.InventorySearch": "Search inventory",
-"DND5E.Issues": "Issues",
-"DND5E.ItemActionType": "Action Type",
-"DND5E.ItemActivation": "Activation",
-"DND5E.ItemActivationCondition": "Activation Condition",
-"DND5E.ItemActivationCost": "Activation Cost",
-"DND5E.ItemActivationType": "Activation Type",
-"DND5E.ItemAmmoProperties": "Ammunition Properties",
-"DND5E.ItemAttackBonus": "Attack Roll Bonus",
-"DND5E.ItemAttackFlat": "Flat Bonus",
-"DND5E.ItemAttackFlatHint": "If checked, don't add proficiency, ability modifier, or any other bonuses to attack roll except what is included here.",
-"DND5E.ItemBackgroundDetails": "Background Details",
-"DND5E.ItemClassDetails": "Class Details",
-"DND5E.ItemConsumableActivation": "Consumable Activation",
-"DND5E.ItemConsumableUsage": "Consumable Usage",
-"DND5E.ItemConsumableDetails": "Consumable Details",
-"DND5E.ItemConsumableProperties": "Consumable Properties",
-"DND5E.ItemConsumableStatus": "Consumable Status",
-"DND5E.ItemConsumableSubtype": "{category} Type",
-"DND5E.ItemConsumableType": "Consumable Type",
-"DND5E.ItemCreate": "Create Item",
-"DND5E.ItemCritThreshold": "Critical Hit Threshold",
-"DND5E.ItemCritExtraDamage": "Extra Critical Hit Damage",
-"DND5E.ItemDelete": "Delete Item",
-"DND5E.ItemEdit": "Edit Item",
-"DND5E.ItemEquipmentAction": "Equipment Action",
-"DND5E.ItemEquipmentBase": "Base Equipment",
-"DND5E.ItemEquipmentDetails": "Equipment Details",
-"DND5E.ItemEquipmentDexMod": "Max. Dexterity Modifier",
-"DND5E.ItemEquipmentDexModAbbr": "Max Dex",
-"DND5E.ItemEquipmentProperties": "Equipment Properties",
-"DND5E.ItemEquipmentStatus": "Equipment Status",
-"DND5E.ItemEquipmentStealthDisav": "Imposes Stealth Disadvantage",
-"DND5E.ItemEquipmentType": "Equipment Type",
-"DND5E.ItemEquipmentUsage": "Equipment Usage",
-"DND5E.ItemFacilityDetails": "Facility Details",
-"DND5E.ItemFeatureDetails": "Feature Details",
-"DND5E.ItemFeatureProperties": "Feature Properties",
-"DND5E.ItemFeatureSubtype": "{category} Type",
-"DND5E.ItemFeatureType": "Feature Type",
-"DND5E.ItemLootDetails": "Loot Details",
-"DND5E.ItemLootProperties": "Loot Properties",
-"DND5E.ItemLootSubtype": "{category} Type",
-"DND5E.ItemLootType": "Loot Type",
-"DND5E.ItemName": "Item Name",
-"DND5E.ItemNew": "New {type}",
-"DND5E.ItemRarityCommon": "common",
-"DND5E.ItemRarityMundane": "mundane",
-"DND5E.ItemRarityUncommon": "uncommon",
-"DND5E.ItemRarityRare": "rare",
-"DND5E.ItemRarityVeryRare": "very rare",
-"DND5E.ItemRarityLegendary": "legendary",
-"DND5E.ItemRarityArtifact": "artifact",
-"DND5E.ItemRechargeCheck": "{name} recharge check - {result}",
-"DND5E.ItemRechargeFailure": "failure!",
-"DND5E.ItemRechargeSuccess": "success!",
-"DND5E.ItemRecoveryRoll": "{name} recovers {count} charges",
-"DND5E.ItemLossRoll": "{name} loses {count} charges",
-"DND5E.ItemRecoveryRollMax": "{name} recovers all charges",
-"DND5E.ItemRecoveryFormulaWarning": "Unable to recover uses for {name}. Invalid recovery formula '{formula}' ({uuid}).",
-"DND5E.ItemRequiredStr": "Required Strength",
-"DND5E.Items": "Items",
-"DND5E.ItemSiegeProperties": "Siege Properties",
-"DND5E.ItemSpeciesDetails": "Species Details",
-"DND5E.ItemSpeciesDetailsLegacy": "Race Details",
-"DND5E.ItemSubclassDetails": "Subclass Details",
-"DND5E.ItemToolBase": "Base Tool",
-"DND5E.ItemToolBonus": "Tool Bonus",
-"DND5E.ItemToolDetails": "Tool Details",
-"DND5E.ItemToolProficiency": "Tool Proficiency",
-"DND5E.ItemToolProperties": "Tool Properties",
-"DND5E.ItemToolStatus": "Tool Status",
-"DND5E.ItemToolType": "Tool Type",
-"DND5E.ItemToolUsage": "Tool Usage",
-"DND5E.ItemVehicleProperties": "Vehicle Properties",
-"DND5E.ItemView": "View Item",
-"DND5E.ItemWeaponAttack": "Weapon Attack",
-"DND5E.ItemWeaponBase": "Base Weapon",
-"DND5E.ItemWeaponDetails": "Weapon Details",
-"DND5E.ItemWeaponProperties": "Weapon Properties",
-"DND5E.ItemWeaponStatus": "Weapon Status",
-"DND5E.ItemWeaponType": "Weapon Type",
-"DND5E.ItemWeaponUsage": "Weapon Usage",
+"BB1E.HitDie": "Hit Die",
+"BB1E.HitDice": "Hit Dice",
+"BB1E.HitDiceConfig": "Adjust Hit Dice",
+"BB1E.HitDiceConfigHint": "Adjust remaining hit dice levels for each class.",
+"BB1E.HitDiceMax": "Maximum Hit Dice",
+"BB1E.HitDiceRemaining": "Remaining Hit Dice",
+"BB1E.HitDiceRoll": "Roll Hit Dice",
+"BB1E.HitDiceWarn": "{name} has no available {formula} Hit Dice remaining!",
+"BB1E.HitDiceNPCWarn": "{name} has no available Hit Dice remaining!",
+"BB1E.Ideals": "Ideals",
+"BB1E.Identified": "Identified",
+"BB1E.Identifier": "Identifier",
+"BB1E.IdentifierError": "An identifier can only contain letters (a-z), numbers (0-9), dashes (-), and underscores (_).",
+"BB1E.Identify": "Identify",
+"BB1E.Immunities": "Immunities",
+"BB1E.Initiative": "Initiative",
+"BB1E.InitiativeAbbr": "Init",
+"BB1E.InitiativeBonus": "Initiative Bonus",
+"BB1E.InitiativeRoll": "Initiative Roll",
+"BB1E.InitiativeConfig": "Configure Initiative",
+"BB1E.InitiativeConfigHint": "Configure initiative modifiers and bonuses which apply to this Actor.",
+"BB1E.Inspiration": "Inspiration",
+"BB1E.Inventory": "Inventory",
+"BB1E.InventorySearch": "Search inventory",
+"BB1E.Issues": "Issues",
+"BB1E.ItemActionType": "Action Type",
+"BB1E.ItemActivation": "Activation",
+"BB1E.ItemActivationCondition": "Activation Condition",
+"BB1E.ItemActivationCost": "Activation Cost",
+"BB1E.ItemActivationType": "Activation Type",
+"BB1E.ItemAmmoProperties": "Ammunition Properties",
+"BB1E.ItemAttackBonus": "Attack Roll Bonus",
+"BB1E.ItemAttackFlat": "Flat Bonus",
+"BB1E.ItemAttackFlatHint": "If checked, don't add proficiency, ability modifier, or any other bonuses to attack roll except what is included here.",
+"BB1E.ItemBackgroundDetails": "Background Details",
+"BB1E.ItemClassDetails": "Class Details",
+"BB1E.ItemConsumableActivation": "Consumable Activation",
+"BB1E.ItemConsumableUsage": "Consumable Usage",
+"BB1E.ItemConsumableDetails": "Consumable Details",
+"BB1E.ItemConsumableProperties": "Consumable Properties",
+"BB1E.ItemConsumableStatus": "Consumable Status",
+"BB1E.ItemConsumableSubtype": "{category} Type",
+"BB1E.ItemConsumableType": "Consumable Type",
+"BB1E.ItemCreate": "Create Item",
+"BB1E.ItemCritThreshold": "Critical Hit Threshold",
+"BB1E.ItemCritExtraDamage": "Extra Critical Hit Damage",
+"BB1E.ItemDelete": "Delete Item",
+"BB1E.ItemEdit": "Edit Item",
+"BB1E.ItemEquipmentAction": "Equipment Action",
+"BB1E.ItemEquipmentBase": "Base Equipment",
+"BB1E.ItemEquipmentDetails": "Equipment Details",
+"BB1E.ItemEquipmentDexMod": "Max. Dexterity Modifier",
+"BB1E.ItemEquipmentDexModAbbr": "Max Dex",
+"BB1E.ItemEquipmentProperties": "Equipment Properties",
+"BB1E.ItemEquipmentStatus": "Equipment Status",
+"BB1E.ItemEquipmentStealthDisav": "Imposes Stealth Disadvantage",
+"BB1E.ItemEquipmentType": "Equipment Type",
+"BB1E.ItemEquipmentUsage": "Equipment Usage",
+"BB1E.ItemFacilityDetails": "Facility Details",
+"BB1E.ItemFeatureDetails": "Feature Details",
+"BB1E.ItemFeatureProperties": "Feature Properties",
+"BB1E.ItemFeatureSubtype": "{category} Type",
+"BB1E.ItemFeatureType": "Feature Type",
+"BB1E.ItemLootDetails": "Loot Details",
+"BB1E.ItemLootProperties": "Loot Properties",
+"BB1E.ItemLootSubtype": "{category} Type",
+"BB1E.ItemLootType": "Loot Type",
+"BB1E.ItemName": "Item Name",
+"BB1E.ItemNew": "New {type}",
+"BB1E.ItemRarityCommon": "common",
+"BB1E.ItemRarityMundane": "mundane",
+"BB1E.ItemRarityUncommon": "uncommon",
+"BB1E.ItemRarityRare": "rare",
+"BB1E.ItemRarityVeryRare": "very rare",
+"BB1E.ItemRarityLegendary": "legendary",
+"BB1E.ItemRarityArtifact": "artifact",
+"BB1E.ItemRechargeCheck": "{name} recharge check - {result}",
+"BB1E.ItemRechargeFailure": "failure!",
+"BB1E.ItemRechargeSuccess": "success!",
+"BB1E.ItemRecoveryRoll": "{name} recovers {count} charges",
+"BB1E.ItemLossRoll": "{name} loses {count} charges",
+"BB1E.ItemRecoveryRollMax": "{name} recovers all charges",
+"BB1E.ItemRecoveryFormulaWarning": "Unable to recover uses for {name}. Invalid recovery formula '{formula}' ({uuid}).",
+"BB1E.ItemRequiredStr": "Required Strength",
+"BB1E.Items": "Items",
+"BB1E.ItemSiegeProperties": "Siege Properties",
+"BB1E.ItemSpeciesDetails": "Species Details",
+"BB1E.ItemSpeciesDetailsLegacy": "Race Details",
+"BB1E.ItemSubclassDetails": "Subclass Details",
+"BB1E.ItemToolBase": "Base Tool",
+"BB1E.ItemToolBonus": "Tool Bonus",
+"BB1E.ItemToolDetails": "Tool Details",
+"BB1E.ItemToolProficiency": "Tool Proficiency",
+"BB1E.ItemToolProperties": "Tool Properties",
+"BB1E.ItemToolStatus": "Tool Status",
+"BB1E.ItemToolType": "Tool Type",
+"BB1E.ItemToolUsage": "Tool Usage",
+"BB1E.ItemVehicleProperties": "Vehicle Properties",
+"BB1E.ItemView": "View Item",
+"BB1E.ItemWeaponAttack": "Weapon Attack",
+"BB1E.ItemWeaponBase": "Base Weapon",
+"BB1E.ItemWeaponDetails": "Weapon Details",
+"BB1E.ItemWeaponProperties": "Weapon Properties",
+"BB1E.ItemWeaponStatus": "Weapon Status",
+"BB1E.ItemWeaponType": "Weapon Type",
+"BB1E.ItemWeaponUsage": "Weapon Usage",
 
-"DND5E.ITEM": {
+"BB1E.ITEM": {
   "Category": {
     "Label": "Category",
     "Physical": "Physical"
@@ -2895,9 +2895,9 @@
   }
 },
 
-"DND5E.JackOfAllTrades": "Jack of all Trades",
+"BB1E.JackOfAllTrades": "Jack of all Trades",
 
-"DND5E.JOURNALENTRY": {
+"BB1E.JOURNALENTRY": {
   "Navigation": {
     "Next": "Next",
     "Previous": "Previous",
@@ -2905,7 +2905,7 @@
   }
 },
 
-"DND5E.LAIR": {
+"BB1E.LAIR": {
   "Label": "Lair",
   "Action": {
     "Label": "Lair Action",
@@ -2916,7 +2916,7 @@
   "Inside": "Inside Lair"
 },
 
-"DND5E.Language": {
+"BB1E.Language": {
   "All": "All Languages",
   "Label": "Language",
   "Category": {
@@ -2957,9 +2957,9 @@
     "Undercommon": "Undercommon"
   }
 },
-"DND5E.Languages": "Languages",
+"BB1E.Languages": "Languages",
 
-"DND5E.LegendaryAction": {
+"BB1E.LegendaryAction": {
   "Description": "Legendary Action Uses: {uses}. Immediately after another creature’s turn, the {name} can expend a use to take one of the following actions. The {name} regains all expended uses at the start of each of its turns.",
   "DescriptionLegacy": "The {name} can take {usesNamed}, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The {name} regains spent legendary actions at the start of its turn.",
   "Label": "Legendary Action",
@@ -2976,7 +2976,7 @@
   "Spent": "Spent Legendary Actions"
 },
 
-"DND5E.LegendaryResistance": {
+"BB1E.LegendaryResistance": {
   "Action": {
     "Resist": "Legendary Resistance"
   },
@@ -2994,58 +2994,58 @@
   "Spent": "Spent Legendary Resistances"
 },
 
-"DND5E.Level": "Level",
-"DND5E.LevelAvg": "Avg. Level",
-"DND5E.LevelPl": "Levels",
-"DND5E.LevelActionDecrease": "Level Down",
-"DND5E.LevelActionIncrease": "Level Up",
-"DND5E.LevelCount": "{ordinal} Level",
-"DND5E.LevelLimit": {
+"BB1E.Level": "Level",
+"BB1E.LevelAvg": "Avg. Level",
+"BB1E.LevelPl": "Levels",
+"BB1E.LevelActionDecrease": "Level Down",
+"BB1E.LevelActionIncrease": "Level Up",
+"BB1E.LevelCount": "{ordinal} Level",
+"BB1E.LevelLimit": {
   "Label": "Level Limit",
   "Max": "Maximum Level",
   "Min": "Minimum Level"
 },
-"DND5E.LevelNumber": "Level {level}",
-"DND5E.LevelScaling": "Level Scaling",
-"DND5E.LimitedUses": "Limited Uses",
-"DND5E.LimitedUsesAvailable": "Remaining Uses",
-"DND5E.LimitedUsesMax": "Maximum Uses",
-"DND5E.LimitedUsesPer": "Use Recovery Mode",
-"DND5E.LimitedUsesPrompt": "Uses Prompt",
-"DND5E.LimitedUsesPromptTooltip": "If unchecked, the prompt to consume an available use will be suppressed.",
-"DND5E.Long": "Long",
-"DND5E.Loyalty": "Loyalty",
-"DND5E.MagicalBonus": "Magical Bonus",
-"DND5E.Materials": "Materials",
-"DND5E.Max": "Max",
-"DND5E.MaxCharacterLevelExceededWarn": "Character cannot be advanced past level {max}.",
-"DND5E.MaxClassLevelExceededWarn": "Class cannot be advanced past level {max}.",
-"DND5E.MaxClassLevelMinimumWarn": "Class must have at least one level.",
-"DND5E.Maximum": "Maximum",
-"DND5E.Minimum": "Minimum",
-"DND5E.Method": "Method",
-"DND5E.Modifier": "Modifier",
-"DND5E.ModuleArtConfigH": "Configure which module-provided art should be used.",
-"DND5E.ModuleArtConfigL": "Configure Art",
-"DND5E.ModuleArtConfigN": "Module-provided Art",
-"DND5E.ModuleArtConfigPortraits": "Portraits",
-"DND5E.ModuleArtConfigTokens": "Tokens",
-"DND5E.ModuleArtPriorityDecrease": "Decrease Priority",
-"DND5E.ModuleArtPriorityHint": "Use the arrows to adjust the priority of the art sources. When a single Actor has art provided from multiple sources, the one with the highest priority will be used.",
-"DND5E.ModuleArtPriorityIncrease": "Increase Priority",
-"DND5E.Multiple": "Multiple",
-"DND5E.Multiplier": "Multiplier",
-"DND5E.MythicActionLabel": "Mythic Action",
-"DND5E.Name": "Character Name",
-"DND5E.NameUnidentified": "Unidentified Name",
-"DND5E.NoCharges": "No Charges",
-"DND5E.None": "None",
-"DND5E.NoneActionLabel": "None",
-"DND5E.Normal": "Normal",
-"DND5E.NotProficient": "Not Proficient",
-"DND5E.Notes": "Notes",
+"BB1E.LevelNumber": "Level {level}",
+"BB1E.LevelScaling": "Level Scaling",
+"BB1E.LimitedUses": "Limited Uses",
+"BB1E.LimitedUsesAvailable": "Remaining Uses",
+"BB1E.LimitedUsesMax": "Maximum Uses",
+"BB1E.LimitedUsesPer": "Use Recovery Mode",
+"BB1E.LimitedUsesPrompt": "Uses Prompt",
+"BB1E.LimitedUsesPromptTooltip": "If unchecked, the prompt to consume an available use will be suppressed.",
+"BB1E.Long": "Long",
+"BB1E.Loyalty": "Loyalty",
+"BB1E.MagicalBonus": "Magical Bonus",
+"BB1E.Materials": "Materials",
+"BB1E.Max": "Max",
+"BB1E.MaxCharacterLevelExceededWarn": "Character cannot be advanced past level {max}.",
+"BB1E.MaxClassLevelExceededWarn": "Class cannot be advanced past level {max}.",
+"BB1E.MaxClassLevelMinimumWarn": "Class must have at least one level.",
+"BB1E.Maximum": "Maximum",
+"BB1E.Minimum": "Minimum",
+"BB1E.Method": "Method",
+"BB1E.Modifier": "Modifier",
+"BB1E.ModuleArtConfigH": "Configure which module-provided art should be used.",
+"BB1E.ModuleArtConfigL": "Configure Art",
+"BB1E.ModuleArtConfigN": "Module-provided Art",
+"BB1E.ModuleArtConfigPortraits": "Portraits",
+"BB1E.ModuleArtConfigTokens": "Tokens",
+"BB1E.ModuleArtPriorityDecrease": "Decrease Priority",
+"BB1E.ModuleArtPriorityHint": "Use the arrows to adjust the priority of the art sources. When a single Actor has art provided from multiple sources, the one with the highest priority will be used.",
+"BB1E.ModuleArtPriorityIncrease": "Increase Priority",
+"BB1E.Multiple": "Multiple",
+"BB1E.Multiplier": "Multiplier",
+"BB1E.MythicActionLabel": "Mythic Action",
+"BB1E.Name": "Character Name",
+"BB1E.NameUnidentified": "Unidentified Name",
+"BB1E.NoCharges": "No Charges",
+"BB1E.None": "None",
+"BB1E.NoneActionLabel": "None",
+"BB1E.Normal": "Normal",
+"BB1E.NotProficient": "Not Proficient",
+"BB1E.Notes": "Notes",
 
-"DND5E.NPC": {
+"BB1E.NPC": {
   "Label": "NPC",
   "FIELDS": {
     "traits": {
@@ -3064,7 +3064,7 @@
   }
 },
 
-"DND5E.NUMBER": {
+"BB1E.NUMBER": {
   "1": "one",
   "2": "two",
   "3": "three",
@@ -3076,25 +3076,25 @@
   "9": "nine"
 },
 
-"DND5E.Number": "Number",
-"DND5E.OtherFormula": "Other Formula",
+"BB1E.Number": "Number",
+"BB1E.OtherFormula": "Other Formula",
 
-"DND5E.ORDINAL": {
+"BB1E.ORDINAL": {
   "one": "{number}st",
   "two": "{number}nd",
   "few": "{number}rd",
   "other": "{number}th"
 },
 
-"DND5E.PactMagic": "Pact Magic",
-"DND5E.Passive": "Passive",
-"DND5E.PassivePerception": "Passive Perception",
-"DND5E.Period": "Period",
-"DND5E.PersonalityTraits": "Personality Traits",
-"DND5E.Portrait": "Portrait",
-"DND5E.Prepared": "Prepared",
-"DND5E.Preparation": "Preparation",
-"DND5E.Prerequisites": {
+"BB1E.PactMagic": "Pact Magic",
+"BB1E.Passive": "Passive",
+"BB1E.PassivePerception": "Passive Perception",
+"BB1E.Period": "Period",
+"BB1E.PersonalityTraits": "Personality Traits",
+"BB1E.Portrait": "Portrait",
+"BB1E.Prepared": "Prepared",
+"BB1E.Preparation": "Preparation",
+"BB1E.Prerequisites": {
   "Header": "Feature Prerequisites",
   "FIELDS": {
     "prerequisites": {
@@ -3120,27 +3120,27 @@
     "NotRepeatable": "must not have taken this before"
   }
 },
-"DND5E.Price": "Price",
-"DND5E.Proficiency": "Proficiency",
-"DND5E.ProficiencyBonus": "Proficiency Bonus",
-"DND5E.ProficiencyBonusAbbr": "PB",
-"DND5E.ProficiencyConfigurationHint": "Configure proficiency and bonuses.",
-"DND5E.ProficiencyConfigureTitle": "Configure {label}",
-"DND5E.ProficiencyLevel": "Proficiency Level",
-"DND5E.ProficiencyOther": "Other",
-"DND5E.Proficient": "Proficient",
-"DND5E.Properties": "Properties",
-"DND5E.PropertyBase": "Base",
-"DND5E.PropertyTotal": "Total",
-"DND5E.Public": "Public",
-"DND5E.Quantity": "Quantity",
-"DND5E.QuantityAbbr": "Qty",
-"DND5E.QuantityFormula": "Quantity Formula",
-"DND5E.QuantityRoll": "Roll Quantities",
-"DND5E.RacialTraits": "Species Traits",
-"DND5E.RacialTraitsLegacy": "Racial Traits",
+"BB1E.Price": "Price",
+"BB1E.Proficiency": "Proficiency",
+"BB1E.ProficiencyBonus": "Proficiency Bonus",
+"BB1E.ProficiencyBonusAbbr": "PB",
+"BB1E.ProficiencyConfigurationHint": "Configure proficiency and bonuses.",
+"BB1E.ProficiencyConfigureTitle": "Configure {label}",
+"BB1E.ProficiencyLevel": "Proficiency Level",
+"BB1E.ProficiencyOther": "Other",
+"BB1E.Proficient": "Proficient",
+"BB1E.Properties": "Properties",
+"BB1E.PropertyBase": "Base",
+"BB1E.PropertyTotal": "Total",
+"BB1E.Public": "Public",
+"BB1E.Quantity": "Quantity",
+"BB1E.QuantityAbbr": "Qty",
+"BB1E.QuantityFormula": "Quantity Formula",
+"BB1E.QuantityRoll": "Roll Quantities",
+"BB1E.RacialTraits": "Species Traits",
+"BB1E.RacialTraitsLegacy": "Racial Traits",
 
-"DND5E.RANGE": {
+"BB1E.RANGE": {
   "FIELDS": {
     "range": {
       "label": "Range",
@@ -3175,22 +3175,22 @@
   }
 },
 
-"DND5E.Range": "Range",
-"DND5E.RangeDistance": "Distance",
-"DND5E.RangeLong": "Long Range",
-"DND5E.RangeNormal": "Normal Range",
-"DND5E.RangeUnits": "Range Type or Units",
-"DND5E.Rarity": "Rarity",
-"DND5E.Reaction": "Reaction",
-"DND5E.ReactionAbbr": "R",
-"DND5E.ReactionPl": "Reactions",
-"DND5E.Recharge": "Recharge",
-"DND5E.RechargeLong": "Recharge after a Long Rest",
-"DND5E.RechargeShort": "Recharge after a Short or Long Rest",
-"DND5E.Recovery": "Recovery",
-"DND5E.RecoveryFormula": "Recovery Formula",
+"BB1E.Range": "Range",
+"BB1E.RangeDistance": "Distance",
+"BB1E.RangeLong": "Long Range",
+"BB1E.RangeNormal": "Normal Range",
+"BB1E.RangeUnits": "Range Type or Units",
+"BB1E.Rarity": "Rarity",
+"BB1E.Reaction": "Reaction",
+"BB1E.ReactionAbbr": "R",
+"BB1E.ReactionPl": "Reactions",
+"BB1E.Recharge": "Recharge",
+"BB1E.RechargeLong": "Recharge after a Long Rest",
+"BB1E.RechargeShort": "Recharge after a Short or Long Rest",
+"BB1E.Recovery": "Recovery",
+"BB1E.RecoveryFormula": "Recovery Formula",
 
-"DND5E.REGIONBEHAVIORS": {
+"BB1E.REGIONBEHAVIORS": {
   "DIFFICULTTERRAIN": {
     "FIELDS": {
       "ignoredDispositions": {
@@ -3293,19 +3293,19 @@
   }
 },
 
-"DND5E.Remaining": "Remaining",
-"DND5E.RequiredMaterials": "Required Materials",
-"DND5E.Requirements": "Requirements",
-"DND5E.Resistances": "Resistances",
-"DND5E.Resources": "Resources",
-"DND5E.ResourceLabel": "Label",
-"DND5E.ResourceMax": "Resource Maximum",
-"DND5E.ResourceValue": "Resource Value",
-"DND5E.ResourcePrimary": "Resource 1",
-"DND5E.ResourceSecondary": "Resource 2",
-"DND5E.ResourceTertiary": "Resource 3",
+"BB1E.Remaining": "Remaining",
+"BB1E.RequiredMaterials": "Required Materials",
+"BB1E.Requirements": "Requirements",
+"BB1E.Resistances": "Resistances",
+"BB1E.Resources": "Resources",
+"BB1E.ResourceLabel": "Label",
+"BB1E.ResourceMax": "Resource Maximum",
+"BB1E.ResourceValue": "Resource Value",
+"BB1E.ResourcePrimary": "Resource 1",
+"BB1E.ResourceSecondary": "Resource 2",
+"BB1E.ResourceTertiary": "Resource 3",
 
-"DND5E.REST": {
+"BB1E.REST": {
   "Configuration": "Rest Configuration",
   "HitDice": {
     "AutoSpend": {
@@ -3371,10 +3371,10 @@
   }
 },
 
-"DND5E.Ritual": "Ritual",
-"DND5E.RitualAbbr": "R",
+"BB1E.Ritual": "Ritual",
+"BB1E.RitualAbbr": "R",
 
-"DND5E.ROLL": {
+"BB1E.ROLL": {
   "Range": {
     "Label": "Roll Range",
     "Maximum": "Maximum Roll",
@@ -3384,16 +3384,16 @@
   "Status": "Status"
 },
 
-"DND5E.Roll": "Roll",
-"DND5E.RollConfiguration": {
+"BB1E.Roll": "Roll",
+"BB1E.RollConfiguration": {
   "Title": "Configure Roll",
   "Configuration": "Configuration",
   "Rolls": "Rolls"
 },
-"DND5E.RollExample": "e.g. 1d4",
-"DND5E.RollMode": "Roll Mode",
-"DND5E.RollSituationalBonus": "Situational Bonus?",
-"DND5E.Rule": {
+"BB1E.RollExample": "e.g. 1d4",
+"BB1E.RollMode": "Roll Mode",
+"BB1E.RollSituationalBonus": "Situational Bonus?",
+"BB1E.Rule": {
   "Tooltip": "Tooltip",
   "Type": {
     "Label": "Rule Type",
@@ -3401,23 +3401,23 @@
     "Rule": "Rule"
   }
 },
-"DND5E.Movement": "Movement",
-"DND5E.MovementConfig": "Configure Movement Speed",
-"DND5E.MovementConfigHint": "Configure movement speed and special movement attributes.",
-"DND5E.MovementWalk": "Walk",
-"DND5E.MovementBurrow": "Burrow",
-"DND5E.MovementClimb": "Climb",
-"DND5E.MovementHover": "Hover",
-"DND5E.MovementFly": "Fly",
-"DND5E.MovementSwim": "Swim",
-"DND5E.MovementLand": "Land",
-"DND5E.MovementWater": "Water",
-"DND5E.MovementAir": "Air",
-"DND5E.MovementSpeeds": "Movement Speeds",
-"DND5E.MovementUnits": "Units",
-"DND5E.MovementIgnoredDifficultTerrain": "Ignored Difficult Terrain",
+"BB1E.Movement": "Movement",
+"BB1E.MovementConfig": "Configure Movement Speed",
+"BB1E.MovementConfigHint": "Configure movement speed and special movement attributes.",
+"BB1E.MovementWalk": "Walk",
+"BB1E.MovementBurrow": "Burrow",
+"BB1E.MovementClimb": "Climb",
+"BB1E.MovementHover": "Hover",
+"BB1E.MovementFly": "Fly",
+"BB1E.MovementSwim": "Swim",
+"BB1E.MovementLand": "Land",
+"BB1E.MovementWater": "Water",
+"BB1E.MovementAir": "Air",
+"BB1E.MovementSpeeds": "Movement Speeds",
+"BB1E.MovementUnits": "Units",
+"BB1E.MovementIgnoredDifficultTerrain": "Ignored Difficult Terrain",
 
-"DND5E.SAVE": {
+"BB1E.SAVE": {
   "Title": {
     "one": "Save",
     "other": "Saves"
@@ -3467,9 +3467,9 @@
   "OnSave": "On Save"
 },
 
-"DND5E.SaveBonus": "Saving Throw Bonus",
-"DND5E.SaveGlobalBonusHint": "This bonus applies to all saving throws made by this actor.",
-"DND5E.Scroll": {
+"BB1E.SaveBonus": "Saving Throw Bonus",
+"BB1E.SaveGlobalBonusHint": "This bonus applies to all saving throws made by this actor.",
+"BB1E.Scroll": {
   "CreateFrom": "Create Scroll from {spell}",
   "CreateScroll": "Create Scroll",
   "Details": "Scroll Details",
@@ -3483,18 +3483,18 @@
   "SaveDC": "Save DC",
   "Values": "Spell Values"
 },
-"DND5E.Senses": "Senses",
-"DND5E.SensesConfig": "Configure Senses",
-"DND5E.SensesConfigHint": "Configure any special sensory perception abilities that this actor possesses.",
-"DND5E.SenseDarkvision": "Darkvision",
-"DND5E.SenseBlindsight": "Blindsight",
-"DND5E.SenseTremorsense": "Tremorsense",
-"DND5E.SenseTruesight": "Truesight",
-"DND5E.SenseUnits": "Units",
-"DND5E.SenseSpecial": "Special Senses",
-"DND5E.Shape": "Shape",
+"BB1E.Senses": "Senses",
+"BB1E.SensesConfig": "Configure Senses",
+"BB1E.SensesConfigHint": "Configure any special sensory perception abilities that this actor possesses.",
+"BB1E.SenseDarkvision": "Darkvision",
+"BB1E.SenseBlindsight": "Blindsight",
+"BB1E.SenseTremorsense": "Tremorsense",
+"BB1E.SenseTruesight": "Truesight",
+"BB1E.SenseUnits": "Units",
+"BB1E.SenseSpecial": "Special Senses",
+"BB1E.Shape": "Shape",
 
-"DND5E.SheetClass": {
+"BB1E.SheetClass": {
   "Character": "Default 5e Character Sheet",
   "ClassSummary": "Default 5e Class Summary Sheet",
   "Container": "Default 5e Container Sheet",
@@ -3513,41 +3513,41 @@
   "Vehicle": "Default 5e Vehicle Sheet"
 },
 
-"DND5E.SheetModeEdit": "Edit",
-"DND5E.SheetModePlay": "Play",
-"DND5E.SavingThrow": "Saving Throw",
-"DND5E.SavingThrowDC": "DC {dc} {ability} Saving Throw",
-"DND5E.SavingThrowRoll": "Roll {ability} Saving Throw",
-"DND5E.SavingThrowShort": "Save",
-"DND5E.SaveDC": "DC {dc} {ability}",
-"DND5E.SavePromptTitle": "{ability} Saving Throw",
-"DND5E.ScalingFormula": "Scaling Formula",
-"DND5E.ScalingMode": "Scaling Mode",
-"DND5E.ScalingValue": "Scaling Value",
-"DND5E.School": "School",
-"DND5E.SchoolAbj": "Abjuration",
-"DND5E.SchoolCon": "Conjuration",
-"DND5E.SchoolDiv": "Divination",
-"DND5E.SchoolEnc": "Enchantment",
-"DND5E.SchoolEvo": "Evocation",
-"DND5E.SchoolIll": "Illusion",
-"DND5E.SchoolNec": "Necromancy",
-"DND5E.SchoolTrs": "Transmutation",
-"DND5E.Size": "Size",
-"DND5E.SizeGargantuan": "Gargantuan",
-"DND5E.SizeGargantuanAbbr": "Gt",
-"DND5E.SizeHuge": "Huge",
-"DND5E.SizeHugeAbbr": "Hg",
-"DND5E.SizeLarge": "Large",
-"DND5E.SizeLargeAbbr": "Lg",
-"DND5E.SizeMedium": "Medium",
-"DND5E.SizeMediumAbbr": "Md",
-"DND5E.SizeSmall": "Small",
-"DND5E.SizeSmallAbbr": "Sm",
-"DND5E.SizeTiny": "Tiny",
-"DND5E.SizeTinyAbbr": "Tn",
+"BB1E.SheetModeEdit": "Edit",
+"BB1E.SheetModePlay": "Play",
+"BB1E.SavingThrow": "Saving Throw",
+"BB1E.SavingThrowDC": "DC {dc} {ability} Saving Throw",
+"BB1E.SavingThrowRoll": "Roll {ability} Saving Throw",
+"BB1E.SavingThrowShort": "Save",
+"BB1E.SaveDC": "DC {dc} {ability}",
+"BB1E.SavePromptTitle": "{ability} Saving Throw",
+"BB1E.ScalingFormula": "Scaling Formula",
+"BB1E.ScalingMode": "Scaling Mode",
+"BB1E.ScalingValue": "Scaling Value",
+"BB1E.School": "School",
+"BB1E.SchoolAbj": "Abjuration",
+"BB1E.SchoolCon": "Conjuration",
+"BB1E.SchoolDiv": "Divination",
+"BB1E.SchoolEnc": "Enchantment",
+"BB1E.SchoolEvo": "Evocation",
+"BB1E.SchoolIll": "Illusion",
+"BB1E.SchoolNec": "Necromancy",
+"BB1E.SchoolTrs": "Transmutation",
+"BB1E.Size": "Size",
+"BB1E.SizeGargantuan": "Gargantuan",
+"BB1E.SizeGargantuanAbbr": "Gt",
+"BB1E.SizeHuge": "Huge",
+"BB1E.SizeHugeAbbr": "Hg",
+"BB1E.SizeLarge": "Large",
+"BB1E.SizeLargeAbbr": "Lg",
+"BB1E.SizeMedium": "Medium",
+"BB1E.SizeMediumAbbr": "Md",
+"BB1E.SizeSmall": "Small",
+"BB1E.SizeSmallAbbr": "Sm",
+"BB1E.SizeTiny": "Tiny",
+"BB1E.SizeTinyAbbr": "Tn",
 
-"DND5E.SKILL": {
+"BB1E.SKILL": {
   "SECTIONS": {
     "Details": "{label} Details",
     "Bonuses": {
@@ -3561,45 +3561,45 @@
   }
 },
 
-"DND5E.Skill": "Skill",
-"DND5E.Skills": "Skills",
-"DND5E.SkillAcr": "Acrobatics",
-"DND5E.SkillAni": "Animal Handling",
-"DND5E.SkillArc": "Arcana",
-"DND5E.SkillAth": "Athletics",
-"DND5E.SkillDec": "Deception",
-"DND5E.SkillHis": "History",
-"DND5E.SkillIns": "Insight",
-"DND5E.SkillInv": "Investigation",
-"DND5E.SkillItm": "Intimidation",
-"DND5E.SkillMed": "Medicine",
-"DND5E.SkillNat": "Nature",
-"DND5E.SkillPer": "Persuasion",
-"DND5E.SkillPrc": "Perception",
-"DND5E.SkillPrf": "Performance",
-"DND5E.SkillRel": "Religion",
-"DND5E.SkillSlt": "Sleight of Hand",
-"DND5E.SkillSte": "Stealth",
-"DND5E.SkillSur": "Survival",
-"DND5E.SkillRoll": "Roll {ability} ({skill}) Check",
-"DND5E.SkillPromptTitle": "{ability} ({skill}) Check",
-"DND5E.SkillConfigureTitle": "Configure {skill}",
-"DND5E.SkillConfigure": "Configure Skill",
-"DND5E.SkillsConfig": "Configure Skills",
-"DND5E.SkillBonuses": "Skill Bonuses",
-"DND5E.SkillBonusCheck": "Check Bonus",
-"DND5E.SkillBonusPassive": "Passive Bonus",
-"DND5E.SkillConfigurationHint": "Configure skill proficiency and bonuses.",
-"DND5E.SkillGlobalBonusCheckHint": "This bonus applies to all skill checks made by this actor.",
-"DND5E.SkillModifierHint": "{skill} Modifier",
-"DND5E.SkillPassiveHint": "Passive {skill}",
-"DND5E.SkillPassiveSpecificHint": "Passive {ability} ({skill})",
-"DND5E.SkillPassiveScore": "Passive {skill} Score",
-"DND5E.SkillPassives": "Skill Passives",
-"DND5E.Skin": "Skin",
-"DND5E.Skip": "Skip",
+"BB1E.Skill": "Skill",
+"BB1E.Skills": "Skills",
+"BB1E.SkillAcr": "Acrobatics",
+"BB1E.SkillAni": "Animal Handling",
+"BB1E.SkillArc": "Arcana",
+"BB1E.SkillAth": "Athletics",
+"BB1E.SkillDec": "Deception",
+"BB1E.SkillHis": "History",
+"BB1E.SkillIns": "Insight",
+"BB1E.SkillInv": "Investigation",
+"BB1E.SkillItm": "Intimidation",
+"BB1E.SkillMed": "Medicine",
+"BB1E.SkillNat": "Nature",
+"BB1E.SkillPer": "Persuasion",
+"BB1E.SkillPrc": "Perception",
+"BB1E.SkillPrf": "Performance",
+"BB1E.SkillRel": "Religion",
+"BB1E.SkillSlt": "Sleight of Hand",
+"BB1E.SkillSte": "Stealth",
+"BB1E.SkillSur": "Survival",
+"BB1E.SkillRoll": "Roll {ability} ({skill}) Check",
+"BB1E.SkillPromptTitle": "{ability} ({skill}) Check",
+"BB1E.SkillConfigureTitle": "Configure {skill}",
+"BB1E.SkillConfigure": "Configure Skill",
+"BB1E.SkillsConfig": "Configure Skills",
+"BB1E.SkillBonuses": "Skill Bonuses",
+"BB1E.SkillBonusCheck": "Check Bonus",
+"BB1E.SkillBonusPassive": "Passive Bonus",
+"BB1E.SkillConfigurationHint": "Configure skill proficiency and bonuses.",
+"BB1E.SkillGlobalBonusCheckHint": "This bonus applies to all skill checks made by this actor.",
+"BB1E.SkillModifierHint": "{skill} Modifier",
+"BB1E.SkillPassiveHint": "Passive {skill}",
+"BB1E.SkillPassiveSpecificHint": "Passive {ability} ({skill})",
+"BB1E.SkillPassiveScore": "Passive {skill} Score",
+"BB1E.SkillPassives": "Skill Passives",
+"BB1E.Skin": "Skin",
+"BB1E.Skip": "Skip",
 
-"DND5E.SOURCE": {
+"BB1E.SOURCE": {
   "FIELDS": {
     "source": {
       "label": "Source",
@@ -3635,10 +3635,10 @@
   }
 },
 
-"DND5E.Special": "Special",
-"DND5E.SpecialHint": "Special values separated by semi-colons.",
-"DND5E.SpecialTraits": "Special Traits",
-"DND5E.Species": {
+"BB1E.Special": "Special",
+"BB1E.SpecialHint": "Special values separated by semi-colons.",
+"BB1E.SpecialTraits": "Special Traits",
+"BB1E.Species": {
   "Label": "Species",
   "Add": "Add Species",
   "AddLegacy": "Add Race",
@@ -3646,22 +3646,22 @@
   "FeaturesLegacy": "Race Features",
   "Name": "Species Name"
 },
-"DND5E.Speed": "Speed",
-"DND5E.SpeedSpecial": "Special Movement",
-"DND5E.SpellAbility": "Spellcasting Ability",
-"DND5E.SpellAbilitySet": "Set as Primary Spellcasting Ability",
-"DND5E.SpellAdd": "Add Spell",
-"DND5E.SpellCantrip": "Cantrip",
-"DND5E.SpellCastConsume": "Consume Spell Slot?",
-"DND5E.SpellCastNoSlots": "You have no available {level} spell slots with which to cast {name}",
-"DND5E.SpellCastNoSlotsLeft": "You have no available spell slots with which to cast {name}!",
-"DND5E.SpellCastTime": "Casting Time",
-"DND5E.SpellCastUpcast": "Cast at Level",
-"DND5E.SpellcasterLevel": "Spellcaster Level",
-"DND5E.SpellCastingHeader": "Spell Casting",
-"DND5E.Spellcasting": "Spellcasting",
+"BB1E.Speed": "Speed",
+"BB1E.SpeedSpecial": "Special Movement",
+"BB1E.SpellAbility": "Spellcasting Ability",
+"BB1E.SpellAbilitySet": "Set as Primary Spellcasting Ability",
+"BB1E.SpellAdd": "Add Spell",
+"BB1E.SpellCantrip": "Cantrip",
+"BB1E.SpellCastConsume": "Consume Spell Slot?",
+"BB1E.SpellCastNoSlots": "You have no available {level} spell slots with which to cast {name}",
+"BB1E.SpellCastNoSlotsLeft": "You have no available spell slots with which to cast {name}!",
+"BB1E.SpellCastTime": "Casting Time",
+"BB1E.SpellCastUpcast": "Cast at Level",
+"BB1E.SpellcasterLevel": "Spellcaster Level",
+"BB1E.SpellCastingHeader": "Spell Casting",
+"BB1E.Spellcasting": "Spellcasting",
 
-"DND5E.SPELLCASTING": {
+"BB1E.SPELLCASTING": {
   "METHODS": {
     "AtWill": {
       "label": "At-Will"
@@ -3715,14 +3715,14 @@
   "Unlabeled": "Unlabeled Spellcasting"
 },
 
-"DND5E.SpellcastingClass": "{class} Spellcasting",
-"DND5E.SpellComponent": "Spell Component",
-"DND5E.SpellComponents": "Spell Components",
-"DND5E.SpellCreate": "Create Spell",
-"DND5E.SpellDC": "Spell DC",
-"DND5E.SpellDetails": "Spell Details",
-"DND5E.SpellEffects": "Spell Effects",
-"DND5E.SpellHeader": {
+"BB1E.SpellcastingClass": "{class} Spellcasting",
+"BB1E.SpellComponent": "Spell Component",
+"BB1E.SpellComponents": "Spell Components",
+"BB1E.SpellCreate": "Create Spell",
+"BB1E.SpellDC": "Spell DC",
+"BB1E.SpellDetails": "Spell Details",
+"BB1E.SpellEffects": "Spell Effects",
+"BB1E.SpellHeader": {
   "Formula": "Formula",
   "Range": "Range",
   "Roll": "Roll",
@@ -3730,70 +3730,70 @@
   "Target": "Target",
   "Time": "Time"
 },
-"DND5E.SpellLevel": "Spell Level",
-"DND5E.SpellLevels": "Spell Levels",
-"DND5E.SpellLevel0": "Cantrip",
-"DND5E.SpellLevel1": "1st Level",
-"DND5E.SpellLevel2": "2nd Level",
-"DND5E.SpellLevel3": "3rd Level",
-"DND5E.SpellLevel4": "4th Level",
-"DND5E.SpellLevel5": "5th Level",
-"DND5E.SpellLevel6": "6th Level",
-"DND5E.SpellLevel7": "7th Level",
-"DND5E.SpellLevel8": "8th Level",
-"DND5E.SpellLevel9": "9th Level",
-"DND5E.SpellLevelSpell": "{level} ({n} Slots)",
-"DND5E.SpellLevelPact": "Pact Slot [Level {level}] ({n} Slots)",
-"DND5E.SpellMaterials": "Spellcasting Materials",
-"DND5E.SpellMaterialsConsumed": "Consume Materials",
-"DND5E.SpellMaterialsCost": "Material Cost",
-"DND5E.SpellMaterialsDescription": "Material Description",
-"DND5E.SpellMaterialsSupply": "Material Supply",
-"DND5E.SpellName": "Spell Name",
-"DND5E.SpellNone": "None",
-"DND5E.SpellPrepAtWill": "At-Will",
-"DND5E.SpellPrepInnate": "Innate Spellcasting",
-"DND5E.SpellPrepRitual": "Ritual Only",
-"DND5E.SpellPrepPrepared": "Prepared",
-"DND5E.SpellPrepAlways": "Always Prepared",
-"DND5E.SpellPreparation": {
+"BB1E.SpellLevel": "Spell Level",
+"BB1E.SpellLevels": "Spell Levels",
+"BB1E.SpellLevel0": "Cantrip",
+"BB1E.SpellLevel1": "1st Level",
+"BB1E.SpellLevel2": "2nd Level",
+"BB1E.SpellLevel3": "3rd Level",
+"BB1E.SpellLevel4": "4th Level",
+"BB1E.SpellLevel5": "5th Level",
+"BB1E.SpellLevel6": "6th Level",
+"BB1E.SpellLevel7": "7th Level",
+"BB1E.SpellLevel8": "8th Level",
+"BB1E.SpellLevel9": "9th Level",
+"BB1E.SpellLevelSpell": "{level} ({n} Slots)",
+"BB1E.SpellLevelPact": "Pact Slot [Level {level}] ({n} Slots)",
+"BB1E.SpellMaterials": "Spellcasting Materials",
+"BB1E.SpellMaterialsConsumed": "Consume Materials",
+"BB1E.SpellMaterialsCost": "Material Cost",
+"BB1E.SpellMaterialsDescription": "Material Description",
+"BB1E.SpellMaterialsSupply": "Material Supply",
+"BB1E.SpellName": "Spell Name",
+"BB1E.SpellNone": "None",
+"BB1E.SpellPrepAtWill": "At-Will",
+"BB1E.SpellPrepInnate": "Innate Spellcasting",
+"BB1E.SpellPrepRitual": "Ritual Only",
+"BB1E.SpellPrepPrepared": "Prepared",
+"BB1E.SpellPrepAlways": "Always Prepared",
+"BB1E.SpellPreparation": {
   "Label": "Spell Preparation",
   "Formula": "Preparation Formula",
   "Method": "Spellcasting Method"
 },
-"DND5E.SpellSourceClass": "Source Class",
-"DND5E.SpellPrepared": "Prepared",
-"DND5E.SpellProgArt": "Artificer",
-"DND5E.SpellProgAvailable": "Available slots",
-"DND5E.SpellProgFull": "Full Caster",
-"DND5E.SpellProgHalf": "Half Caster",
-"DND5E.SpellProgLeveled": "Leveled Magic",
-"DND5E.SpellProgOverride": "Override slots",
-"DND5E.SpellProgPact": "Pact Magic",
-"DND5E.SpellProgThird": "Third Caster",
-"DND5E.SpellProgression": "Spell Progression",
-"DND5E.SpellsSearch": "Search spells",
-"DND5E.SpellSchool": "Spell School",
-"DND5E.SpellScroll": "Spell Scroll",
-"DND5E.SpellSlotExpended": "Expended Spell Slot",
-"DND5E.SpellSlotN.one": "{n}st spell slot",
-"DND5E.SpellSlotN.two": "{n}nd spell slot",
-"DND5E.SpellSlotN.few": "{n}rd spell slot",
-"DND5E.SpellSlotN.other": "{n}th spell slot",
-"DND5E.SpellSlotTemporary": "Temporary Spell Slot",
-"DND5E.SpellSlotsN.one": "{n}st Level Slots",
-"DND5E.SpellSlotsN.two": "{n}nd Level Slots",
-"DND5E.SpellSlotsN.few": "{n}rd Level Slots",
-"DND5E.SpellSlotsN.other": "{n}th Level Slots",
-"DND5E.SpellSlotsPact": "Pact Slots",
-"DND5E.SpellSlotsConfig": "Configure Spell Slots",
-"DND5E.SpellTag": "Spell Tag",
-"DND5E.SpellTarget": "Spell Target",
-"DND5E.SpellUnprepared": "Unprepared",
-"DND5E.SpellUsage": "Spell Usage",
-"DND5E.Spellbook": "Spellbook",
-"DND5E.Spent": "Spent",
-"DND5E.StartingEquipment": {
+"BB1E.SpellSourceClass": "Source Class",
+"BB1E.SpellPrepared": "Prepared",
+"BB1E.SpellProgArt": "Artificer",
+"BB1E.SpellProgAvailable": "Available slots",
+"BB1E.SpellProgFull": "Full Caster",
+"BB1E.SpellProgHalf": "Half Caster",
+"BB1E.SpellProgLeveled": "Leveled Magic",
+"BB1E.SpellProgOverride": "Override slots",
+"BB1E.SpellProgPact": "Pact Magic",
+"BB1E.SpellProgThird": "Third Caster",
+"BB1E.SpellProgression": "Spell Progression",
+"BB1E.SpellsSearch": "Search spells",
+"BB1E.SpellSchool": "Spell School",
+"BB1E.SpellScroll": "Spell Scroll",
+"BB1E.SpellSlotExpended": "Expended Spell Slot",
+"BB1E.SpellSlotN.one": "{n}st spell slot",
+"BB1E.SpellSlotN.two": "{n}nd spell slot",
+"BB1E.SpellSlotN.few": "{n}rd spell slot",
+"BB1E.SpellSlotN.other": "{n}th spell slot",
+"BB1E.SpellSlotTemporary": "Temporary Spell Slot",
+"BB1E.SpellSlotsN.one": "{n}st Level Slots",
+"BB1E.SpellSlotsN.two": "{n}nd Level Slots",
+"BB1E.SpellSlotsN.few": "{n}rd Level Slots",
+"BB1E.SpellSlotsN.other": "{n}th Level Slots",
+"BB1E.SpellSlotsPact": "Pact Slots",
+"BB1E.SpellSlotsConfig": "Configure Spell Slots",
+"BB1E.SpellTag": "Spell Tag",
+"BB1E.SpellTarget": "Spell Target",
+"BB1E.SpellUnprepared": "Unprepared",
+"BB1E.SpellUsage": "Spell Usage",
+"BB1E.Spellbook": "Spellbook",
+"BB1E.Spent": "Spent",
+"BB1E.StartingEquipment": {
   "Title": "Starting Equipment",
   "Action": {
     "AddEntry": "Add Entry",
@@ -3823,16 +3823,16 @@
     "Hint": "Formula in GP that can be used in place of starting equipment."
   }
 },
-"DND5E.SubclassAdd": "Add Subclass",
-"DND5E.SubclassIdentifierHint": "This identifier should match the identifier on the parent class to ensure they are properly linked.",
-"DND5E.SubclassAssignmentError": "{class} already has a subclass. Remove the existing '{subclass}' subclass before adding a new one.",
-"DND5E.SubclassDuplicateError": "A subclass with the identifier {identifier} already exists on this actor.",
-"DND5E.SubclassMismatchWarn": "{name} subclass has no matching class with identifier '{class}'.",
-"DND5E.SubclassName": "Subclass Name",
-"DND5E.Subtype": "Subtype",
-"DND5E.Summary": "Summary",
+"BB1E.SubclassAdd": "Add Subclass",
+"BB1E.SubclassIdentifierHint": "This identifier should match the identifier on the parent class to ensure they are properly linked.",
+"BB1E.SubclassAssignmentError": "{class} already has a subclass. Remove the existing '{subclass}' subclass before adding a new one.",
+"BB1E.SubclassDuplicateError": "A subclass with the identifier {identifier} already exists on this actor.",
+"BB1E.SubclassMismatchWarn": "{name} subclass has no matching class with identifier '{class}'.",
+"BB1E.SubclassName": "Subclass Name",
+"BB1E.Subtype": "Subtype",
+"BB1E.Summary": "Summary",
 
-"DND5E.SUMMON": {
+"BB1E.SUMMON": {
   "Title": "Summon",
   "FIELDS": {
     "bonuses": {
@@ -3975,13 +3975,13 @@
   }
 },
 
-"DND5E.Summoning": {
+"BB1E.Summoning": {
   "Label": "Summoning"
 },
-"DND5E.Supply": "Supply",
-"DND5E.Suppressed": "Suppressed",
+"BB1E.Supply": "Supply",
+"BB1E.Suppressed": "Suppressed",
 
-"DND5E.TARGET": {
+"BB1E.TARGET": {
   "Action": {
     "PlaceTemplate": "Place Measured Template"
   },
@@ -4208,41 +4208,41 @@
   }
 },
 
-"DND5E.Target": "Target",
-"DND5E.TargetPl": "Targets",
-"DND5E.TargetType": "Target Type",
-"DND5E.TargetTypeArea": "Area",
-"DND5E.TargetTypeIndividual": "Individual",
-"DND5E.TargetUnits": "Area of Effect Units",
-"DND5E.TargetValue": "Target Length or Count",
-"DND5E.TargetWidth": "Line Width",
-"DND5E.TemplatePrompt": "Template Prompt",
-"DND5E.TemplatePromptTooltip": "If unchecked, the prompt for placing a Measured Template will be suppressed.",
-"DND5E.Temp": "Temp",
-"DND5E.Threshold": "Threshold",
-"DND5E.TimeDay": "Days",
-"DND5E.TimeDayAbbr": "d",
-"DND5E.TimeDisp": "Until Dispelled",
-"DND5E.TimeDispTrig": "Until Dispelled or Triggered",
-"DND5E.TimeHour": "Hours",
-"DND5E.TimeHourAbbr": "h",
-"DND5E.TimeInst": "Instantaneous",
-"DND5E.TimeMinute": "Minutes",
-"DND5E.TimeMinuteAbbr": "m",
-"DND5E.TimeMonth": "Months",
-"DND5E.TimePerm": "Permanent",
-"DND5E.TimeRound": "Rounds",
-"DND5E.TimeTurn": "Turns",
-"DND5E.TimeYear": "Years",
-"DND5E.TMP": "TMP",
-"DND5E.ToHit": "To Hit",
-"DND5E.Tokens": {
+"BB1E.Target": "Target",
+"BB1E.TargetPl": "Targets",
+"BB1E.TargetType": "Target Type",
+"BB1E.TargetTypeArea": "Area",
+"BB1E.TargetTypeIndividual": "Individual",
+"BB1E.TargetUnits": "Area of Effect Units",
+"BB1E.TargetValue": "Target Length or Count",
+"BB1E.TargetWidth": "Line Width",
+"BB1E.TemplatePrompt": "Template Prompt",
+"BB1E.TemplatePromptTooltip": "If unchecked, the prompt for placing a Measured Template will be suppressed.",
+"BB1E.Temp": "Temp",
+"BB1E.Threshold": "Threshold",
+"BB1E.TimeDay": "Days",
+"BB1E.TimeDayAbbr": "d",
+"BB1E.TimeDisp": "Until Dispelled",
+"BB1E.TimeDispTrig": "Until Dispelled or Triggered",
+"BB1E.TimeHour": "Hours",
+"BB1E.TimeHourAbbr": "h",
+"BB1E.TimeInst": "Instantaneous",
+"BB1E.TimeMinute": "Minutes",
+"BB1E.TimeMinuteAbbr": "m",
+"BB1E.TimeMonth": "Months",
+"BB1E.TimePerm": "Permanent",
+"BB1E.TimeRound": "Rounds",
+"BB1E.TimeTurn": "Turns",
+"BB1E.TimeYear": "Years",
+"BB1E.TMP": "TMP",
+"BB1E.ToHit": "To Hit",
+"BB1E.Tokens": {
   "NoneSelected": "No Tokens Selected",
   "NoneTargeted": "No Tokens Targeted",
   "Selected": "Selected",
   "Targeted": "Targeted"
 },
-"DND5E.TokenRings": {
+"BB1E.TokenRings": {
   "BackgroundColor": "Background Color",
   "Effects": {
     "Label": "Effects",
@@ -4259,9 +4259,9 @@
   },
   "Title": "Dynamic Ring"
 },
-"DND5E.ToggleDescription": "Toggle Description",
+"BB1E.ToggleDescription": "Toggle Description",
 
-"DND5E.TOOL": {
+"BB1E.TOOL": {
   "SECTIONS": {
     "Details": "{label} Details",
     "Bonuses": {
@@ -4275,63 +4275,63 @@
   }
 },
 
-"DND5E.ToolArtisans": "Artisan's Tools",
-"DND5E.ToolBonuses": "Tool Bonuses",
-"DND5E.ToolCheck": "Tool Check",
-"DND5E.ToolConfigure": "Configure Tool Proficiency",
-"DND5E.ToolDisguiseKit": "Disguise Kit",
-"DND5E.ToolForgeryKit": "Forgery Kit",
-"DND5E.ToolGamingSet": "Gaming Set",
-"DND5E.ToolHerbalismKit": "Herbalism Kit",
-"DND5E.ToolMusicalInstrument": "Musical Instrument",
-"DND5E.ToolNavigators": "Navigator's Tools",
-"DND5E.ToolPoisonersKit": "Poisoner's Kit",
-"DND5E.ToolPromptTitle": "{tool} Check",
-"DND5E.ToolThieves": "Thieves' Tools",
-"DND5E.ToolVehicle": "Vehicles",
-"DND5E.TraitAll": "All {category}",
-"DND5E.TraitArmorPlural.one": "Armor Training",
-"DND5E.TraitArmorPlural.other": "Armor Training",
-"DND5E.TraitArmorProf": "Armor Training",
-"DND5E.TraitArmorLegacyPlural.one": "Armor Proficiency",
-"DND5E.TraitArmorLegacyPlural.other": "Armor Proficiencies",
-"DND5E.TraitArmorLegacyProf": "Armor Proficiencies",
-"DND5E.TraitCIPlural.one": "Condition Immunity",
-"DND5E.TraitCIPlural.other": "Condition Immunities",
-"DND5E.TraitConfig": "Configure {trait}",
-"DND5E.TraitConfigChooseAnyCounted": "any {count} {type}",
-"DND5E.TraitConfigChooseAnyUncounted": "any {type}",
-"DND5E.TraitConfigChooseList": "{count} from {list}",
-"DND5E.TraitConfigChooseOther": "{count} other {type}",
-"DND5E.TraitConfigChooseWrapper": "Choose {choices}",
-"DND5E.TraitDIPlural.one": "Damage Immunity",
-"DND5E.TraitDIPlural.other": "Damage Immunities",
-"DND5E.TraitDMPlural.one": "Damage Modification",
-"DND5E.TraitDMPlural.other": "Damage Modifications",
-"DND5E.TraitDRPlural.one": "Damage Resistance",
-"DND5E.TraitDRPlural.other": "Damage Resistances",
-"DND5E.TraitDVPlural.one": "Damage Vulnerability",
-"DND5E.TraitDVPlural.other": "Damage Vulnerabilities",
-"DND5E.TraitGenericPlural.one": "Trait",
-"DND5E.TraitGenericPlural.other": "Traits",
-"DND5E.TraitLanguagesPlural.one": "Language",
-"DND5E.TraitLanguagesPlural.other": "Languages",
-"DND5E.TraitSave": "Update",
-"DND5E.TraitSavesPlural.one": "Saving Throw Proficiency",
-"DND5E.TraitSavesPlural.other": "Saving Throw Proficiencies",
-"DND5E.TraitSelectorSpecial": "Special (Split with Semi-Colon)",
-"DND5E.TraitSkillsPlural.one": "Skill Proficiency",
-"DND5E.TraitSkillsPlural.other": "Skill Proficiencies",
-"DND5E.TraitToolPlural.one": "Tool Proficiency",
-"DND5E.TraitToolPlural.other": "Tool Proficiencies",
-"DND5E.TraitToolProf": "Tool Proficiencies",
-"DND5E.TraitWeaponPlural.one": "Weapon Proficiency",
-"DND5E.TraitWeaponPlural.other": "Weapon Proficiencies",
-"DND5E.TraitWeaponProf": "Weapon Proficiencies",
-"DND5E.Traits": "Traits",
-"DND5E.TraitsChosen": "Chosen Traits",
+"BB1E.ToolArtisans": "Artisan's Tools",
+"BB1E.ToolBonuses": "Tool Bonuses",
+"BB1E.ToolCheck": "Tool Check",
+"BB1E.ToolConfigure": "Configure Tool Proficiency",
+"BB1E.ToolDisguiseKit": "Disguise Kit",
+"BB1E.ToolForgeryKit": "Forgery Kit",
+"BB1E.ToolGamingSet": "Gaming Set",
+"BB1E.ToolHerbalismKit": "Herbalism Kit",
+"BB1E.ToolMusicalInstrument": "Musical Instrument",
+"BB1E.ToolNavigators": "Navigator's Tools",
+"BB1E.ToolPoisonersKit": "Poisoner's Kit",
+"BB1E.ToolPromptTitle": "{tool} Check",
+"BB1E.ToolThieves": "Thieves' Tools",
+"BB1E.ToolVehicle": "Vehicles",
+"BB1E.TraitAll": "All {category}",
+"BB1E.TraitArmorPlural.one": "Armor Training",
+"BB1E.TraitArmorPlural.other": "Armor Training",
+"BB1E.TraitArmorProf": "Armor Training",
+"BB1E.TraitArmorLegacyPlural.one": "Armor Proficiency",
+"BB1E.TraitArmorLegacyPlural.other": "Armor Proficiencies",
+"BB1E.TraitArmorLegacyProf": "Armor Proficiencies",
+"BB1E.TraitCIPlural.one": "Condition Immunity",
+"BB1E.TraitCIPlural.other": "Condition Immunities",
+"BB1E.TraitConfig": "Configure {trait}",
+"BB1E.TraitConfigChooseAnyCounted": "any {count} {type}",
+"BB1E.TraitConfigChooseAnyUncounted": "any {type}",
+"BB1E.TraitConfigChooseList": "{count} from {list}",
+"BB1E.TraitConfigChooseOther": "{count} other {type}",
+"BB1E.TraitConfigChooseWrapper": "Choose {choices}",
+"BB1E.TraitDIPlural.one": "Damage Immunity",
+"BB1E.TraitDIPlural.other": "Damage Immunities",
+"BB1E.TraitDMPlural.one": "Damage Modification",
+"BB1E.TraitDMPlural.other": "Damage Modifications",
+"BB1E.TraitDRPlural.one": "Damage Resistance",
+"BB1E.TraitDRPlural.other": "Damage Resistances",
+"BB1E.TraitDVPlural.one": "Damage Vulnerability",
+"BB1E.TraitDVPlural.other": "Damage Vulnerabilities",
+"BB1E.TraitGenericPlural.one": "Trait",
+"BB1E.TraitGenericPlural.other": "Traits",
+"BB1E.TraitLanguagesPlural.one": "Language",
+"BB1E.TraitLanguagesPlural.other": "Languages",
+"BB1E.TraitSave": "Update",
+"BB1E.TraitSavesPlural.one": "Saving Throw Proficiency",
+"BB1E.TraitSavesPlural.other": "Saving Throw Proficiencies",
+"BB1E.TraitSelectorSpecial": "Special (Split with Semi-Colon)",
+"BB1E.TraitSkillsPlural.one": "Skill Proficiency",
+"BB1E.TraitSkillsPlural.other": "Skill Proficiencies",
+"BB1E.TraitToolPlural.one": "Tool Proficiency",
+"BB1E.TraitToolPlural.other": "Tool Proficiencies",
+"BB1E.TraitToolProf": "Tool Proficiencies",
+"BB1E.TraitWeaponPlural.one": "Weapon Proficiency",
+"BB1E.TraitWeaponPlural.other": "Weapon Proficiencies",
+"BB1E.TraitWeaponProf": "Weapon Proficiencies",
+"BB1E.Traits": "Traits",
+"BB1E.TraitsChosen": "Chosen Traits",
 
-"DND5E.TRANSFORM": {
+"BB1E.TRANSFORM": {
   "Action": {
     "Restore": "Restore Transformation",
     "Transform": "Transform"
@@ -4561,7 +4561,7 @@
   }
 },
 
-"DND5E.Travel": {
+"BB1E.Travel": {
   "Label": "Travel Pace",
   "Pace": {
     "Fast": "Fast",
@@ -4570,7 +4570,7 @@
   }
 },
 
-"DND5E.Treasure": {
+"BB1E.Treasure": {
   "Categories": {
     "Any": "Any",
     "Arcana": "Arcana",
@@ -4585,17 +4585,17 @@
     "Title": "Configure Treasure"
   }
 },
-"DND5E.Trigger": "Trigger",
-"DND5E.Type": "Type",
-"DND5E.Uncrewed": "Uncrewed",
-"DND5E.Unequipped": "Not Equipped",
-"DND5E.Unidentified.DefaultName": "Unidentified {name}",
-"DND5E.Unidentified.Notice": "You must identify this item to learn its details.",
-"DND5E.Unidentified.Title": "Unidentified",
-"DND5E.Unidentified.Value": "???",
-"DND5E.Unit": "Unit",
+"BB1E.Trigger": "Trigger",
+"BB1E.Type": "Type",
+"BB1E.Uncrewed": "Uncrewed",
+"BB1E.Unequipped": "Not Equipped",
+"BB1E.Unidentified.DefaultName": "Unidentified {name}",
+"BB1E.Unidentified.Notice": "You must identify this item to learn its details.",
+"BB1E.Unidentified.Title": "Unidentified",
+"BB1E.Unidentified.Value": "???",
+"BB1E.Unit": "Unit",
 
-"DND5E.UNITS": {
+"BB1E.UNITS": {
   "DISTANCE": {
     "Label": "Distance Units",
     "Foot": {
@@ -4729,10 +4729,10 @@
   }
 },
 
-"DND5E.Unknown": "Unknown",
-"DND5E.Unlimited": "Unlimited",
+"BB1E.Unknown": "Unknown",
+"BB1E.Unlimited": "Unlimited",
 
-"DND5E.USAGE": {
+"BB1E.USAGE": {
   "SECTION": {
     "Consumption": "Consumption",
     "Creation": "Creation",
@@ -4740,19 +4740,19 @@
   }
 },
 
-"DND5E.Usage": "Usage",
-"DND5E.Use": "Use",
-"DND5E.UseItem": "Use {item}",
-"DND5E.Uses": "Uses",
-"DND5E.UsesAvailable": "Available Uses",
-"DND5E.UsesMax": "Maximum Uses",
-"DND5E.UsesPeriod": "Recovery Period",
-"DND5E.UsesPeriods": {
+"BB1E.Usage": "Usage",
+"BB1E.Use": "Use",
+"BB1E.UseItem": "Use {item}",
+"BB1E.Uses": "Uses",
+"BB1E.UsesAvailable": "Available Uses",
+"BB1E.UsesMax": "Maximum Uses",
+"BB1E.UsesPeriod": "Recovery Period",
+"BB1E.UsesPeriods": {
   "Charges": "Charges",
   "ChargesAbbreviation": "Charges"
 },
 
-"DND5E.USES": {
+"BB1E.USES": {
   "FIELDS": {
     "uses": {
       "label": "Uses",
@@ -4838,7 +4838,7 @@
   }
 },
 
-"DND5E.UTILITY": {
+"BB1E.UTILITY": {
   "Title": "Use",
   "FIELDS": {
     "roll": {
@@ -4863,9 +4863,9 @@
   }
 },
 
-"DND5E.Value": "Value",
+"BB1E.Value": "Value",
 
-"DND5E.VEHICLE": {
+"BB1E.VEHICLE": {
   "MOUNTABLE": {
     "FIELDS": {
       "cover": {
@@ -4902,45 +4902,45 @@
   }
 },
 
-"DND5E.Vehicle": "Vehicle",
-"DND5E.VehicleActions": "Actions",
-"DND5E.VehicleActionsHint": "Actions taken with full crew complement",
-"DND5E.VehicleActionMax": "Maximum Actions",
-"DND5E.VehicleActionStations": "Action Stations",
-"DND5E.VehicleActionThresholds": "Action Thresholds",
-"DND5E.VehicleActionThresholdsFull": "Full Crew Complement",
-"DND5E.VehicleActionThresholdsMid": "Partial Crew Complement",
-"DND5E.VehicleActionThresholdsMin": "Minimum Crew Complement",
-"DND5E.VehicleCargo": "Cargo",
-"DND5E.VehicleCargoCapacity": "Cargo Capacity",
-"DND5E.VehicleCargoCrew": "Cargo & Crew",
-"DND5E.VehicleCreatureCapacity": "Creature Capacity",
-"DND5E.VehicleCrew": "Crew",
-"DND5E.VehicleCrewPassengers": "Crew & Passengers",
-"DND5E.VehicleCrewed": "Crewed",
-"DND5E.VehicleCrewAction": "Crew Action",
-"DND5E.VehicleEquipment": "Vehicle Equipment",
-"DND5E.VehicleMishap": "Mishap",
-"DND5E.VehicleMishapThreshold": "Mishap Threshold",
-"DND5E.VehiclePassengers": "Passengers",
-"DND5E.VehiclePassengerName": "Passenger Name or Type",
-"DND5E.VehiclePassengerQuantity": "Passenger Quantity",
-"DND5E.VehicleType": "Vehicle Type",
-"DND5E.VehicleTypeAir": "Air Vehicle",
-"DND5E.VehicleTypeLand": "Land Vehicle",
-"DND5E.VehicleTypeSpace": "Space Vehicle",
-"DND5E.VehicleTypeWater": "Water Vehicle",
-"DND5E.VehicleUncrewed": "Uncrewed",
-"DND5E.Versatile": "Versatile",
-"DND5E.VersatileDamage": "Versatile Damage",
-"DND5E.VsDC": "vs DC.",
-"DND5E.Vulnerabilities": "Vulnerabilities",
-"DND5E.WarnBadACFormula": "The provided AC formula \"{formula}\" could not be evaluated.",
-"DND5E.WarnCantAddMultipleAdvancements": "It is not currently possible to add multiple items with advancements to an actor at the same time. Please add them individually.",
-"DND5E.WarnMultipleArmor": "More than one suit of armor equipped, AC calculation may be incorrect.",
-"DND5E.WarnMultipleShields": "More than one shield equipped, AC calculation may be incorrect.",
+"BB1E.Vehicle": "Vehicle",
+"BB1E.VehicleActions": "Actions",
+"BB1E.VehicleActionsHint": "Actions taken with full crew complement",
+"BB1E.VehicleActionMax": "Maximum Actions",
+"BB1E.VehicleActionStations": "Action Stations",
+"BB1E.VehicleActionThresholds": "Action Thresholds",
+"BB1E.VehicleActionThresholdsFull": "Full Crew Complement",
+"BB1E.VehicleActionThresholdsMid": "Partial Crew Complement",
+"BB1E.VehicleActionThresholdsMin": "Minimum Crew Complement",
+"BB1E.VehicleCargo": "Cargo",
+"BB1E.VehicleCargoCapacity": "Cargo Capacity",
+"BB1E.VehicleCargoCrew": "Cargo & Crew",
+"BB1E.VehicleCreatureCapacity": "Creature Capacity",
+"BB1E.VehicleCrew": "Crew",
+"BB1E.VehicleCrewPassengers": "Crew & Passengers",
+"BB1E.VehicleCrewed": "Crewed",
+"BB1E.VehicleCrewAction": "Crew Action",
+"BB1E.VehicleEquipment": "Vehicle Equipment",
+"BB1E.VehicleMishap": "Mishap",
+"BB1E.VehicleMishapThreshold": "Mishap Threshold",
+"BB1E.VehiclePassengers": "Passengers",
+"BB1E.VehiclePassengerName": "Passenger Name or Type",
+"BB1E.VehiclePassengerQuantity": "Passenger Quantity",
+"BB1E.VehicleType": "Vehicle Type",
+"BB1E.VehicleTypeAir": "Air Vehicle",
+"BB1E.VehicleTypeLand": "Land Vehicle",
+"BB1E.VehicleTypeSpace": "Space Vehicle",
+"BB1E.VehicleTypeWater": "Water Vehicle",
+"BB1E.VehicleUncrewed": "Uncrewed",
+"BB1E.Versatile": "Versatile",
+"BB1E.VersatileDamage": "Versatile Damage",
+"BB1E.VsDC": "vs DC.",
+"BB1E.Vulnerabilities": "Vulnerabilities",
+"BB1E.WarnBadACFormula": "The provided AC formula \"{formula}\" could not be evaluated.",
+"BB1E.WarnCantAddMultipleAdvancements": "It is not currently possible to add multiple items with advancements to an actor at the same time. Please add them individually.",
+"BB1E.WarnMultipleArmor": "More than one suit of armor equipped, AC calculation may be incorrect.",
+"BB1E.WarnMultipleShields": "More than one shield equipped, AC calculation may be incorrect.",
 
-"DND5E.WEAPON": {
+"BB1E.WEAPON": {
   "FIELDS": {
     "ammunition": {
       "type": {
@@ -4974,26 +4974,26 @@
   }
 },
 
-"DND5E.WeaponCategory": "{category} Weapon",
-"DND5E.WeaponImprov": "Improvised",
-"DND5E.WeaponMartialM": "Martial Melee",
-"DND5E.WeaponMartialProficiency": "Martial",
-"DND5E.WeaponMartialR": "Martial Ranged",
-"DND5E.WeaponNatural": "Natural",
-"DND5E.WeaponSiege": "Siege Weapon",
-"DND5E.WeaponSimpleM": "Simple Melee",
-"DND5E.WeaponSimpleProficiency": "Simple",
-"DND5E.WeaponSimpleR": "Simple Ranged",
-"DND5E.Weight": "Weight",
-"DND5E.WhisperedTo": "Whispered to",
-"DND5E.Wiki": "Wiki",
-"DND5E.available": "available",
-"DND5E.description": "A system for playing the fifth edition of the worlds most popular roleplaying game in the Foundry Virtual Tabletop environment.",
-"DND5E.of": "of",
-"DND5E.per": "per",
-"DND5E.spell": "spell",
+"BB1E.WeaponCategory": "{category} Weapon",
+"BB1E.WeaponImprov": "Improvised",
+"BB1E.WeaponMartialM": "Martial Melee",
+"BB1E.WeaponMartialProficiency": "Martial",
+"BB1E.WeaponMartialR": "Martial Ranged",
+"BB1E.WeaponNatural": "Natural",
+"BB1E.WeaponSiege": "Siege Weapon",
+"BB1E.WeaponSimpleM": "Simple Melee",
+"BB1E.WeaponSimpleProficiency": "Simple",
+"BB1E.WeaponSimpleR": "Simple Ranged",
+"BB1E.Weight": "Weight",
+"BB1E.WhisperedTo": "Whispered to",
+"BB1E.Wiki": "Wiki",
+"BB1E.available": "available",
+"BB1E.description": "A system for playing the fifth edition of the worlds most popular roleplaying game in the Foundry Virtual Tabletop environment.",
+"BB1E.of": "of",
+"BB1E.per": "per",
+"BB1E.spell": "spell",
 
-"EDITOR.DND5E.Inline": {
+"EDITOR.BB1E.Inline": {
   "ApplyStatus": "Apply Status to Selected Tokens",
   "AttackExtended": "<em>{type}</em>: {parts}",
   "AttackLong": "{formula} to hit",
@@ -5024,7 +5024,7 @@
   }
 },
 
-"EFFECT.DND5E": {
+"EFFECT.BB1E": {
   "StatusBleeding": "Bleeding",
   "StatusBloodied": "Bloodied",
   "StatusBurning": "Burning",
@@ -5060,7 +5060,7 @@
 "TYPES.JournalEntryPage.rule": "Rule",
 "TYPES.JournalEntryPage.spells": "Spell List",
 "TYPES.JournalEntryPage.subclass": "Subclass Summary",
-"JOURNALENTRYPAGE.DND5E": {
+"JOURNALENTRYPAGE.BB1E": {
   "Class": {
     "FIELDS": {
       "description": {
@@ -5179,11 +5179,11 @@
   }
 },
 
-"KEYBINDINGS.DND5E.DragCopy": "Force Copy when Dragging Document",
-"KEYBINDINGS.DND5E.DragMove": "Force Move when Dragging Document",
-"KEYBINDINGS.DND5E.SkipDialogNormal": "Skip Dialog",
-"KEYBINDINGS.DND5E.SkipDialogAdvantage": "Skip Dialog (roll with Advantage/Critical)",
-"KEYBINDINGS.DND5E.SkipDialogDisadvantage": "Skip Dialog (roll with Disadvantage/Non-Critical)",
+"KEYBINDINGS.BB1E.DragCopy": "Force Copy when Dragging Document",
+"KEYBINDINGS.BB1E.DragMove": "Force Move when Dragging Document",
+"KEYBINDINGS.BB1E.SkipDialogNormal": "Skip Dialog",
+"KEYBINDINGS.BB1E.SkipDialogAdvantage": "Skip Dialog (roll with Advantage/Critical)",
+"KEYBINDINGS.BB1E.SkipDialogDisadvantage": "Skip Dialog (roll with Disadvantage/Non-Critical)",
 
 "MACRO.5eMissingTargetWarn": "Your controlled actor '{actor}' does not have an {type} with name '{name}'.",
 "MACRO.5eMultipleTargetsWarn": "Your controlled actor '{actor}' has more than one {type} with name '{name}'. The first match will be chosen.",
@@ -5204,7 +5204,7 @@
 "SETTINGS.5eNoConcentrationL": "Disable the system's automated tracking of concentration.",
 "SETTINGS.5eGridAlignedSquareTemplatesL": "When square templates are created as the result of casting a spell or using an item, they will be locked to the grid alignment and unable to be rotated.",
 "SETTINGS.5eGridAlignedSquareTemplatesN": "Grid-Aligned Square Templates",
-"SETTINGS.DND5E": {
+"SETTINGS.BB1E": {
   "AUTOMATION": {
     "Movement": {
       "Name": "Disable Movement Automation",
@@ -5390,7 +5390,7 @@
   }
 },
 
-"SHEETS.DND5E": {
+"SHEETS.BB1E": {
   "THEME": {
     "Label": "Theme",
     "Automatic": "Automatic",

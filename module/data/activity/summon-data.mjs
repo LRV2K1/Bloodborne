@@ -140,8 +140,8 @@ export default class SummonActivityData extends BaseActivityData {
    */
   get summonedCreatures() {
     if ( !this.actor ) return [];
-    return dnd5e.registry.summons.creatures(this.actor)
-      .filter(i => i?.getFlag("dnd5e", "summon.origin") === this.uuid);
+    return bb1e.registry.summons.creatures(this.actor)
+      .filter(i => i?.getFlag("bb1e", "summon.origin") === this.uuid);
   }
 
   /* -------------------------------------------- */

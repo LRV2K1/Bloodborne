@@ -72,7 +72,7 @@ export default class NPCData extends CreatureTemplate {
   /* -------------------------------------------- */
 
   /** @override */
-  static LOCALIZATION_PREFIXES = ["DND5E.NPC", "DND5E.BONUSES", "DND5E.SOURCE"];
+  static LOCALIZATION_PREFIXES = ["BB1E.NPC", "BB1E.BONUSES", "BB1E.SOURCE"];
 
   /* -------------------------------------------- */
 
@@ -96,38 +96,38 @@ export default class NPCData extends CreatureTemplate {
         ...AttributesFields.creature,
         hd: new SchemaField({
           spent: new NumberField({integer: true, min: 0, initial: 0})
-        }, {label: "DND5E.HitDice"}),
+        }, {label: "BB1E.HitDice"}),
         hp: new SchemaField({
           value: new NumberField({
-            nullable: false, integer: true, min: 0, initial: 10, label: "DND5E.HitPointsCurrent"
+            nullable: false, integer: true, min: 0, initial: 10, label: "BB1E.HitPointsCurrent"
           }),
           max: new NumberField({
-            nullable: false, integer: true, min: 0, initial: 10, label: "DND5E.HitPointsMax"
+            nullable: false, integer: true, min: 0, initial: 10, label: "BB1E.HitPointsMax"
           }),
-          temp: new NumberField({integer: true, initial: 0, min: 0, label: "DND5E.HitPointsTemp"}),
+          temp: new NumberField({integer: true, initial: 0, min: 0, label: "BB1E.HitPointsTemp"}),
           tempmax: new NumberField({
-            integer: true, initial: 0, label: "DND5E.HitPointsTempMax", hint: "DND5E.HitPointsTempMaxHint"
+            integer: true, initial: 0, label: "BB1E.HitPointsTempMax", hint: "BB1E.HitPointsTempMaxHint"
           }),
-          formula: new FormulaField({required: true, label: "DND5E.HPFormula"})
-        }, {label: "DND5E.HitPoints"}),
+          formula: new FormulaField({required: true, label: "BB1E.HPFormula"})
+        }, {label: "BB1E.HitPoints"}),
         death: new RollConfigField({
           ability: false,
           success: new NumberField({
-            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "DND5E.DeathSaveSuccesses"
+            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "BB1E.DeathSaveSuccesses"
           }),
           failure: new NumberField({
-            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "DND5E.DeathSaveFailures"
+            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "BB1E.DeathSaveFailures"
           }),
           bonuses: new SchemaField({
-            save: new FormulaField({ required: true, label: "DND5E.DeathSaveBonus" })
+            save: new FormulaField({ required: true, label: "BB1E.DeathSaveBonus" })
           })
-        }, {label: "DND5E.DeathSave"}),
+        }, {label: "BB1E.DeathSave"}),
         spell: new SchemaField({
           level: new NumberField({
-            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "DND5E.SpellcasterLevel"
+            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "BB1E.SpellcasterLevel"
           })
         })
-      }, {label: "DND5E.Attributes"}),
+      }, {label: "BB1E.Attributes"}),
       details: new SchemaField({
         ...DetailsFields.common,
         ...DetailsFields.creature,
@@ -140,43 +140,43 @@ export default class NPCData extends CreatureTemplate {
           custom: new StringField({ required: true })
         }),
         cr: new NumberField({
-          required: true, nullable: true, min: 0, initial: 1, label: "DND5E.ChallengeRating"
+          required: true, nullable: true, min: 0, initial: 1, label: "BB1E.ChallengeRating"
         }),
         treasure: new SchemaField({
           value: new SetField(new StringField())
         })
-      }, {label: "DND5E.Details"}),
+      }, {label: "BB1E.Details"}),
       resources: new SchemaField({
         legact: new SchemaField({
           max: new NumberField({
-            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "DND5E.LegendaryAction.Max"
+            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "BB1E.LegendaryAction.Max"
           }),
           spent: new NumberField({
-            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "DND5E.LegendaryAction.Spent"
+            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "BB1E.LegendaryAction.Spent"
           })
-        }, {label: "DND5E.LegendaryAction.Label"}),
+        }, {label: "BB1E.LegendaryAction.Label"}),
         legres: new SchemaField({
           max: new NumberField({
-            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "DND5E.LegendaryResistance.Max"
+            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "BB1E.LegendaryResistance.Max"
           }),
           spent: new NumberField({
-            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "DND5E.LegendaryResistance.Spent"
+            required: true, nullable: false, integer: true, min: 0, initial: 0, label: "BB1E.LegendaryResistance.Spent"
           })
-        }, {label: "DND5E.LegendaryResistance.Label"}),
+        }, {label: "BB1E.LegendaryResistance.Label"}),
         lair: new SchemaField({
-          value: new BooleanField({required: true, label: "DND5E.LAIR.Action.Uses"}),
+          value: new BooleanField({required: true, label: "BB1E.LAIR.Action.Uses"}),
           initiative: new NumberField({
-            required: true, integer: true, label: "DND5E.LAIR.Action.Initiative"
+            required: true, integer: true, label: "BB1E.LAIR.Action.Initiative"
           }),
-          inside: new BooleanField({ label: "DND5E.LAIR.Inside" })
-        }, {label: "DND5E.LAIR.Action.Label"})
-      }, {label: "DND5E.Resources"}),
+          inside: new BooleanField({ label: "BB1E.LAIR.Inside" })
+        }, {label: "BB1E.LAIR.Action.Label"})
+      }, {label: "BB1E.Resources"}),
       source: new SourceField(),
       traits: new SchemaField({
         ...TraitsFields.common,
         ...TraitsFields.creature,
         important: new BooleanField()
-      }, {label: "DND5E.Traits"})
+      }, {label: "BB1E.Traits"})
     });
   }
 
@@ -186,26 +186,26 @@ export default class NPCData extends CreatureTemplate {
   static get compendiumBrowserFilters() {
     return new Map([
       ["size", {
-        label: "DND5E.Size",
+        label: "BB1E.Size",
         type: "set",
         config: {
-          choices: CONFIG.DND5E.actorSizes,
+          choices: CONFIG.BB1E.actorSizes,
           keyPath: "system.traits.size"
         }
       }],
       ["type", {
-        label: "DND5E.CreatureType",
+        label: "BB1E.CreatureType",
         type: "set",
         config: {
-          choices: CONFIG.DND5E.creatureTypes,
+          choices: CONFIG.BB1E.creatureTypes,
           keyPath: "system.details.type.value"
         }
       }],
       ["habitat", {
-        label: "DND5E.Habitat.Configuration.Label",
+        label: "BB1E.Habitat.Configuration.Label",
         type: "set",
         config: {
-          choices: CONFIG.DND5E.habitats
+          choices: CONFIG.BB1E.habitats
         },
         createFilter: (filters, value, def) => {
           const { include, exclude } = Object.entries(value).reduce((d, [key, value]) => {
@@ -222,7 +222,7 @@ export default class NPCData extends CreatureTemplate {
         }
       }],
       ["cr", {
-        label: "DND5E.ChallengeRating",
+        label: "BB1E.ChallengeRating",
         type: "range",
         config: {
           keyPath: "system.details.cr",
@@ -231,10 +231,10 @@ export default class NPCData extends CreatureTemplate {
         }
       }],
       ["movement", {
-        label: "DND5E.Movement",
+        label: "BB1E.Movement",
         type: "set",
         config: {
-          choices: CONFIG.DND5E.movementTypes
+          choices: CONFIG.BB1E.movementTypes
         },
         createFilter: (filters, value, def) => {
           for ( const [k, v] of Object.entries(value ?? {}) ) {
@@ -344,7 +344,7 @@ export default class NPCData extends CreatureTemplate {
 
       // Match a known creature type
       const typeLc = match.groups.type.trim().toLowerCase();
-      const typeMatch = Object.entries(CONFIG.DND5E.creatureTypes).find(([k, v]) => {
+      const typeMatch = Object.entries(CONFIG.BB1E.creatureTypes).find(([k, v]) => {
         return (typeLc === k)
           || (typeLc === game.i18n.localize(v.label).toLowerCase())
           || (typeLc === game.i18n.localize(`${v.label}Pl`).toLowerCase());
@@ -359,7 +359,7 @@ export default class NPCData extends CreatureTemplate {
       // Match a swarm
       if ( match.groups.size ) {
         const sizeLc = match.groups.size ? match.groups.size.trim().toLowerCase() : "tiny";
-        const sizeMatch = Object.entries(CONFIG.DND5E.actorSizes).find(([k, v]) => {
+        const sizeMatch = Object.entries(CONFIG.BB1E.actorSizes).find(([k, v]) => {
           return (sizeLc === k) || (sizeLc === game.i18n.localize(v.label).toLowerCase());
         });
         source.type.swarm = sizeMatch ? sizeMatch[0] : "tiny";
@@ -386,7 +386,7 @@ export default class NPCData extends CreatureTemplate {
     // Determine hit dice denomination & max from hit points formula
     const [, max, denomination] = this.attributes.hp.formula?.match(/(\d*)d(\d+)/i) ?? [];
     this.attributes.hd.max = Number(max ?? 0);
-    this.attributes.hd.denomination = Number(denomination ?? CONFIG.DND5E.actorSizes[this.traits.size]?.hitDie ?? 4);
+    this.attributes.hd.denomination = Number(denomination ?? CONFIG.BB1E.actorSizes[this.traits.size]?.hitDie ?? 4);
 
     for ( const item of this.parent.items ) {
       // Class levels & hit dice
@@ -436,8 +436,8 @@ export default class NPCData extends CreatureTemplate {
       AttributesFields.prepareRace.call(this, this.details.race, { force: true });
       this.details.type = this.details.race.system.type;
     }
-    for ( const key of Object.keys(CONFIG.DND5E.movementTypes) ) this.attributes.movement[key] ??= 0;
-    for ( const key of Object.keys(CONFIG.DND5E.senses) ) this.attributes.senses[key] ??= 0;
+    for ( const key of Object.keys(CONFIG.BB1E.movementTypes) ) this.attributes.movement[key] ??= 0;
+    for ( const key of Object.keys(CONFIG.BB1E.senses) ) this.attributes.senses[key] ??= 0;
     this.attributes.movement.units ??= defaultUnits("length");
     this.attributes.senses.units ??= defaultUnits("length");
   }
@@ -471,7 +471,7 @@ export default class NPCData extends CreatureTemplate {
     // Hit Points
     const hpOptions = {
       advancement: Object.values(this.parent.classes).map(c => c.advancement.byType.HitPoints?.[0]).filter(a => a),
-      mod: this.abilities[CONFIG.DND5E.defaultAbilities.hitPoints ?? "con"]?.mod ?? 0
+      mod: this.abilities[CONFIG.BB1E.defaultAbilities.hitPoints ?? "con"]?.mod ?? 0
     };
     AttributesFields.prepareHitPoints.call(this, this.attributes.hp, hpOptions);
 
@@ -522,13 +522,13 @@ export default class NPCData extends CreatureTemplate {
     if ( !max ) return "";
     const pr = getPluralRules().select(max);
     const rulesVersion = this.source?.rules
-      || (game.settings.get("dnd5e", "rulesVersion") === "modern" ? "2024" : "2014");
-    return game.i18n.format(`DND5E.LegendaryAction.Description${rulesVersion === "2014" ? "Legacy" : ""}`, {
+      || (game.settings.get("bb1e", "rulesVersion") === "modern" ? "2024" : "2014");
+    return game.i18n.format(`BB1E.LegendaryAction.Description${rulesVersion === "2014" ? "Legacy" : ""}`, {
       name: name.toLowerCase(),
-      uses: this.resources.lair.value ? game.i18n.format("DND5E.LegendaryAction.LairUses", {
+      uses: this.resources.lair.value ? game.i18n.format("BB1E.LegendaryAction.LairUses", {
         normal: formatNumber(max), lair: formatNumber(max + 1)
       }) : formatNumber(max),
-      usesNamed: game.i18n.format(`DND5E.ACTIVATION.Type.Legendary.Counted.${pr}`, { number: formatNumber(max) })
+      usesNamed: game.i18n.format(`BB1E.ACTIVATION.Type.Legendary.Counted.${pr}`, { number: formatNumber(max) })
     });
   }
 
@@ -562,10 +562,10 @@ export default class NPCData extends CreatureTemplate {
    */
   async resistSave(message) {
     if ( this.resources.legres.value === 0 ) throw new Error("No legendary resistances remaining.");
-    if ( message.flags.dnd5e?.roll?.type !== "save" ) throw new Error("Chat message must contain a save roll.");
-    if ( message.flags.dnd5e?.roll?.forceSuccess ) throw new Error("Save has already been resisted.");
+    if ( message.flags.bb1e?.roll?.type !== "save" ) throw new Error("Chat message must contain a save roll.");
+    if ( message.flags.bb1e?.roll?.forceSuccess ) throw new Error("Save has already been resisted.");
     await this.parent.update({ "system.resources.legres.spent": this.resources.legres.spent + 1 });
-    await message.setFlag("dnd5e", "roll.forceSuccess", true);
+    await message.setFlag("bb1e", "roll.forceSuccess", true);
   }
 
   /* -------------------------------------------- */
@@ -586,19 +586,19 @@ export default class NPCData extends CreatureTemplate {
     }
     const template = document.createElement("template");
     template.innerHTML = await foundry.applications.handlebars.renderTemplate(
-      "systems/dnd5e/templates/actors/embeds/npc-embed.hbs", context
+      "systems/bb1e/templates/actors/embeds/npc-embed.hbs", context
     );
 
     /**
      * A hook event that fires after an embedded NPC stat block is rendered.
-     * @function dnd5e.renderNPCStatBlock
+     * @function bb1e.renderNPCStatBlock
      * @memberof hookEvents
      * @param {Actor5e} actor                   NPC being embedded.
      * @param {HTMLTemplateElement} template    Template whose children will be embedded.
      * @param {DocumentHTMLEmbedConfig} config  Configuration for embedding behavior.
      * @param {EnrichmentOptions} options       Original enrichment options.
      */
-    Hooks.call("dnd5e.renderNPCStatBlock", this.parent, template, config, options);
+    Hooks.call("bb1e.renderNPCStatBlock", this.parent, template, config, options);
 
     return template.content;
   }
@@ -622,12 +622,12 @@ export default class NPCData extends CreatureTemplate {
     const prepareSpeed = () => {
       const standard = formatter.format([
         prepareMeasured(this.attributes.movement.walk, this.attributes.movement.units),
-        ...Object.entries(CONFIG.DND5E.movementTypes)
+        ...Object.entries(CONFIG.BB1E.movementTypes)
           .filter(([k]) => this.attributes.movement[k] && (k !== "walk"))
           .map(([k, { label }]) => {
             let prepared = prepareMeasured(this.attributes.movement[k], this.attributes.movement.units, label);
             if ( (k === "fly") && this.attributes.movement.hover ) {
-              prepared = `${prepared} (${game.i18n.localize("DND5E.MovementHover").toLowerCase()})`;
+              prepared = `${prepared} (${game.i18n.localize("BB1E.MovementHover").toLowerCase()})`;
             }
             return prepared;
           })
@@ -637,13 +637,13 @@ export default class NPCData extends CreatureTemplate {
     };
 
     const xp = rulesVersion === "2024"
-      ? `${game.i18n.format(`DND5E.ExperiencePoints.StatBlock.${
+      ? `${game.i18n.format(`BB1E.ExperiencePoints.StatBlock.${
         (this.resources.lair.value) && (this.details.cr !== null) ? "Lair" : "Standard"}`, {
         value: formatNumber(this.parent.getCRExp(this.details.cr)),
         lair: formatNumber(this.parent.getCRExp(this.details.cr + 1))
-      })}; ${game.i18n.localize("DND5E.ProficiencyBonusAbbr")} ${
+      })}; ${game.i18n.localize("BB1E.ProficiencyBonusAbbr")} ${
         formatNumber(this.attributes.prof, { signDisplay: "always" })}`
-      : game.i18n.format("DND5E.ExperiencePoints.Format", {
+      : game.i18n.format("BB1E.ExperiencePoints.Format", {
         value: formatNumber(this.parent.getCRExp(this.details.cr))
       });
 
@@ -651,29 +651,29 @@ export default class NPCData extends CreatureTemplate {
       abilityTables: rulesVersion === "2024" ? Array.fromRange(3).map(_ => ({ abilities: [] })) : null,
       actionSections: {
         trait: {
-          label: game.i18n.localize("DND5E.NPC.SECTIONS.Traits"),
+          label: game.i18n.localize("BB1E.NPC.SECTIONS.Traits"),
           hideLabel: rulesVersion === "2014",
           actions: []
         },
         action: {
-          label: game.i18n.localize("DND5E.NPC.SECTIONS.Actions"),
+          label: game.i18n.localize("BB1E.NPC.SECTIONS.Actions"),
           actions: []
         },
         bonus: {
-          label: game.i18n.localize("DND5E.NPC.SECTIONS.BonusActions"),
+          label: game.i18n.localize("BB1E.NPC.SECTIONS.BonusActions"),
           actions: []
         },
         reaction: {
-          label: game.i18n.localize("DND5E.NPC.SECTIONS.Reactions"),
+          label: game.i18n.localize("BB1E.NPC.SECTIONS.Reactions"),
           actions: []
         },
         legendary: {
-          label: game.i18n.localize("DND5E.NPC.SECTIONS.LegendaryActions"),
+          label: game.i18n.localize("BB1E.NPC.SECTIONS.LegendaryActions"),
           description: "",
           actions: []
         }
       },
-      CONFIG: CONFIG.DND5E,
+      CONFIG: CONFIG.BB1E,
       definitions: {
         lower: [],
         upper: []
@@ -705,17 +705,17 @@ export default class NPCData extends CreatureTemplate {
         // Senses (e.g. `Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 27`)
         senses: [
           formatter.format([
-            ...Object.entries(CONFIG.DND5E.senses)
+            ...Object.entries(CONFIG.BB1E.senses)
               .filter(([k]) => this.attributes.senses[k])
               .map(([k, label]) => prepareMeasured(this.attributes.senses[k], this.attributes.senses.units, label)),
             ...splitSemicolons(this.attributes.senses.special)
           ].sort((lhs, rhs) => lhs.localeCompare(rhs, game.i18n.lang))),
-          `${game.i18n.localize("DND5E.PassivePerception")} ${formatNumber(this.skills.prc.passive)}`
+          `${game.i18n.localize("BB1E.PassivePerception")} ${formatNumber(this.skills.prc.passive)}`
         ].filterJoin("; "),
 
         // Skills (e.g. `Perception +17, Stealth +7`)
         skills: formatter.format(
-          Object.entries(CONFIG.DND5E.skills)
+          Object.entries(CONFIG.BB1E.skills)
             .filter(([k]) => this.skills[k].value > 0)
             .map(([k, { label }]) => `${label} ${formatNumber(this.skills[k].total, { signDisplay: "always" })}`)
         ),
@@ -724,8 +724,8 @@ export default class NPCData extends CreatureTemplate {
         speed: prepareSpeed(),
 
         // Tag (e.g. `Gargantuan Dragon, Lawful Evil`)
-        tag: game.i18n.format("DND5E.CreatureTag", {
-          size: CONFIG.DND5E.actorSizes[this.traits.size]?.label ?? "",
+        tag: game.i18n.format("BB1E.CreatureTag", {
+          size: CONFIG.BB1E.actorSizes[this.traits.size]?.label ?? "",
           type: Actor5e.formatCreatureType(this.details.type),
           alignment: this.details.alignment
         }).replace(/, $/, "")
@@ -740,18 +740,18 @@ export default class NPCData extends CreatureTemplate {
         const trait = `${category[0]}${type[0]}`;
         const data = this.traits[trait];
         const { value, physical } = data.value.reduce((acc, t) => {
-          if ( data.bypasses?.size && CONFIG.DND5E.damageTypes[t]?.isPhysical ) acc.physical.push(t);
+          if ( data.bypasses?.size && CONFIG.BB1E.damageTypes[t]?.isPhysical ) acc.physical.push(t);
           else acc.value.push(t);
           return acc;
         }, { value: [], physical: [] });
         const list = prepareTrait({ value, custom: data.custom }, trait);
         if ( list ) entries.push(list);
-        if ( physical.length ) entries.push(game.i18n.format("DND5E.DamagePhysicalBypasses", {
+        if ( physical.length ) entries.push(game.i18n.format("BB1E.DamagePhysicalBypasses", {
           damageTypes: game.i18n.getListFormatter({ style: "long", type: "conjunction" }).format(
-            physical.map(t => CONFIG.DND5E.damageTypes[t].label)
+            physical.map(t => CONFIG.BB1E.damageTypes[t].label)
           ),
           bypassTypes: game.i18n.getListFormatter({ style: "long", type: "disjunction" }).format(
-            Array.from(data.bypasses).map(t => CONFIG.DND5E.itemProperties[t]?.label).filter(_ => _)
+            Array.from(data.bypasses).map(t => CONFIG.BB1E.itemProperties[t]?.label).filter(_ => _)
           )
         }));
       }
@@ -760,27 +760,27 @@ export default class NPCData extends CreatureTemplate {
 
     const { summary, system } = context;
     if ( rulesVersion === "2024" ) {
-      for ( const [index, [key, { abbreviation }]] of Object.entries(CONFIG.DND5E.abilities).entries() ) {
+      for ( const [index, [key, { abbreviation }]] of Object.entries(CONFIG.BB1E.abilities).entries() ) {
         context.abilityTables[index % 3].abilities.push({ ...this.abilities[key], label: abbreviation.capitalize() });
       }
 
       context.definitions.upper = [
-        { label: "DND5E.AC", classes: "half-width", definitions: [system.attributes.ac.value] },
-        { label: "DND5E.Initiative", classes: "half-width", definitions: [summary.initiative] },
-        { label: "DND5E.HP", definitions: system.attributes.hp.formula ? [
+        { label: "BB1E.AC", classes: "half-width", definitions: [system.attributes.ac.value] },
+        { label: "BB1E.Initiative", classes: "half-width", definitions: [summary.initiative] },
+        { label: "BB1E.HP", definitions: system.attributes.hp.formula ? [
           system.attributes.hp.max, `(${system.attributes.hp.formula})`
         ] : [system.attributes.hp.max] },
-        { label: "DND5E.Speed", definitions: [summary.speed] }
+        { label: "BB1E.Speed", definitions: [summary.speed] }
       ];
       context.definitions.lower = [
-        summary.skills ? { label: "DND5E.Skills", definitions: [summary.skills] } : null,
-        summary.gear ? { label: "DND5E.Gear", definitions: [summary.gear] } : null,
-        summary.vulnerabilities ? { label: "DND5E.Vulnerabilities", definitions: [summary.vulnerabilities] } : null,
-        summary.resistances ? { label: "DND5E.Resistances", definitions: [summary.resistances] } : null,
-        summary.immunities ? { label: "DND5E.Immunities", definitions: [summary.immunities] } : null,
-        { label: "DND5E.Senses", definitions: [summary.senses] },
-        { label: "DND5E.Languages", definitions: [summary.languages] },
-        { label: "DND5E.AbbreviationCR", definitions: [summary.cr] }
+        summary.skills ? { label: "BB1E.Skills", definitions: [summary.skills] } : null,
+        summary.gear ? { label: "BB1E.Gear", definitions: [summary.gear] } : null,
+        summary.vulnerabilities ? { label: "BB1E.Vulnerabilities", definitions: [summary.vulnerabilities] } : null,
+        summary.resistances ? { label: "BB1E.Resistances", definitions: [summary.resistances] } : null,
+        summary.immunities ? { label: "BB1E.Immunities", definitions: [summary.immunities] } : null,
+        { label: "BB1E.Senses", definitions: [summary.senses] },
+        { label: "BB1E.Languages", definitions: [summary.languages] },
+        { label: "BB1E.AbbreviationCR", definitions: [summary.cr] }
       ].filter(_ => _);
     }
 
@@ -790,26 +790,26 @@ export default class NPCData extends CreatureTemplate {
         return def;
       };
       context.definitions.upper = [
-        { label: "DND5E.ArmorClass", definitions: system.attributes.ac.label ? [
+        { label: "BB1E.ArmorClass", definitions: system.attributes.ac.label ? [
           system.attributes.ac.value, `(${system.attributes.ac.label})`
         ] : [system.attributes.ac.value] },
-        { label: "DND5E.HitPoints", definitions: system.attributes.hp.formula ? [
+        { label: "BB1E.HitPoints", definitions: system.attributes.hp.formula ? [
           system.attributes.hp.max, `(${system.attributes.hp.formula})`
         ] : [system.attributes.hp.max] },
-        { label: "DND5E.Speed", definitions: [summary.speed] }
+        { label: "BB1E.Speed", definitions: [summary.speed] }
       ].map(d => toLowerCase(d));
       context.definitions.lower = [
-        summary.saves ? { label: "DND5E.ClassSaves", definitions: [summary.saves] } : null,
-        summary.skills ? { label: "DND5E.Skills", definitions: [summary.skills] } : null,
-        summary.vulnerabilities ? { label: "DND5E.DamVuln", definitions: [summary.vulnerabilities] } : null,
-        summary.resistances ? { label: "DND5E.DamRes", definitions: [summary.resistances] } : null,
-        summary.immunities ? { label: "DND5E.DamImm", definitions: [summary.immunities] } : null,
+        summary.saves ? { label: "BB1E.ClassSaves", definitions: [summary.saves] } : null,
+        summary.skills ? { label: "BB1E.Skills", definitions: [summary.skills] } : null,
+        summary.vulnerabilities ? { label: "BB1E.DamVuln", definitions: [summary.vulnerabilities] } : null,
+        summary.resistances ? { label: "BB1E.DamRes", definitions: [summary.resistances] } : null,
+        summary.immunities ? { label: "BB1E.DamImm", definitions: [summary.immunities] } : null,
         summary.conditionImmunities
-          ? { label: "DND5E.TraitCIPlural.other", definitions: [summary.conditionImmunities] } : null,
-        { label: "DND5E.Senses", definitions: [summary.senses] },
-        { label: "DND5E.Languages", definitions: [summary.languages] },
-        { label: "DND5E.Challenge", classes: "half-width", definitions: [summary.cr] },
-        { label: "DND5E.ProficiencyBonus", classes: "half-width", definitions: [
+          ? { label: "BB1E.TraitCIPlural.other", definitions: [summary.conditionImmunities] } : null,
+        { label: "BB1E.Senses", definitions: [summary.senses] },
+        { label: "BB1E.Languages", definitions: [summary.languages] },
+        { label: "BB1E.Challenge", classes: "half-width", definitions: [summary.cr] },
+        { label: "BB1E.ProficiencyBonus", classes: "half-width", definitions: [
           formatNumber(this.attributes.prof, { signDisplay: "always" })
         ] }
       ].filter(_ => _).map(d => toLowerCase(d));

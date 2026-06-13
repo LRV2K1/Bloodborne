@@ -9,7 +9,7 @@ results:
       - 1
       - 1
     drawn: false
-    img: modules/dnd-monster-manual/assets/journal-art/rats.webp
+    img: modules/bb-monster-manual/assets/journal-art/rats.webp
     _id: XAwjD2CKetY0vDzS
     flags: {}
     _stats:
@@ -23,7 +23,7 @@ results:
       duplicateSource: null
       exportSource: null
     name: Rat
-    documentUuid: Compendium.dnd5e.actors24.Actor.mmRat00000000000
+    documentUuid: Compendium.bb1e.actors24.Actor.mmRat00000000000
     description: ''
     _key: '!tables.results!dmgRustBagOfTric.XAwjD2CKetY0vDzS'
   - type: document
@@ -32,7 +32,7 @@ results:
       - 2
       - 2
     drawn: false
-    img: modules/dnd-monster-manual/assets/portraits/owl.webp
+    img: modules/bb-monster-manual/assets/portraits/owl.webp
     _id: GHibWDnM5Q0a2JtC
     flags: {}
     _stats:
@@ -46,7 +46,7 @@ results:
       duplicateSource: null
       exportSource: null
     name: Owl
-    documentUuid: Compendium.dnd5e.actors24.Actor.mmOwl00000000000
+    documentUuid: Compendium.bb1e.actors24.Actor.mmOwl00000000000
     description: ''
     _key: '!tables.results!dmgRustBagOfTric.GHibWDnM5Q0a2JtC'
   - type: document
@@ -55,7 +55,7 @@ results:
       - 3
       - 3
     drawn: false
-    img: modules/dnd-monster-manual/assets/portraits/mastiff-small.webp
+    img: modules/bb-monster-manual/assets/portraits/mastiff-small.webp
     _id: 1miaa3ePalyErX8y
     flags: {}
     _stats:
@@ -69,7 +69,7 @@ results:
       duplicateSource: null
       exportSource: null
     name: Mastiff
-    documentUuid: Compendium.dnd5e.actors24.Actor.mmMastiff0000000
+    documentUuid: Compendium.bb1e.actors24.Actor.mmMastiff0000000
     description: ''
     _key: '!tables.results!dmgRustBagOfTric.1miaa3ePalyErX8y'
   - type: document
@@ -78,7 +78,7 @@ results:
       - 4
       - 4
     drawn: false
-    img: modules/dnd-monster-manual/assets/portraits/goat.webp
+    img: modules/bb-monster-manual/assets/portraits/goat.webp
     _id: uhxub63WB4H7yROY
     flags: {}
     _stats:
@@ -92,7 +92,7 @@ results:
       duplicateSource: null
       exportSource: null
     name: Goat
-    documentUuid: Compendium.dnd5e.actors24.Actor.mmGoat0000000000
+    documentUuid: Compendium.bb1e.actors24.Actor.mmGoat0000000000
     description: ''
     _key: '!tables.results!dmgRustBagOfTric.uhxub63WB4H7yROY'
   - type: document
@@ -101,7 +101,7 @@ results:
       - 5
       - 5
     drawn: false
-    img: modules/dnd-monster-manual/assets/portraits/giant-goat.webp
+    img: modules/bb-monster-manual/assets/portraits/giant-goat.webp
     _id: D9qG1cIKGxRGMdm7
     flags: {}
     _stats:
@@ -115,7 +115,7 @@ results:
       duplicateSource: null
       exportSource: null
     name: Giant Goat
-    documentUuid: Compendium.dnd5e.actors24.Actor.mmGiantGoat00000
+    documentUuid: Compendium.bb1e.actors24.Actor.mmGiantGoat00000
     description: ''
     _key: '!tables.results!dmgRustBagOfTric.D9qG1cIKGxRGMdm7'
   - type: document
@@ -124,7 +124,7 @@ results:
       - 6
       - 6
     drawn: false
-    img: modules/dnd-monster-manual/assets/portraits/giant-boar.webp
+    img: modules/bb-monster-manual/assets/portraits/giant-boar.webp
     _id: SvVflxSVAZgZiUZz
     flags: {}
     _stats:
@@ -138,7 +138,7 @@ results:
       duplicateSource: null
       exportSource: null
     name: Giant Boar
-    documentUuid: Compendium.dnd5e.actors24.Actor.mmGiantBoar00000
+    documentUuid: Compendium.bb1e.actors24.Actor.mmGiantBoar00000
     description: ''
     _key: '!tables.results!dmgRustBagOfTric.SvVflxSVAZgZiUZz'
   - type: document
@@ -147,7 +147,7 @@ results:
       - 7
       - 7
     drawn: false
-    img: modules/dnd-monster-manual/assets/portraits/lion.webp
+    img: modules/bb-monster-manual/assets/portraits/lion.webp
     _id: SyT5zrUhk8Zh98rX
     flags: {}
     _stats:
@@ -161,7 +161,7 @@ results:
       duplicateSource: null
       exportSource: null
     name: Lion
-    documentUuid: Compendium.dnd5e.actors24.Actor.mmLion0000000000
+    documentUuid: Compendium.bb1e.actors24.Actor.mmLion0000000000
     description: ''
     _key: '!tables.results!dmgRustBagOfTric.SyT5zrUhk8Zh98rX'
   - type: document
@@ -170,7 +170,7 @@ results:
       - 8
       - 8
     drawn: false
-    img: modules/dnd-monster-manual/assets/portraits/brown-bear.webp
+    img: modules/bb-monster-manual/assets/portraits/brown-bear.webp
     _id: SzMeDSCvraNzAqcm
     flags: {}
     _stats:
@@ -184,7 +184,7 @@ results:
       duplicateSource: null
       exportSource: null
     name: Brown Bear
-    documentUuid: Compendium.dnd5e.actors24.Actor.mmBrownBear00000
+    documentUuid: Compendium.bb1e.actors24.Actor.mmBrownBear00000
     description: ''
     _key: '!tables.results!dmgRustBagOfTric.SzMeDSCvraNzAqcm'
 replacement: true
@@ -194,11 +194,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.0.2
   createdTime: 1727883396246
   modifiedTime: 1745439448689
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

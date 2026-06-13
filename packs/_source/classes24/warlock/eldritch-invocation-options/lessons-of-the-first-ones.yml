@@ -8,7 +8,7 @@ system:
       <blockquote><p>Prerequisite: Level 2+ Warlock</p></blockquote><p>You have
       received knowledge from an elder entity of the multiverse, allowing you to
       gain one
-      @UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{Origin
+      @UUID[Compendium.bb1e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{Origin
       feat} of your choice.</p><p><strong>Repeatable. </strong>You can gain this
       invocation more than once. Each time you do so, choose a different Origin
       feat.</p>
@@ -37,18 +37,18 @@ system:
 effects: []
 folder: BjeMHiqnKNWkWhox
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1735866281378
   modifiedTime: 1752706862177
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

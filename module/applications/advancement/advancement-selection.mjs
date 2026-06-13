@@ -10,7 +10,7 @@ export default class AdvancementSelection extends Dialog {
   constructor(item, dialogData={}, options={}) {
     foundry.utils.logCompatibilityWarning(
       "The `AdvancementSelection` dialog has been deprecated and replaced with `Advancement#createDialog`.",
-      { since: "DnD5e 4.4", until: "DnD5e 5.2" }
+      { since: "BB1e 4.4", until: "BB1e 5.2" }
     );
     super(dialogData, options);
 
@@ -26,9 +26,9 @@ export default class AdvancementSelection extends Dialog {
   /** @inheritDoc */
   static get defaultOptions() {
     return foundry.utils.mergeObject(super.defaultOptions, {
-      classes: ["dnd5e", "sheet", "advancement"],
-      template: "systems/dnd5e/templates/advancement/advancement-selection.hbs",
-      title: "DND5E.AdvancementSelectionTitle",
+      classes: ["bb1e", "sheet", "advancement"],
+      template: "systems/bb1e/templates/advancement/advancement-selection.hbs",
+      title: "BB1E.AdvancementSelectionTitle",
       width: 500,
       height: "auto"
     });
@@ -46,7 +46,7 @@ export default class AdvancementSelection extends Dialog {
   /** @inheritDoc */
   getData() {
     const context = { types: {} };
-    for ( let [name, config] of Object.entries(CONFIG.DND5E.advancementTypes) ) {
+    for ( let [name, config] of Object.entries(CONFIG.BB1E.advancementTypes) ) {
       const advancement = config.documentClass;
       if ( config.hidden || !config.validItemTypes?.has(this.item.type) ) continue;
       context.types[name] = {
@@ -56,7 +56,7 @@ export default class AdvancementSelection extends Dialog {
         disabled: !advancement.availableForItem(this.item)
       };
     }
-    context.types = dnd5e.utils.sortObjectEntries(context.types, "label");
+    context.types = bb1e.utils.sortObjectEntries(context.types, "label");
     return context;
   }
 
@@ -90,9 +90,9 @@ export default class AdvancementSelection extends Dialog {
   static async createDialog(item, { rejectClose=false, options={} }={}) {
     foundry.utils.logCompatibilityWarning(
       "The `AdvancementSelection#createDialog` dialog has been deprecated and replaced with `Advancement#createDialog`.",
-      { since: "DnD5e 4.4", until: "DnD5e 5.2" }
+      { since: "BB1e 4.4", until: "BB1e 5.2" }
     );
-    const advancement = await dnd5e.documents.advancement.Advancement.createDialog({}, { parent: item });
+    const advancement = await bb1e.documents.advancement.Advancement.createDialog({}, { parent: item });
     return advancement?.sheet.render(true) ?? null;
   }
 

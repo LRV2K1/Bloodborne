@@ -116,7 +116,7 @@ system:
 effects:
   - name: Ignore Difficult Terrain
     img: icons/tools/smithing/horsehoe-worn-steel-grey.webp
-    origin: Compendium.dnd5e.equipment24.Item.dmgHorseshoesOfA
+    origin: Compendium.bb1e.equipment24.Item.dmgHorseshoesOfA
     _id: AYtAkgcEHRws0Qeo
     type: base
     system: {}
@@ -140,7 +140,7 @@ effects:
     statuses: []
     sort: 0
     flags:
-      dnd5e:
+      bb1e:
         riders:
           statuses: []
     _stats:
@@ -148,25 +148,25 @@ effects:
       duplicateSource: null
       exportSource: null
       coreVersion: '13.346'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 5.1.0
       createdTime: 1753119088835
       modifiedTime: 1753119138361
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
     _key: '!items.effects!dmgHorseshoesOfA.AYtAkgcEHRws0Qeo'
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1727883376108
   modifiedTime: 1753119142354
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 18800000
 ownership:

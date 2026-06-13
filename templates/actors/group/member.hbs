@@ -13,7 +13,7 @@
             </strong>
             {{#with system.attributes.hp}}
             <div class="hp-bar bar">
-                <label>{{ localize "DND5E.HP" }}</label>
+                <label>{{ localize "BB1E.HP" }}</label>
                 <div class="meter hit-points progress" role="meter" aria-valuemin="0"
                      aria-valuenow="{{ value }}" aria-valuemax="{{ max }}"
                      style="--bar-percentage: {{ pct }}%"></div>
@@ -26,7 +26,7 @@
             {{/with}}
             {{#with system.attributes.hd}}
             <div class="hd-bar bar">
-                <label>{{ localize "DND5E.HITDICE.Abbreviation" }}</label>
+                <label>{{ localize "BB1E.HITDICE.Abbreviation" }}</label>
                 <div class="meter hit-dice progress" role="meter" aria-valuemin="0"
                      aria-valuenow="{{ value }}" aria-valuemax="{{ max }}"
                      style="--bar-percentage: {{ pct }}%"></div>
@@ -52,7 +52,7 @@
         <div class="classes controls">
             {{#if @root.editable}}
             <button type="button" class="config-button unbutton" data-action="removeMember" data-tooltip
-                    aria-label="{{ localize "DND5E.Group.Action.Remove" }}">
+                    aria-label="{{ localize "BB1E.Group.Action.Remove" }}">
                 <i class="fa-solid fa-square-xmark" inert></i>
             </button>
             {{else}}
@@ -71,11 +71,11 @@
     <div class="stats">
         <div class="info">
             <div>
-                <i class="fa-solid fa-shield" data-tooltip aria-label="{{ localize "DND5E.ArmorClass" }}"></i>
+                <i class="fa-solid fa-shield" data-tooltip aria-label="{{ localize "BB1E.ArmorClass" }}"></i>
                 <span class="value">{{ system.attributes.ac.value }}</span>
             </div>
             <div>
-                <i class="fa-solid fa-shoe-prints" data-tooltip aria-label="{{ localize "DND5E.Speed" }}"></i>
+                <i class="fa-solid fa-shoe-prints" data-tooltip aria-label="{{ localize "BB1E.Speed" }}"></i>
                 <span class="value">{{ system.attributes.movement.walk }}</span>
             </div>
         </div>
@@ -86,7 +86,7 @@
                     <i class="fa-solid fa-eye" inert></i>
                 </a>
                 <div class="skill">
-                    <span class="roll">{{ dnd5e-formatModifier skills.prc.total }}</span>
+                    <span class="roll">{{ bb1e-formatModifier skills.prc.total }}</span>
                     <span class="passive">({{ skills.prc.passive }})</span>
                 </div>
             </div>
@@ -96,7 +96,7 @@
                     <i class="fa-solid fa-hood-cloak" inert></i>
                 </a>
                 <div class="skill">
-                    <span class="roll">{{ dnd5e-formatModifier skills.ste.total }}</span>
+                    <span class="roll">{{ bb1e-formatModifier skills.ste.total }}</span>
                     <span class="passive">({{ skills.ste.passive }})</span>
                 </div>
             </div>
@@ -106,7 +106,7 @@
                     <i class="fa-solid fa-bow-arrow" inert></i>
                 </a>
                 <div class="skill">
-                    <span class="roll">{{ dnd5e-formatModifier skills.sur.total }}</span>
+                    <span class="roll">{{ bb1e-formatModifier skills.sur.total }}</span>
                     <span class="passive">({{ skills.sur.passive }})</span>
                 </div>
             </div>

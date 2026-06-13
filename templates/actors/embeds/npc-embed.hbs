@@ -9,19 +9,19 @@
                 <table>
                     <thead>
                         <tr>
-                            <th scope="col" class="visually-hidden">{{ localize "DND5E.Ability" }}</th>
-                            <th scope="col" class="visually-hidden">{{ localize "DND5E.AbilityScoreShort" }}</th>
-                            <th scope="col">{{ localize "DND5E.AbilityModifierShort" }}</th>
-                            <th scope="col">{{ localize "DND5E.SavingThrowShort" }}</th>
+                            <th scope="col" class="visually-hidden">{{ localize "BB1E.Ability" }}</th>
+                            <th scope="col" class="visually-hidden">{{ localize "BB1E.AbilityScoreShort" }}</th>
+                            <th scope="col">{{ localize "BB1E.AbilityModifierShort" }}</th>
+                            <th scope="col">{{ localize "BB1E.SavingThrowShort" }}</th>
                         </tr>
                     </thead>
                     <tbody>
                         {{#each abilities}}
                         <tr>
                             <th scope="row">{{ label }}</th>
-                            <td class="score">{{ dnd5e-numberFormat value }}</td>
-                            <td>{{ dnd5e-numberFormat mod signDisplay="always" }}</td>
-                            <td>{{ dnd5e-numberFormat save.value signDisplay="always" }}</td>
+                            <td class="score">{{ bb1e-numberFormat value }}</td>
+                            <td>{{ bb1e-numberFormat mod signDisplay="always" }}</td>
+                            <td>{{ bb1e-numberFormat save.value signDisplay="always" }}</td>
                         </tr>
                         {{/each}}
                     </tbody>
@@ -30,7 +30,7 @@
                 {{#each system.abilities}}
                 <div class="ability">
                     <span class="name">{{ lookup (lookup @root.CONFIG.abilities @key) "abbreviation" }}</span>
-                    <span class="score">{{ dnd5e-numberFormat value }} ({{ dnd5e-numberFormat mod signDisplay="always" }})</span>
+                    <span class="score">{{ bb1e-numberFormat value }} ({{ bb1e-numberFormat mod signDisplay="always" }})</span>
                 </div>
                 {{/each}}
                 {{/each}}

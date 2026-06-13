@@ -230,7 +230,7 @@ system:
         name: ''
         formula: ''
       name: Cast and Hold
-      img: systems/dnd5e/icons/svg/trait-skills.svg
+      img: systems/bb1e/icons/svg/trait-skills.svg
       appliedEffects: []
     NKBsnjBBIgsaOPaY:
       type: save
@@ -303,7 +303,7 @@ img: icons/magic/water/projectile-ice-snowball.webp
 effects:
   - name: Trapped in Ice
     img: icons/magic/water/barrier-ice-water-cube.webp
-    origin: Compendium.dnd5e.spells24.Item.phbsplOtilukesFr
+    origin: Compendium.bb1e.spells24.Item.phbsplOtilukesFr
     transfer: false
     _id: JC3QmmHnM4YKj9ek
     type: base
@@ -332,11 +332,11 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: 1724781444555
       modifiedTime: 1724782761235
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!items.effects!phbsplOtilukesFr.JC3QmmHnM4YKj9ek'
 folder: 8WmlLARx1Df3Ii9v
@@ -344,17 +344,17 @@ sort: 150000
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1724425965185
   modifiedTime: 1753380921921
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!phbsplOtilukesFr'

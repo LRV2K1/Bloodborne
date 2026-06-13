@@ -6,7 +6,7 @@
 export default function ItemSheetV2Mixin(Base) {
   foundry.utils.logCompatibilityWarning(
     "The `ItemSheetV2Mixin` application has been deprecated and is now part of `ItemSheet5e`.",
-    { since: "DnD5e 5.0", until: "DnD5e 5.2" }
+    { since: "BB1e 5.0", until: "BB1e 5.2" }
   );
   return Base;
 }

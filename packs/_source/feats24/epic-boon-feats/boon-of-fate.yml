@@ -87,7 +87,7 @@ system:
         visible: false
         name: Bonus/Penalty
         formula: 2d4
-      img: systems/dnd5e/icons/svg/dice/d4.svg
+      img: systems/bb1e/icons/svg/dice/d4.svg
   enchant: {}
   identifier: boon-of-fate
   advancement:
@@ -119,17 +119,17 @@ sort: 125000
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1735865940774
   modifiedTime: 1753301831301
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!phbBoonofFate000'

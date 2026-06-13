@@ -16,8 +16,8 @@ export default class StartingEquipmentTemplate extends SystemDataModel {
   static defineSchema() {
     return {
       startingEquipment: new ArrayField(new EmbeddedDataField(EquipmentEntryData), {required: true}),
-      wealth: new FormulaField({ label: "DND5E.StartingEquipment.Wealth.Label",
-        hint: "DND5E.StartingEquipment.Wealth.Hint" })
+      wealth: new FormulaField({ label: "BB1E.StartingEquipment.Wealth.Label",
+        hint: "BB1E.StartingEquipment.Wealth.Hint" })
     };
   }
 
@@ -61,8 +61,8 @@ export class EquipmentEntryData extends foundry.abstract.DataModel {
    * @enum {string}
    */
   static GROUPING_TYPES = {
-    OR: "DND5E.StartingEquipment.Operator.OR",
-    AND: "DND5E.StartingEquipment.Operator.AND"
+    OR: "BB1E.StartingEquipment.Operator.OR",
+    AND: "BB1E.StartingEquipment.Operator.AND"
   };
 
   /**
@@ -71,13 +71,13 @@ export class EquipmentEntryData extends foundry.abstract.DataModel {
    */
   static OPTION_TYPES = {
     // Category types
-    armor: "DND5E.StartingEquipment.Choice.Armor",
-    tool: "DND5E.StartingEquipment.Choice.Tool",
-    weapon: "DND5E.StartingEquipment.Choice.Weapon",
-    focus: "DND5E.StartingEquipment.Choice.Focus",
+    armor: "BB1E.StartingEquipment.Choice.Armor",
+    tool: "BB1E.StartingEquipment.Choice.Tool",
+    weapon: "BB1E.StartingEquipment.Choice.Weapon",
+    focus: "BB1E.StartingEquipment.Choice.Focus",
 
     // Generic item type
-    linked: "DND5E.StartingEquipment.SpecificItem"
+    linked: "BB1E.StartingEquipment.SpecificItem"
   };
 
   /**
@@ -91,16 +91,16 @@ export class EquipmentEntryData extends foundry.abstract.DataModel {
   /* -------------------------------------------- */
 
   /**
-   * Where in `CONFIG.DND5E` to find the type category labels.
+   * Where in `CONFIG.BB1E` to find the type category labels.
    * @enum {{ label: string, config: string }}
    */
   static CATEGORIES = {
     armor: {
-      label: "DND5E.Armor",
+      label: "BB1E.Armor",
       config: "armorTypes"
     },
     focus: {
-      label: "DND5E.Focus.Label",
+      label: "BB1E.Focus.Label",
       config: "focusTypes"
     },
     tool: {
@@ -124,7 +124,7 @@ export class EquipmentEntryData extends foundry.abstract.DataModel {
       type: new StringField({required: true, initial: "OR", choices: this.TYPES}),
       count: new NumberField({initial: undefined}),
       key: new StringField({initial: undefined}),
-      requiresProficiency: new BooleanField({label: "DND5E.StartingEquipment.Proficient.Label"})
+      requiresProficiency: new BooleanField({label: "BB1E.StartingEquipment.Proficient.Label"})
     };
   }
 
@@ -170,9 +170,9 @@ export class EquipmentEntryData extends foundry.abstract.DataModel {
 
     if ( !label ) return "";
     if ( this.count > 1 ) label = `${formatNumber(this.count)}&times; ${label}`;
-    else if ( this.type !== "linked" ) label = game.i18n.format("DND5E.TraitConfigChooseAnyUncounted", { type: label });
+    else if ( this.type !== "linked" ) label = game.i18n.format("BB1E.TraitConfigChooseAnyUncounted", { type: label });
     if ( (this.type === "linked") && this.requiresProficiency ) {
-      label += ` (${game.i18n.localize("DND5E.StartingEquipment.IfProficient").toLowerCase()})`;
+      label += ` (${game.i18n.localize("BB1E.StartingEquipment.IfProficient").toLowerCase()})`;
     }
     return label;
   }
@@ -198,7 +198,7 @@ export class EquipmentEntryData extends foundry.abstract.DataModel {
     let label = configEntry?.label ?? configEntry;
     if ( !label ) return this.blankLabel.toLowerCase();
 
-    if ( this.type === "weapon" ) label = game.i18n.format("DND5E.WeaponCategory", { category: label });
+    if ( this.type === "weapon" ) label = game.i18n.format("BB1E.WeaponCategory", { category: label });
     return label.toLowerCase();
   }
 
@@ -209,8 +209,8 @@ export class EquipmentEntryData extends foundry.abstract.DataModel {
    * @returns {Record<string, string>}
    */
   get keyOptions() {
-    const config = foundry.utils.deepClone(CONFIG.DND5E[this.constructor.CATEGORIES[this.type]?.config]);
-    if ( this.type === "weapon" ) foundry.utils.mergeObject(config, CONFIG.DND5E.weaponTypes);
+    const config = foundry.utils.deepClone(CONFIG.BB1E[this.constructor.CATEGORIES[this.type]?.config]);
+    if ( this.type === "weapon" ) foundry.utils.mergeObject(config, CONFIG.BB1E.weaponTypes);
     return Object.entries(config).reduce((obj, [k, v]) => {
       obj[k] = foundry.utils.getType(v) === "Object" ? v.label : v;
       return obj;

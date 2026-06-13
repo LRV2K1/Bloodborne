@@ -19,7 +19,7 @@ export default class MovementSensesConfig extends BaseConfigSheet {
   /** @override */
   static PARTS = {
     config: {
-      template: "systems/dnd5e/templates/shared/config/movement-senses-config.hbs"
+      template: "systems/bb1e/templates/shared/config/movement-senses-config.hbs"
     }
   };
 
@@ -41,7 +41,7 @@ export default class MovementSensesConfig extends BaseConfigSheet {
 
   /** @override */
   get title() {
-    return game.i18n.localize(this.options.type === "movement" ? "DND5E.Movement" : "DND5E.Senses");
+    return game.i18n.localize(this.options.type === "movement" ? "BB1E.Movement" : "BB1E.Senses");
   }
 
   /* -------------------------------------------- */
@@ -51,9 +51,9 @@ export default class MovementSensesConfig extends BaseConfigSheet {
    * @type {Record<string, string>}
    */
   get types() {
-    if ( this.options.type === "senses" ) return Object.keys(CONFIG.DND5E.senses);
+    if ( this.options.type === "senses" ) return Object.keys(CONFIG.BB1E.senses);
     if ( this.document.type === "group" ) return ["land", "water", "air"];
-    return Object.keys(CONFIG.DND5E.movementTypes);
+    return Object.keys(CONFIG.BB1E.movementTypes);
   }
 
   /* -------------------------------------------- */
@@ -84,13 +84,13 @@ export default class MovementSensesConfig extends BaseConfigSheet {
       placeholder: placeholderData?.[key] ?? ""
     }));
 
-    context.unitsOptions = Object.entries(CONFIG.DND5E.movementUnits).map(([value, { label }]) => ({ value, label }));
+    context.unitsOptions = Object.entries(CONFIG.BB1E.movementUnits).map(([value, { label }]) => ({ value, label }));
     context.unitsOptions.blank = false;
     if ( (this.document.type === "character") || ((this.document.type === "npc") && placeholderData) ) {
-      const automaticUnit = CONFIG.DND5E.movementUnits[placeholderData?.units ?? defaultUnits("length")]?.label ?? "";
+      const automaticUnit = CONFIG.BB1E.movementUnits[placeholderData?.units ?? defaultUnits("length")]?.label ?? "";
       context.unitsOptions.blank = true;
       context.unitsOptions.unshift(
-        { value: "", label: game.i18n.format("DND5E.AutomaticValue", { value: automaticUnit.toLowerCase() }) },
+        { value: "", label: game.i18n.format("BB1E.AutomaticValue", { value: automaticUnit.toLowerCase() }) },
         { rule: true }
       );
     }
@@ -118,18 +118,18 @@ export default class MovementSensesConfig extends BaseConfigSheet {
       field: context.fields.ignoredDifficultTerrain,
       value: context.data.ignoredDifficultTerrain,
       options: [
-        { value: "all", label: game.i18n.localize("DND5E.REGIONBEHAVIORS.DIFFICULTTERRAIN.Type.All") },
-        { value: "magical", label: game.i18n.localize("DND5E.REGIONBEHAVIORS.DIFFICULTTERRAIN.Type.Magical") },
-        { value: "nonmagical", label: game.i18n.localize("DND5E.REGIONBEHAVIORS.DIFFICULTTERRAIN.Type.Nonmagical") },
+        { value: "all", label: game.i18n.localize("BB1E.REGIONBEHAVIORS.DIFFICULTTERRAIN.Type.All") },
+        { value: "magical", label: game.i18n.localize("BB1E.REGIONBEHAVIORS.DIFFICULTTERRAIN.Type.Magical") },
+        { value: "nonmagical", label: game.i18n.localize("BB1E.REGIONBEHAVIORS.DIFFICULTTERRAIN.Type.Nonmagical") },
         { rule: true },
-        ...Object.entries(CONFIG.DND5E.difficultTerrainTypes).map(([value, { label }]) => ({ value, label }))
+        ...Object.entries(CONFIG.BB1E.difficultTerrainTypes).map(([value, { label }]) => ({ value, label }))
       ],
       localize: true
     });
     if ( context.fields.pace ) extras.push({
       field: context.fields.pace,
       value: context.data.pace,
-      options: Object.entries(CONFIG.DND5E.travelPace).map(([value, { label }]) => ({ value, label })),
+      options: Object.entries(CONFIG.BB1E.travelPace).map(([value, { label }]) => ({ value, label })),
       localize: true
     });
     return extras;

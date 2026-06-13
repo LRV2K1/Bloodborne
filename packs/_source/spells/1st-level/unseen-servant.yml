@@ -65,8 +65,8 @@ system:
     - ritual
     - mgc
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: summon
       activation:
         type: action
@@ -109,7 +109,7 @@ system:
       profiles:
         - name: ''
           _id: vmeSKU0Wnzs5TfPn
-          uuid: Compendium.dnd5e.monsters.Actor.BTQz2q4JJVQn8W5W
+          uuid: Compendium.bb1e.monsters.Actor.BTQz2q4JJVQn8W5W
           level:
             min: null
             max: null
@@ -131,10 +131,10 @@ folder: ERuXllkhTQF51rDJ
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.0.0
   createdTime: 1725037360383
   modifiedTime: 1725992721193
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!ccduLIvutyNqvkgv'

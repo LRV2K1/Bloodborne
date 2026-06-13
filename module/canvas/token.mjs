@@ -22,7 +22,7 @@ export default class Token5e extends foundry.canvas.placeables.Token {
   findMovementPath(waypoints, options) {
 
     // Normal behavior if movement automation is disabled
-    if ( game.settings.get("dnd5e", "disableMovementAutomation") ) return super.findMovementPath(waypoints, options);
+    if ( game.settings.get("bb1e", "disableMovementAutomation") ) return super.findMovementPath(waypoints, options);
 
     // Get all grid spaces as waypoints so that running into a blocking token stops us immediately before it
     waypoints = this.document.getCompleteMovementPath(waypoints);
@@ -49,7 +49,7 @@ export default class Token5e extends foundry.canvas.placeables.Token {
   /** @inheritDoc */
   _getMovementCostFunction(options) {
     const costFunction = super._getMovementCostFunction(options);
-    if ( game.settings.get("dnd5e", "disableMovementAutomation") ) return costFunction;
+    if ( game.settings.get("bb1e", "disableMovementAutomation") ) return costFunction;
 
     const ignoredDifficultTerrain = this.actor?.system.attributes?.movement?.ignoredDifficultTerrain ?? new Set();
     const ignoreDifficult = ["all", "nonmagical"].some(i => ignoredDifficultTerrain.has(i));
@@ -77,7 +77,7 @@ export default class Token5e extends foundry.canvas.placeables.Token {
   constrainMovementPath(waypoints, options) {
     let { preview=false, ignoreTokens=false } = options; // Custom constrain option to ignore tokens
 
-    ignoreTokens ||= game.settings.get("dnd5e", "disableMovementAutomation");
+    ignoreTokens ||= game.settings.get("bb1e", "disableMovementAutomation");
     ignoreTokens ||= !this.actor?.system.isCreature;
 
     if ( ignoreTokens ) return super.constrainMovementPath(waypoints, options);
@@ -160,11 +160,11 @@ export default class Token5e extends foundry.canvas.placeables.Token {
     // Allocate percentages of the total
     const tempPct = Math.clamp(temp, 0, displayMax) / displayMax;
     const colorPct = Math.clamp(value, 0, effectiveMax) / displayMax;
-    const hpColor = dnd5e.documents.Actor5e.getHPColor(value, effectiveMax);
+    const hpColor = bb1e.documents.Actor5e.getHPColor(value, effectiveMax);
 
     // Determine colors to use
     const blk = 0x000000;
-    const c = CONFIG.DND5E.tokenHPColors;
+    const c = CONFIG.BB1E.tokenHPColors;
 
     // Determine the container size (logic borrowed from core)
     let s = canvas.dimensions.uiScale;

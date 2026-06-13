@@ -86,7 +86,7 @@ export default class TokenRuler5e extends foundry.canvas.placeables.tokens.Token
    */
   #getSpeedBasedStyle(waypoint, style) {
     // If movement automation disabled, or if showing a different client's measurement, use default style
-    const noAutomation = game.settings.get("dnd5e", "disableMovementAutomation");
+    const noAutomation = game.settings.get("bb1e", "disableMovementAutomation");
     const isSameClient = game.user.id in this.token._plannedMovement;
     if ( noAutomation || !isSameClient ) return style;
 
@@ -96,12 +96,12 @@ export default class TokenRuler5e extends foundry.canvas.placeables.tokens.Token
     let currActionSpeed = movement[waypoint.action] ?? 0;
 
     // If current action can fall back to walk, treat "max" speed as maximum between current & walk
-    if ( CONFIG.DND5E.movementTypes[waypoint.action]?.walkFallback ) {
+    if ( CONFIG.BB1E.movementTypes[waypoint.action]?.walkFallback ) {
       currActionSpeed = Math.max(currActionSpeed, movement.walk);
     }
 
     // Color `normal` if <= max speed, else `double` if <= double max speed, else `triple`
-    const { normal, double, triple } = CONFIG.DND5E.tokenRulerColors;
+    const { normal, double, triple } = CONFIG.BB1E.tokenRulerColors;
     const increment = (waypoint.measurement.cost - .1) / currActionSpeed;
     if ( increment <= 1 ) style.color = normal;
     else if ( increment <= 2 ) style.color = double;

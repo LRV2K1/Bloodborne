@@ -41,7 +41,7 @@ export class ItemChoiceConfigurationData extends foundry.abstract.DataModel {
   /* -------------------------------------------- */
 
   /** @override */
-  static LOCALIZATION_PREFIXES = ["DND5E.ADVANCEMENT.ItemChoice", "DND5E.ADVANCEMENT.SPELLCONFIG"];
+  static LOCALIZATION_PREFIXES = ["BB1E.ADVANCEMENT.ItemChoice", "BB1E.ADVANCEMENT.SPELLCONFIG"];
 
   /* -------------------------------------------- */
 

@@ -42,7 +42,7 @@ export default class MultiActorSheet extends BaseActorSheet {
       secrets: this.actor.isOwner, relativeTo: this.actor, rollData: context.rollData
     };
     context.enriched = {
-      label: "DND5E.Description",
+      label: "BB1E.Description",
       summary: await CONFIG.ux.TextEditor.enrichHTML(summary, enrichmentOptions),
       full: await CONFIG.ux.TextEditor.enrichHTML(full, enrichmentOptions)
     };
@@ -77,7 +77,7 @@ export default class MultiActorSheet extends BaseActorSheet {
    * @protected
    */
   async _prepareMemberPortrait(actor, context) {
-    const showTokenPortrait = this.actor.getFlag("dnd5e", "showTokenPortrait");
+    const showTokenPortrait = this.actor.getFlag("bb1e", "showTokenPortrait");
     const token = actor.isToken ? actor.token : actor.prototypeToken;
     const defaults = Actor.implementation.getDefaultArtwork(actor._source);
     let src = showTokenPortrait ? token.texture.src : actor.img;
@@ -170,11 +170,11 @@ export default class MultiActorSheet extends BaseActorSheet {
    */
   _getEntryContextOptions() {
     return [{
-      name: "DND5E.Group.Action.View",
+      name: "BB1E.Group.Action.View",
       icon: '<i class="fa-solid fa-eye"></i>',
       callback: async li => (await fromUuid(li.dataset.uuid))?.sheet.render(true)
     }, {
-      name: "DND5E.Group.Action.Remove",
+      name: "BB1E.Group.Action.Remove",
       icon: '<i class="fa-solid fa-xmark"></i>',
       callback: async li => this.actor.system.removeMember(await fromUuid(li.dataset.uuid))
     }];
@@ -191,18 +191,18 @@ export default class MultiActorSheet extends BaseActorSheet {
    */
   static addDocumentSheetConfigOptions(app, html) {
     const { document: doc } = app.options;
-    const showTokenPortrait = doc.getFlag("dnd5e", "showTokenPortrait");
+    const showTokenPortrait = doc.getFlag("bb1e", "showTokenPortrait");
     const artOptions = {
-      false: game.i18n.localize("DND5E.Group.Config.Art.portraits"),
-      true: game.i18n.localize("DND5E.Group.Config.Art.tokens")
+      false: game.i18n.localize("BB1E.Group.Config.Art.portraits"),
+      true: game.i18n.localize("BB1E.Group.Config.Art.tokens")
     };
     const fieldset = document.createElement("fieldset");
     fieldset.innerHTML = `
-      <legend>${game.i18n.localize("DND5E.Group.Config.Legend")}</legend>
+      <legend>${game.i18n.localize("BB1E.Group.Config.Legend")}</legend>
       <div class="form-group">
-        <label>${game.i18n.localize("DND5E.Group.Config.Art.Label")}</label>
+        <label>${game.i18n.localize("BB1E.Group.Config.Art.Label")}</label>
         <div class="form-fields">
-          <select name="flags.dnd5e.showTokenPortrait" data-dtype="Boolean">
+          <select name="flags.bb1e.showTokenPortrait" data-dtype="Boolean">
             ${foundry.applications.handlebars.selectOptions(artOptions, { hash: { selected: showTokenPortrait } })}
           </select>
         </div>

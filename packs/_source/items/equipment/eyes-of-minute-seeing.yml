@@ -58,8 +58,8 @@ system:
   properties:
     - mgc
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: utility
       activation:
         type: ''
@@ -122,10 +122,10 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.345'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1725037125813
   modifiedTime: 1750697344647
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!BsyPV6eTNghT3Fho'

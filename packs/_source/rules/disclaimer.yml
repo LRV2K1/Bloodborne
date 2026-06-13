@@ -11,7 +11,7 @@ pages:
         <blockquote><p>This work includes material taken from the System
         Reference Document 5.1 ("SRD 5.1") by Wizards of the Coast LLC and
         available at <a
-        href="https://dnd.wizards.com/resources/systems-reference-document">https://dnd.wizards.com/resources/systems-reference-document</a>.
+        href="https://bb.wizards.com/resources/systems-reference-document">https://bb.wizards.com/resources/systems-reference-document</a>.
         The SRD 5.1 is licensed under the Creative Commons Attribution 4.0
         International License available at <a
         href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</p></blockquote>
@@ -30,7 +30,7 @@ pages:
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: null
@@ -41,16 +41,16 @@ pages:
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     type: header
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.0.0
   createdTime: 1725037418120
   modifiedTime: 1725037418120
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 folder: null
 sort: 0

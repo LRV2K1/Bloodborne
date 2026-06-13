@@ -87,8 +87,8 @@ export default class DamageRoll extends BasicRoll {
   /** @inheritDoc */
   static async build(config={}, dialog={}, message={}) {
     config.critical ??= {};
-    config.critical.multiplyNumeric ??= game.settings.get("dnd5e", "criticalDamageModifiers");
-    config.critical.powerfulCritical ??= game.settings.get("dnd5e", "criticalDamageMaxDice");
+    config.critical.multiplyNumeric ??= game.settings.get("bb1e", "criticalDamageModifiers");
+    config.critical.powerfulCritical ??= game.settings.get("bb1e", "criticalDamageMaxDice");
     return super.build(config, dialog, message);
   }
 
@@ -218,7 +218,7 @@ export default class DamageRoll extends BasicRoll {
           if ( critical.powerfulCritical ) {
             const bonus = Roll.create(term.formula).evaluateSync({ maximize: true }).total;
             if ( bonus > 0 ) {
-              const flavor = term.flavor?.toLowerCase().trim() ?? game.i18n.localize("DND5E.PowerfulCritical");
+              const flavor = term.flavor?.toLowerCase().trim() ?? game.i18n.localize("BB1E.PowerfulCritical");
               flatBonus.set(flavor, (flatBonus.get(flavor) ?? 0) + bonus);
             }
             cm = Math.max(1, cm-1);

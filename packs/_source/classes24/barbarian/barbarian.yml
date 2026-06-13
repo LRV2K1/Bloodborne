@@ -1,10 +1,10 @@
 _id: phbbrbBarbarian0
 name: Barbarian
 type: class
-img: systems/dnd5e/icons/classes/barbarian.webp
+img: systems/bb1e/icons/classes/barbarian.webp
 system:
   description:
-    value: "<h3>Core Barbarian Traits</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p>Primary Ability</p></th><td><p>Strength</p></td></tr><tr><th><p><strong>Hit Point Die</strong></p></th><td><p>D12 per Barbarian level</p></td></tr><tr><th><p><strong>Saving Throw Proficiencies</strong></p></th><td><p>Strength and Constitution</p></td></tr><tr><th><p><strong>Skill Proficiencies</strong></p></th><td><p><em>Choose 2:</em> Animal Handling, Athletics, Intimidation, Nature, Perception, or Survival</p></td></tr><tr><th><p><strong>Weapon Proficiencies</strong></p></th><td><p>Simple and Martial\_weapons</p></td></tr><tr><th><p><strong>Armor Training</strong></p></th><td><p>Light and Medium armor and Shields</p></td></tr><tr><th><p><strong>Starting Equipment</strong></p></th><td><p><em>Choose A or B:</em> (A) @UUID[Compendium.dnd5e.equipment24.Item.phbwepGreataxe00]{Greataxe}, 4 @UUID[Compendium.dnd5e.equipment24.Item.phbwepHandaxe000]{Handaxes}, @UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Explorer's Pack}, and [[/award 15GP]]; or (B) [[/award 75GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbbrbBarbarian0 inline classes=\"free-rules-embed\"]</p><h2>Becoming a Barbarian …</h2><h3>As a Level 1 Character</h3><ul><li>Gain all the traits in the Core Barbarian Traits table.</li><li>Gain the Barbarian's level 1 features, which are listed in the Barbarian Features table.</li></ul><h3>As a Multiclass Character</h3><ul><li>Gain the following traits from the Core Barbarian Traits table: Hit Point Die, proficiency with Martial weapons, and training with Shields.</li><li>Gain the Barbarian's level 1 features, which are listed in the Barbarian Features table.</li></ul>"
+    value: "<h3>Core Barbarian Traits</h3><table class=\"core-class-traits\"><tbody><tr><th scope=\"row\"><p>Primary Ability</p></th><td><p>Strength</p></td></tr><tr><th><p><strong>Hit Point Die</strong></p></th><td><p>D12 per Barbarian level</p></td></tr><tr><th><p><strong>Saving Throw Proficiencies</strong></p></th><td><p>Strength and Constitution</p></td></tr><tr><th><p><strong>Skill Proficiencies</strong></p></th><td><p><em>Choose 2:</em> Animal Handling, Athletics, Intimidation, Nature, Perception, or Survival</p></td></tr><tr><th><p><strong>Weapon Proficiencies</strong></p></th><td><p>Simple and Martial\_weapons</p></td></tr><tr><th><p><strong>Armor Training</strong></p></th><td><p>Light and Medium armor and Shields</p></td></tr><tr><th><p><strong>Starting Equipment</strong></p></th><td><p><em>Choose A or B:</em> (A) @UUID[Compendium.bb1e.equipment24.Item.phbwepGreataxe00]{Greataxe}, 4 @UUID[Compendium.bb1e.equipment24.Item.phbwepHandaxe000]{Handaxes}, @UUID[Compendium.bb1e.equipment24.Item.phbagExplorersPa]{Explorer's Pack}, and [[/award 15GP]]; or (B) [[/award 75GP]]</p></td></tr></tbody></table><p>@Embed[Compendium.bb1e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbbrbBarbarian0 inline classes=\"free-rules-embed\"]</p><h2>Becoming a Barbarian …</h2><h3>As a Level 1 Character</h3><ul><li>Gain all the traits in the Core Barbarian Traits table.</li><li>Gain the Barbarian's level 1 features, which are listed in the Barbarian Features table.</li></ul><h3>As a Multiclass Character</h3><ul><li>Gain the following traits from the Core Barbarian Traits table: Hit Point Die, proficiency with Martial weapons, and training with Shields.</li><li>Gain the Barbarian's level 1 features, which are listed in the Barbarian Features table.</li></ul>"
     chat: ''
   source:
     custom: ''
@@ -25,21 +25,21 @@ system:
       sort: 800000
     - type: linked
       count: null
-      key: Compendium.dnd5e.equipment24.Item.phbagExplorersPa
+      key: Compendium.bb1e.equipment24.Item.phbagExplorersPa
       requiresProficiency: false
       _id: EFPVIxAZ7F488Wt8
       group: 0Yx0DOCxeeNYZw7n
       sort: 300000
     - type: linked
       count: 4
-      key: Compendium.dnd5e.equipment24.Item.phbwepHandaxe000
+      key: Compendium.bb1e.equipment24.Item.phbwepHandaxe000
       requiresProficiency: false
       _id: CF9oDnOKVLy0OehZ
       group: 0Yx0DOCxeeNYZw7n
       sort: 400000
     - type: linked
       count: 1
-      key: Compendium.dnd5e.equipment24.Item.phbwepGreataxe00
+      key: Compendium.bb1e.equipment24.Item.phbwepGreataxe00
       requiresProficiency: false
       _id: ubIakV0ZwY5Av8bB
       group: 0Yx0DOCxeeNYZw7n
@@ -85,13 +85,13 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbRage000000
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbRage000000
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbUnarmoredD
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbUnarmoredD
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbWeaponMast
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbWeaponMast
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbUnarmedStr
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbUnarmedStr
             optional: false
         optional: false
         spell: null
@@ -102,9 +102,9 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbDangerSens
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbDangerSens
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbRecklessAt
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbRecklessAt
             optional: false
         optional: false
         spell: null
@@ -115,7 +115,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbPrimalKnow
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbPrimalKnow
             optional: false
         optional: false
         spell: null
@@ -145,9 +145,9 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbExtraAttac
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbExtraAttac
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbFastMoveme
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbFastMoveme
             optional: false
         optional: false
         spell: null
@@ -158,9 +158,9 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbFeralInsti
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbFeralInsti
             optional: false
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbInstinctiv
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbInstinctiv
             optional: false
         optional: false
         spell: null
@@ -189,7 +189,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbBrutalStri
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbBrutalStri
             optional: false
         optional: false
         spell: null
@@ -200,7 +200,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbRelentless
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbRelentless
             optional: false
         optional: false
         spell: null
@@ -229,7 +229,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbImpBrutalS
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbImpBrutalS
             optional: false
         optional: false
         spell: null
@@ -240,7 +240,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbPersistent
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbPersistent
             optional: false
         optional: false
         spell: null
@@ -269,7 +269,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbImp2Brutal
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbImp2Brutal
             optional: false
         optional: false
         spell: null
@@ -280,7 +280,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbIndomitabl
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbIndomitabl
             optional: false
         optional: false
         spell: null
@@ -291,7 +291,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.dnd5e.classes24.Item.phbbrbPrimalCham
+          - uuid: Compendium.bb1e.classes24.Item.phbbrbPrimalCham
             optional: false
         optional: false
         spell: null
@@ -533,7 +533,7 @@ system:
           cha: 0
         locked: []
         points: 2
-        recommendation: Compendium.dnd5e.feats24.Item.phbBoonofIrresis
+        recommendation: Compendium.bb1e.feats24.Item.phbBoonofIrresis
         max: null
       value:
         type: asi
@@ -560,11 +560,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1735865940469
   modifiedTime: 1752706172822
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

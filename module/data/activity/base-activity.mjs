@@ -56,8 +56,8 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
 
   /** @override */
   static LOCALIZATION_PREFIXES = [
-    "DND5E.ACTIVITY", "DND5E.ACTIVATION", "DND5E.CONSUMPTION",
-    "DND5E.DURATION", "DND5E.RANGE", "DND5E.TARGET", "DND5E.USES"
+    "BB1E.ACTIVITY", "BB1E.ACTIVATION", "BB1E.CONSUMPTION",
+    "BB1E.DURATION", "BB1E.RANGE", "BB1E.TARGET", "BB1E.USES"
   ];
 
   /* -------------------------------------------- */
@@ -183,7 +183,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
    * @type {boolean}
    */
   get isScaledScroll() {
-    return !!this.item.getFlag("dnd5e", "spellLevel");
+    return !!this.item.getFlag("bb1e", "spellLevel");
   }
 
   /* -------------------------------------------- */
@@ -237,7 +237,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
    * Static ID used for the automatically generated activity created during migration.
    * @type {string}
    */
-  static INITIAL_ID = staticID("dnd5eactivity");
+  static INITIAL_ID = staticID("bb1eactivity");
 
   /* -------------------------------------------- */
 
@@ -261,7 +261,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
       uses: this.transformUsesData(source, options)
     }, options);
     foundry.utils.setProperty(source, `system.activities.${activityData._id}`, activityData);
-    foundry.utils.setProperty(source, "flags.dnd5e.persistSourceMigration", true);
+    foundry.utils.setProperty(source, "flags.bb1e.persistSourceMigration", true);
   }
 
   /* -------------------------------------------- */
@@ -362,7 +362,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
     };
 
     const parsed = (formula ?? "").match(/^\s*(\d+)d(\d+)(?:\s*([+|-])\s*(@?[\w\d.-]+))?\s*$/i);
-    if ( parsed && CONFIG.DND5E.dieSteps.includes(Number(parsed[2])) ) {
+    if ( parsed && CONFIG.BB1E.dieSteps.includes(Number(parsed[2])) ) {
       data.number = Number(parsed[1]);
       data.denomination = Number(parsed[2]);
       if ( parsed[4] ) data.bonus = parsed[3] === "-" ? `-${parsed[4]}` : parsed[4];
@@ -424,7 +424,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
    */
   static transformEffectsData(source, options) {
     return source.effects
-      .filter(e => !e.transfer && (e.type !== "enchantment") && (e.flags?.dnd5e?.type !== "enchantment"))
+      .filter(e => !e.transfer && (e.type !== "enchantment") && (e.flags?.bb1e?.type !== "enchantment"))
       .map(e => ({ _id: e._id }));
   }
 
@@ -477,7 +477,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
       prompt: source.system.target?.prompt ?? true
     };
 
-    if ( source.system.target?.type in CONFIG.DND5E.areaTargetTypes ) foundry.utils.mergeObject(data, {
+    if ( source.system.target?.type in CONFIG.BB1E.areaTargetTypes ) foundry.utils.mergeObject(data, {
       template: {
         type: source.system.target?.type ?? "",
         size: source.system.target?.value ?? "",
@@ -611,7 +611,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
 
       // If targeted item isn't found, display preparation warning
       if ( !actor.items.get(target.target) ) {
-        const message = game.i18n.format("DND5E.CONSUMPTION.Warning.MissingItem", {
+        const message = game.i18n.format("BB1E.CONSUMPTION.Warning.MissingItem", {
           activity: this.name, item: this.item.name
         });
         actor._preparationWarnings.push({ message, link: this.uuid, type: "warning" });
@@ -630,7 +630,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
     if ( foundry.utils.getType(rollData) === "Array" ) {
       foundry.utils.logCompatibilityWarning(
         "The `BaseActivityData#prepareDamageLabel` no longer takes damage parts as an input.",
-        { since: "DnD5e 4.4", until: "DnD5e 5.1" }
+        { since: "BB1e 4.4", until: "BB1e 5.1" }
       );
       rollData = _rollData;
     }
@@ -653,7 +653,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
       const types = part.options?.types ?? (part.options?.type ? [part.options.type] : []);
       if ( types.length ) {
         label = `${formula} ${game.i18n.getListFormatter({ type: "conjunction" }).format(
-          types.map(p => CONFIG.DND5E.damageTypes[p]?.label ?? CONFIG.DND5E.healingTypes[p]?.label).filter(_ => _)
+          types.map(p => CONFIG.BB1E.damageTypes[p]?.label ?? CONFIG.BB1E.healingTypes[p]?.label).filter(_ => _)
         )}`;
       }
 
@@ -737,7 +737,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
       if ( this.item.system.damageBonus ) parts.push(String(this.item.system.damageBonus));
     }
 
-    const lastType = this.item.getFlag("dnd5e", `last.${this.id}.damageType.${index}`);
+    const lastType = this.item.getFlag("bb1e", `last.${this.id}.damageType.${index}`);
 
     return {
       data, parts,
@@ -745,7 +745,7 @@ export default class BaseActivityData extends foundry.abstract.DataModel {
         type: (damage.types.has(lastType) ? lastType : null) ?? damage.types.first(),
         types: Array.from(damage.types),
         properties: Array.from(this.item.system.properties ?? [])
-          .filter(p => CONFIG.DND5E.itemProperties[p]?.isPhysical)
+          .filter(p => CONFIG.BB1E.itemProperties[p]?.isPhysical)
       }
     };
   }

@@ -35,7 +35,7 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
     classes: ["item"],
     editingDescriptionTarget: null,
     elements: {
-      effects: "dnd5e-effects"
+      effects: "bb1e-effects"
     },
     form: {
       submitOnChange: true
@@ -53,30 +53,30 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
   /** @override */
   static PARTS = {
     header: {
-      template: "systems/dnd5e/templates/items/header.hbs"
+      template: "systems/bb1e/templates/items/header.hbs"
     },
     tabs: {
-      template: "systems/dnd5e/templates/shared/horizontal-tabs.hbs",
+      template: "systems/bb1e/templates/shared/horizontal-tabs.hbs",
       templates: ["templates/generic/tab-navigation.hbs"]
     },
     activities: {
-      template: "systems/dnd5e/templates/items/activities.hbs",
+      template: "systems/bb1e/templates/items/activities.hbs",
       scrollable: [""]
     },
     advancement: {
-      template: "systems/dnd5e/templates/items/advancement.hbs",
+      template: "systems/bb1e/templates/items/advancement.hbs",
       scrollable: [""]
     },
     description: {
-      template: "systems/dnd5e/templates/items/description.hbs",
+      template: "systems/bb1e/templates/items/description.hbs",
       scrollable: [""]
     },
     details: {
-      template: "systems/dnd5e/templates/items/details.hbs",
+      template: "systems/bb1e/templates/items/details.hbs",
       scrollable: [""]
     },
     effects: {
-      template: "systems/dnd5e/templates/items/effects.hbs",
+      template: "systems/bb1e/templates/items/effects.hbs",
       scrollable: [""]
     }
   };
@@ -85,11 +85,11 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
 
   /** @override */
   static TABS = [
-    { tab: "description", label: "DND5E.ITEM.SECTIONS.Description" },
-    { tab: "details", label: "DND5E.ITEM.SECTIONS.Details", condition: this.isItemIdentified.bind(this) },
-    { tab: "activities", label: "DND5E.ITEM.SECTIONS.Activities", condition: this.itemHasActivities.bind(this) },
-    { tab: "effects", label: "DND5E.ITEM.SECTIONS.Effects", condition: this.itemHasEffects.bind(this) },
-    { tab: "advancement", label: "DND5E.ITEM.SECTIONS.Advancement", condition: this.itemHasAdvancement.bind(this) }
+    { tab: "description", label: "BB1E.ITEM.SECTIONS.Description" },
+    { tab: "details", label: "BB1E.ITEM.SECTIONS.Details", condition: this.isItemIdentified.bind(this) },
+    { tab: "activities", label: "BB1E.ITEM.SECTIONS.Activities", condition: this.itemHasActivities.bind(this) },
+    { tab: "effects", label: "BB1E.ITEM.SECTIONS.Effects", condition: this.itemHasEffects.bind(this) },
+    { tab: "advancement", label: "BB1E.ITEM.SECTIONS.Advancement", condition: this.itemHasAdvancement.bind(this) }
   ];
 
   /* -------------------------------------------- */
@@ -191,7 +191,7 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
       active: [],
       object: Object.fromEntries((context.system.properties ?? []).map(p => [p, true])),
       options: (this.item.system.validProperties ?? []).reduce((arr, k) => {
-        const { label } = CONFIG.DND5E.itemProperties[k];
+        const { label } = CONFIG.BB1E.itemProperties[k];
         arr.push({
           label,
           value: k,
@@ -244,7 +244,7 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
    */
   async _prepareActivitiesContext(context, options) {
     context.activities = (this.item.system.activities ?? [])
-      .filter(a => CONFIG.DND5E.activityTypes[a.type]?.configurable !== false)
+      .filter(a => CONFIG.BB1E.activityTypes[a.type]?.configurable !== false)
       .map(activity => {
         const { _id: id, name, img, sort } = activity.prepareSheetContext();
         return {
@@ -316,29 +316,29 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
     context.parts ??= [];
 
     context.baseItemOptions = await this._getBaseItemOptions();
-    context.coverOptions = Object.entries(CONFIG.DND5E.cover).map(([value, label]) => ({ value, label }));
+    context.coverOptions = Object.entries(CONFIG.BB1E.cover).map(([value, label]) => ({ value, label }));
 
     // If using modern rules, do not show redundant artificer progression unless it is already selected.
-    context.spellProgression = { ...CONFIG.DND5E.spellProgression };
-    if ( (game.settings.get("dnd5e", "rulesVersion") === "modern")
+    context.spellProgression = { ...CONFIG.BB1E.spellProgression };
+    if ( (game.settings.get("bb1e", "rulesVersion") === "modern")
       && (this.item.system.spellcasting?.progression !== "artificer") ) delete context.spellProgression.artificer;
     context.spellProgression = Object.entries(context.spellProgression).map(([value, config]) => {
-      const group = CONFIG.DND5E.spellcasting[config.type]?.label ?? "";
+      const group = CONFIG.BB1E.spellcasting[config.type]?.label ?? "";
       return { group, value, label: config.label };
     });
     const { progression } = this.item.system.spellcasting ?? {};
-    if ( progression && !(progression in CONFIG.DND5E.spellProgression) ) {
+    if ( progression && !(progression in CONFIG.BB1E.spellProgression) ) {
       context.spellProgression.push({ value: progression, label: progression });
     }
 
     // Limited Uses
     context.data = { uses: context.source.uses };
     context.hasLimitedUses = this.item.system.hasLimitedUses;
-    context.recoveryPeriods = CONFIG.DND5E.limitedUsePeriods.recoveryOptions;
+    context.recoveryPeriods = CONFIG.BB1E.limitedUsePeriods.recoveryOptions;
     context.recoveryTypes = [
-      { value: "recoverAll", label: "DND5E.USES.Recovery.Type.RecoverAll" },
-      { value: "loseAll", label: "DND5E.USES.Recovery.Type.LoseAll" },
-      { value: "formula", label: "DND5E.USES.Recovery.Type.Formula" }
+      { value: "recoverAll", label: "BB1E.USES.Recovery.Type.RecoverAll" },
+      { value: "loseAll", label: "BB1E.USES.Recovery.Type.LoseAll" },
+      { value: "formula", label: "BB1E.USES.Recovery.Type.Formula" }
     ];
     context.usesRecovery = (context.source.uses?.recovery ?? []).map((data, index) => ({
       data,
@@ -482,13 +482,13 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
     const tags = [];
     if ( advancement.classRestriction === "primary" ) {
       tags.push({
-        label: "DND5E.AdvancementClassRestrictionPrimary",
-        icon: "systems/dnd5e/icons/svg/original-class.svg"
+        label: "BB1E.AdvancementClassRestrictionPrimary",
+        icon: "systems/bb1e/icons/svg/original-class.svg"
       });
     } else if ( advancement.classRestriction === "secondary" ) {
       tags.push({
-        label: "DND5E.AdvancementClassRestrictionSecondary",
-        icon: "systems/dnd5e/icons/svg/multiclass.svg"
+        label: "BB1E.AdvancementClassRestrictionSecondary",
+        icon: "systems/bb1e/icons/svg/multiclass.svg"
       });
     }
     return tags;
@@ -503,9 +503,9 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
    */
   async _getBaseItemOptions() {
     const baseIds = this.item.type === "equipment" ? {
-      ...CONFIG.DND5E.armorIds,
-      ...CONFIG.DND5E.shieldIds
-    } : CONFIG.DND5E[`${this.item.type}Ids`];
+      ...CONFIG.BB1E.armorIds,
+      ...CONFIG.BB1E.shieldIds
+    } : CONFIG.BB1E[`${this.item.type}Ids`];
     if ( baseIds === undefined ) return null;
 
     const baseType = this.item.system._source.type.value ?? this.item.system.type.value;
@@ -561,10 +561,10 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
   _attachFrameListeners() {
     super._attachFrameListeners();
     new ContextMenu5e(this.element, ".advancement-item[data-id]", [], {
-      onOpen: target => dnd5e.documents.advancement.Advancement.onContextMenu(this.item, target), jQuery: false
+      onOpen: target => bb1e.documents.advancement.Advancement.onContextMenu(this.item, target), jQuery: false
     });
     new ContextMenu5e(this.element, ".activity[data-activity-id]", [], {
-      onOpen: target => dnd5e.documents.activity.UtilityActivity.onContextMenu(this.item, target), jQuery: false
+      onOpen: target => bb1e.documents.activity.UtilityActivity.onContextMenu(this.item, target), jQuery: false
     });
   }
 
@@ -590,7 +590,7 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
 
     if ( this._headerToggles.identified ) {
       const isIdentified = this.item.system.identified;
-      const label = isIdentified ? "DND5E.Identified" : "DND5E.Unidentified.Title";
+      const label = isIdentified ? "BB1E.Identified" : "BB1E.Unidentified.Title";
       this._headerToggles.identified.setAttribute("aria-label", game.i18n.localize(label));
       this._headerToggles.identified.dataset.tooltip = label;
       this._headerToggles.identified.classList.toggle("active", isIdentified);
@@ -598,7 +598,7 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
 
     if ( this._headerToggles.equipped ) {
       const isEquipped = this.item.system.equipped;
-      const label = isEquipped ? "DND5E.Equipped" : "DND5E.Unequipped";
+      const label = isEquipped ? "BB1E.Equipped" : "BB1E.Unequipped";
       this._headerToggles.equipped.setAttribute("aria-label", game.i18n.localize(label));
       this._headerToggles.equipped.dataset.tooltip = label;
       this._headerToggles.equipped.classList.toggle("active", isEquipped);
@@ -621,16 +621,16 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
   /** @override */
   _addDocument() {
     if ( this.tabGroups.primary === "activities" ) {
-      return dnd5e.documents.activity.UtilityActivity.createDialog({}, {
+      return bb1e.documents.activity.UtilityActivity.createDialog({}, {
         parent: this.item,
-        types: Object.entries(CONFIG.DND5E.activityTypes).filter(([, { configurable }]) => {
+        types: Object.entries(CONFIG.BB1E.activityTypes).filter(([, { configurable }]) => {
           return configurable !== false;
         }).map(([k]) => k)
       });
     }
 
     if ( this.tabGroups.primary === "advancement" ) {
-      return dnd5e.documents.advancement.Advancement.createDialog({}, { parent: this.item });
+      return bb1e.documents.advancement.Advancement.createDialog({}, { parent: this.item });
     }
 
     if ( this.tabGroups.primary === "effects" ) {
@@ -860,14 +860,14 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
 
     /**
      * A hook event that fires when some useful data is dropped onto an ItemSheet5e.
-     * @function dnd5e.dropItemSheetData
+     * @function bb1e.dropItemSheetData
      * @memberof hookEvents
      * @param {Item5e} item                  The Item5e.
      * @param {ItemSheet5e} sheet            The ItemSheet5e application.
      * @param {object} data                  The data that has been dropped onto the sheet.
      * @returns {boolean}                    Explicitly return `false` to prevent normal drop handling.
      */
-    const allowed = Hooks.call("dnd5e.dropItemSheetData", item, this, data);
+    const allowed = Hooks.call("bb1e.dropItemSheetData", item, this, data);
     if ( allowed === false ) return;
     event.stopPropagation();
 
@@ -903,7 +903,7 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
     if ( effect.type === "enchantment" ) {
       effectData.origin ??= effect.parent.uuid;
       options.keepOrigin = true;
-      options.dnd5e = {
+      options.bb1e = {
         enchantmentProfile: effect.id,
         activityId: data.activityId ?? effect.parent?.system.activities?.getByType("enchant").find(a =>
           a.effects.some(e => e._id === effect.id)
@@ -971,7 +971,7 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
       return false;
     }
     advancements = advancements.filter(a => {
-      const validItemTypes = CONFIG.DND5E.advancementTypes[a.constructor.typeName]?.validItemTypes
+      const validItemTypes = CONFIG.BB1E.advancementTypes[a.constructor.typeName]?.validItemTypes
         ?? a.metadata.validItemTypes;
       return !this.item.advancement.byId[a.id]
         && validItemTypes.has(this.item.type)
@@ -988,7 +988,7 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
     }
 
     if ( !advancements.length ) return false;
-    if ( this.item.actor?.system.metadata?.supportsAdvancement && !game.settings.get("dnd5e", "disableAdvancements") ) {
+    if ( this.item.actor?.system.metadata?.supportsAdvancement && !game.settings.get("bb1e", "disableAdvancements") ) {
       const manager = AdvancementManager.forNewAdvancement(this.item.actor, this.item.id, advancements);
       if ( manager.steps.length ) return manager.render(true);
     }

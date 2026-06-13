@@ -6,7 +6,7 @@ system:
       spell ends, the duplicates move with you and mimic your actions, shifting
       position so it's impossible to track which image is real.</p><p>Each time
       a creature hits you with an attack roll during the spell's duration, roll
-      a [[/r (@flags.dnd-players-handbook.mirrorImages)d6kh1cs&gt;2#Duplicate
+      a [[/r (@flags.bb-players-handbook.mirrorImages)d6kh1cs&gt;2#Duplicate
       destroyed]]{d6 for each} of your remaining duplicates. If any of the d6s
       rolls a 3 or higher, one of the duplicates is hit instead of you, and the
       duplicate is destroyed. The duplicates otherwise ignore all other damage
@@ -53,8 +53,8 @@ system:
     mode: prepared
     prepared: false
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: utility
       activation:
         type: action
@@ -85,7 +85,7 @@ system:
           choice: false
         override: false
       roll:
-        formula: (@flags.dnd-players-handbook.mirrorImages)d6kh
+        formula: (@flags.bb-players-handbook.mirrorImages)d6kh
         name: ''
         prompt: false
         visible: false
@@ -99,7 +99,7 @@ type: spell
 img: icons/magic/defensive/illusion-evasion-echo-purple.webp
 effects:
   - name: Duplicate A
-    origin: Compendium.dnd5e.spells24.Item.phbsplMirrorImag
+    origin: Compendium.bb1e.spells24.Item.phbsplMirrorImag
     duration:
       rounds: null
       startTime: null
@@ -115,7 +115,7 @@ effects:
     type: base
     system: {}
     changes:
-      - key: flags.dnd-players-handbook.mirrorImages
+      - key: flags.bb-players-handbook.mirrorImages
         mode: 2
         value: '1'
         priority: null
@@ -128,7 +128,7 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: null
@@ -136,7 +136,7 @@ effects:
       exportSource: null
     _key: '!items.effects!phbsplMirrorImag.VUqQIaiZoIzxUdf1'
   - name: Duplicate B
-    origin: Compendium.dnd5e.spells24.Item.phbsplMirrorImag
+    origin: Compendium.bb1e.spells24.Item.phbsplMirrorImag
     duration:
       rounds: null
       startTime: null
@@ -152,7 +152,7 @@ effects:
     type: base
     system: {}
     changes:
-      - key: flags.dnd-players-handbook.mirrorImages
+      - key: flags.bb-players-handbook.mirrorImages
         mode: 2
         value: '1'
         priority: null
@@ -165,7 +165,7 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: null
@@ -173,7 +173,7 @@ effects:
       exportSource: null
     _key: '!items.effects!phbsplMirrorImag.XcTQl9DhT9lC3bxI'
   - name: Duplicate C
-    origin: Compendium.dnd5e.spells24.Item.phbsplMirrorImag
+    origin: Compendium.bb1e.spells24.Item.phbsplMirrorImag
     duration:
       rounds: null
       startTime: null
@@ -189,7 +189,7 @@ effects:
     type: base
     system: {}
     changes:
-      - key: flags.dnd-players-handbook.mirrorImages
+      - key: flags.bb-players-handbook.mirrorImages
         mode: 2
         value: '1'
         priority: null
@@ -202,7 +202,7 @@ effects:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: null
@@ -214,17 +214,17 @@ sort: 5700000
 ownership:
   default: 0
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1724425964208
   modifiedTime: 1745256796285
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!phbsplMirrorImag'

@@ -11,398 +11,398 @@ pages:
       description:
         value: ''
       spells:
-        - Compendium.dnd5e.spells24.Item.phbsplAlarm00000
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalFrie
-        - Compendium.dnd5e.spells24.Item.phbsplArmorofAga
-        - Compendium.dnd5e.spells24.Item.phbsplArmsofHada
-        - Compendium.dnd5e.spells24.Item.phbsplBane000000
-        - Compendium.dnd5e.spells24.Item.phbsplBless00000
-        - Compendium.dnd5e.spells24.Item.phbsplBurningHan
-        - Compendium.dnd5e.spells24.Item.phbsplCharmPerso
-        - Compendium.dnd5e.spells24.Item.phbsplChromaticO
-        - Compendium.dnd5e.spells24.Item.phbsplColorSpray
-        - Compendium.dnd5e.spells24.Item.phbsplCommand000
-        - Compendium.dnd5e.spells24.Item.phbsplCompelledD
-        - Compendium.dnd5e.spells24.Item.phbsplComprehend
-        - Compendium.dnd5e.spells24.Item.phbsplCreateorDe
-        - Compendium.dnd5e.spells24.Item.phbsplCureWounds
-        - Compendium.dnd5e.spells24.Item.phbsplDetectEvil
-        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
-        - Compendium.dnd5e.spells24.Item.phbsplDetectPois
-        - Compendium.dnd5e.spells24.Item.phbsplDisguiseSe
-        - Compendium.dnd5e.spells24.Item.phbsplDissonantW
-        - Compendium.dnd5e.spells24.Item.phbsplDivineFavo
-        - Compendium.dnd5e.spells24.Item.phbsplDivineSmit
-        - Compendium.dnd5e.spells24.Item.phbsplEnsnaringS
-        - Compendium.dnd5e.spells24.Item.phbsplEntangle00
-        - Compendium.dnd5e.spells24.Item.phbsplExpeditiou
-        - Compendium.dnd5e.spells24.Item.phbsplFaerieFire
-        - Compendium.dnd5e.spells24.Item.phbsplFalseLife0
-        - Compendium.dnd5e.spells24.Item.phbsplFeatherFal
-        - Compendium.dnd5e.spells24.Item.phbsplFindFamili
-        - Compendium.dnd5e.spells24.Item.phbsplFogCloud00
-        - Compendium.dnd5e.spells24.Item.phbsplGoodberry0
-        - Compendium.dnd5e.spells24.Item.phbsplGrease0000
-        - Compendium.dnd5e.spells24.Item.phbsplGuidingBol
-        - Compendium.dnd5e.spells24.Item.phbsplHailofThor
-        - Compendium.dnd5e.spells24.Item.phbsplHealingWor
-        - Compendium.dnd5e.spells24.Item.phbsplHellishReb
-        - Compendium.dnd5e.spells24.Item.phbsplHeroism000
-        - Compendium.dnd5e.spells24.Item.phbsplHex0000000
-        - Compendium.dnd5e.spells24.Item.phbsplHuntersMar
-        - Compendium.dnd5e.spells24.Item.phbsplIceKnife00
-        - Compendium.dnd5e.spells24.Item.phbsplIdentify00
-        - Compendium.dnd5e.spells24.Item.phbsplIllusorySc
-        - Compendium.dnd5e.spells24.Item.phbsplInflictWou
-        - Compendium.dnd5e.spells24.Item.phbsplJump000000
-        - Compendium.dnd5e.spells24.Item.phbsplLongstride
-        - Compendium.dnd5e.spells24.Item.phbsplMageArmor0
-        - Compendium.dnd5e.spells24.Item.phbsplMagicMissi
-        - Compendium.dnd5e.spells24.Item.phbsplPurifyFood
-        - Compendium.dnd5e.spells24.Item.phbsplRayofSickn
-        - Compendium.dnd5e.spells24.Item.phbsplSearingSmi
-        - Compendium.dnd5e.spells24.Item.phbsplShield0000
-        - Compendium.dnd5e.spells24.Item.phbsplShieldofFa
-        - Compendium.dnd5e.spells24.Item.phbsplSilentImag
-        - Compendium.dnd5e.spells24.Item.phbsplSleep00000
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithA
-        - Compendium.dnd5e.spells24.Item.phbsplTashasHide
-        - Compendium.dnd5e.spells24.Item.phbsplTensersFlo
-        - Compendium.dnd5e.spells24.Item.phbsplThunderous
-        - Compendium.dnd5e.spells24.Item.phbsplThunderwav
-        - Compendium.dnd5e.spells24.Item.phbsplUnseenServ
-        - Compendium.dnd5e.spells24.Item.phbsplWitchBolt0
-        - Compendium.dnd5e.spells24.Item.phbsplWrathfulSm
-        - Compendium.dnd5e.spells24.Item.phbsplAid0000000
-        - Compendium.dnd5e.spells24.Item.phbsplAlterSelf0
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalMess
-        - Compendium.dnd5e.spells24.Item.phbsplArcaneLock
-        - Compendium.dnd5e.spells24.Item.phbsplArcaneVigo
-        - Compendium.dnd5e.spells24.Item.phbsplAugury0000
-        - Compendium.dnd5e.spells24.Item.phbsplBarkskin00
-        - Compendium.dnd5e.spells24.Item.phbsplBeastSense
-        - Compendium.dnd5e.spells24.Item.phbsplBlindnessD
-        - Compendium.dnd5e.spells24.Item.phbsplBlur000000
-        - Compendium.dnd5e.spells24.Item.phbsplCalmEmotio
-        - Compendium.dnd5e.spells24.Item.phbsplCloudofDag
-        - Compendium.dnd5e.spells24.Item.phbsplContinualF
-        - Compendium.dnd5e.spells24.Item.phbsplCordonofAr
-        - Compendium.dnd5e.spells24.Item.phbsplCrownofMad
-        - Compendium.dnd5e.spells24.Item.phbsplDarkness00
-        - Compendium.dnd5e.spells24.Item.phbsplDarkvision
-        - Compendium.dnd5e.spells24.Item.phbsplDetectThou
-        - Compendium.dnd5e.spells24.Item.phbsplDragonsBre
-        - Compendium.dnd5e.spells24.Item.phbsplEnhanceAbi
-        - Compendium.dnd5e.spells24.Item.phbsplEnlargeRed
-        - Compendium.dnd5e.spells24.Item.phbsplEnthrall00
-        - Compendium.dnd5e.spells24.Item.phbsplFindSteed0
-        - Compendium.dnd5e.spells24.Item.phbsplFindTraps0
-        - Compendium.dnd5e.spells24.Item.phbsplFlameBlade
-        - Compendium.dnd5e.spells24.Item.phbsplFlamingSph
-        - Compendium.dnd5e.spells24.Item.phbsplGentleRepo
-        - Compendium.dnd5e.spells24.Item.phbsplGustofWind
-        - Compendium.dnd5e.spells24.Item.phbsplHeatMetal0
-        - Compendium.dnd5e.spells24.Item.phbsplHoldPerson
-        - Compendium.dnd5e.spells24.Item.phbsplInvisibili
-        - Compendium.dnd5e.spells24.Item.phbsplKnock00000
-        - Compendium.dnd5e.spells24.Item.phbsplLesserRest
-        - Compendium.dnd5e.spells24.Item.phbsplLevitate00
-        - Compendium.dnd5e.spells24.Item.phbsplLocateAnim
-        - Compendium.dnd5e.spells24.Item.phbsplLocateObje
-        - Compendium.dnd5e.spells24.Item.phbsplMagicMouth
-        - Compendium.dnd5e.spells24.Item.phbsplMagicWeapo
-        - Compendium.dnd5e.spells24.Item.phbsplMelfsAcidA
-        - Compendium.dnd5e.spells24.Item.phbsplMindSpike0
-        - Compendium.dnd5e.spells24.Item.phbsplMistyStep0
-        - Compendium.dnd5e.spells24.Item.phbsplMoonbeam00
-        - Compendium.dnd5e.spells24.Item.phbsplNystulsMag
-        - Compendium.dnd5e.spells24.Item.phbsplPasswithou
-        - Compendium.dnd5e.spells24.Item.phbsplPrayerofHe
-        - Compendium.dnd5e.spells24.Item.phbsplProtection
-        - Compendium.dnd5e.spells24.Item.phbsplRayofEnfee
-        - Compendium.dnd5e.spells24.Item.phbsplRopeTrick0
-        - Compendium.dnd5e.spells24.Item.phbsplScorchingR
-        - Compendium.dnd5e.spells24.Item.phbsplSeeInvisib
-        - Compendium.dnd5e.spells24.Item.phbsplShatter000
-        - Compendium.dnd5e.spells24.Item.phbsplShiningSmi
-        - Compendium.dnd5e.spells24.Item.phbsplSilence000
-        - Compendium.dnd5e.spells24.Item.phbsplSpiderClim
-        - Compendium.dnd5e.spells24.Item.phbsplSpikeGrowt
-        - Compendium.dnd5e.spells24.Item.phbsplSpiritualW
-        - Compendium.dnd5e.spells24.Item.phbsplSuggestion
-        - Compendium.dnd5e.spells24.Item.phbsplSummonBeas
-        - Compendium.dnd5e.spells24.Item.phbsplWardingBon
-        - Compendium.dnd5e.spells24.Item.phbsplWeb0000000
-        - Compendium.dnd5e.spells24.Item.phbsplZoneofTrut
-        - Compendium.dnd5e.spells24.Item.phbsplAnimateDea
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofVita
-        - Compendium.dnd5e.spells24.Item.phbsplBeaconofHo
-        - Compendium.dnd5e.spells24.Item.phbsplBestowCurs
-        - Compendium.dnd5e.spells24.Item.phbsplBlindingSm
-        - Compendium.dnd5e.spells24.Item.phbsplBlink00000
-        - Compendium.dnd5e.spells24.Item.phbsplCallLightn
-        - Compendium.dnd5e.spells24.Item.phbsplClairvoyan
-        - Compendium.dnd5e.spells24.Item.phbsplConjureAni
-        - Compendium.dnd5e.spells24.Item.phbsplConjureBar
-        - Compendium.dnd5e.spells24.Item.phbsplCounterspe
-        - Compendium.dnd5e.spells24.Item.phbsplCreateFood
-        - Compendium.dnd5e.spells24.Item.phbsplCrusadersM
-        - Compendium.dnd5e.spells24.Item.phbsplDaylight00
-        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
-        - Compendium.dnd5e.spells24.Item.phbsplElementalW
-        - Compendium.dnd5e.spells24.Item.phbsplFear000000
-        - Compendium.dnd5e.spells24.Item.phbsplFeignDeath
-        - Compendium.dnd5e.spells24.Item.phbsplFireball00
-        - Compendium.dnd5e.spells24.Item.phbsplFly0000000
-        - Compendium.dnd5e.spells24.Item.phbsplGaseousFor
-        - Compendium.dnd5e.spells24.Item.phbsplGlyphofWar
-        - Compendium.dnd5e.spells24.Item.phbsplHaste00000
-        - Compendium.dnd5e.spells24.Item.phbsplHungerofHa
-        - Compendium.dnd5e.spells24.Item.phbsplHypnoticPa
-        - Compendium.dnd5e.spells24.Item.phbsplLeomundsTi
-        - Compendium.dnd5e.spells24.Item.phbsplLightningA
-        - Compendium.dnd5e.spells24.Item.phbsplLightningB
-        - Compendium.dnd5e.spells24.Item.phbsplMagicCircl
-        - Compendium.dnd5e.spells24.Item.phbsplMajorImage
-        - Compendium.dnd5e.spells24.Item.phbsplMassHealin
-        - Compendium.dnd5e.spells24.Item.phbsplMeldintoSt
-        - Compendium.dnd5e.spells24.Item.phbsplMirrorImag
-        - Compendium.dnd5e.spells24.Item.phbsplNondetecti
-        - Compendium.dnd5e.spells24.Item.phbsplPhantomSte
-        - Compendium.dnd5e.spells24.Item.phbsplPlantGrowt
-        - Compendium.dnd5e.spells24.Item.phbsplRemoveCurs
-        - Compendium.dnd5e.spells24.Item.phbsplRevivify00
-        - Compendium.dnd5e.spells24.Item.phbsplSending000
-        - Compendium.dnd5e.spells24.Item.phbsplSleetStorm
-        - Compendium.dnd5e.spells24.Item.phbsplSlow000000
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithD
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithP
-        - Compendium.dnd5e.spells24.Item.phbsplSpiritGuar
-        - Compendium.dnd5e.spells24.Item.phbsplStinkingCl
-        - Compendium.dnd5e.spells24.Item.phbsplSummonFey0
-        - Compendium.dnd5e.spells24.Item.phbsplSummonUnde
-        - Compendium.dnd5e.spells24.Item.phbsplTongues000
-        - Compendium.dnd5e.spells24.Item.phbsplVampiricTo
-        - Compendium.dnd5e.spells24.Item.phbsplWaterBreat
-        - Compendium.dnd5e.spells24.Item.phbsplWaterWalk0
-        - Compendium.dnd5e.spells24.Item.phbsplWindWall00
-        - Compendium.dnd5e.spells24.Item.phbsplArcaneEye0
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofLife
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofPuri
-        - Compendium.dnd5e.spells24.Item.phbsplBanishment
-        - Compendium.dnd5e.spells24.Item.phbsplBlight0000
-        - Compendium.dnd5e.spells24.Item.phbsplCharmMonst
-        - Compendium.dnd5e.spells24.Item.phbsplCompulsion
-        - Compendium.dnd5e.spells24.Item.phbsplConfusion0
-        - Compendium.dnd5e.spells24.Item.phbsplConjureMin
-        - Compendium.dnd5e.spells24.Item.phbsplConjureWoo
-        - Compendium.dnd5e.spells24.Item.phbsplControlWat
-        - Compendium.dnd5e.spells24.Item.phbsplDeathWard0
-        - Compendium.dnd5e.spells24.Item.phbsplDimensionD
-        - Compendium.dnd5e.spells24.Item.phbsplDivination
-        - Compendium.dnd5e.spells24.Item.phbsplDominateBe
-        - Compendium.dnd5e.spells24.Item.phbsplEvardsBlac
-        - Compendium.dnd5e.spells24.Item.phbsplFabricate0
-        - Compendium.dnd5e.spells24.Item.phbsplFireShield
-        - Compendium.dnd5e.spells24.Item.phbsplFountofMoo
-        - Compendium.dnd5e.spells24.Item.phbsplFreedomofM
-        - Compendium.dnd5e.spells24.Item.phbsplGiantInsec
-        - Compendium.dnd5e.spells24.Item.phbsplGraspingVi
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterInv
-        - Compendium.dnd5e.spells24.Item.phbsplGuardianof
-        - Compendium.dnd5e.spells24.Item.phbsplHallucinat
-        - Compendium.dnd5e.spells24.Item.phbsplIceStorm00
-        - Compendium.dnd5e.spells24.Item.phbsplLeomundsSe
-        - Compendium.dnd5e.spells24.Item.phbsplLocateCrea
-        - Compendium.dnd5e.spells24.Item.phbsplPhantasmal
-        - Compendium.dnd5e.spells24.Item.phbsplPolymorph0
-        - Compendium.dnd5e.spells24.Item.phbsplStaggering
-        - Compendium.dnd5e.spells24.Item.phbsplStoneShape
-        - Compendium.dnd5e.spells24.Item.phbsplStoneskin0
-        - Compendium.dnd5e.spells24.Item.phbsplSummonAber
-        - Compendium.dnd5e.spells24.Item.phbsplSummonCons
-        - Compendium.dnd5e.spells24.Item.phbsplSummonElem
-        - Compendium.dnd5e.spells24.Item.phbsplVitriolicS
-        - Compendium.dnd5e.spells24.Item.phbsplWallofFire
-        - Compendium.dnd5e.spells24.Item.phbsplAnimateObj
-        - Compendium.dnd5e.spells24.Item.phbsplAntilifeSh
-        - Compendium.dnd5e.spells24.Item.phbsplAwaken0000
-        - Compendium.dnd5e.spells24.Item.phbsplBanishingS
-        - Compendium.dnd5e.spells24.Item.phbsplBigbysHand
-        - Compendium.dnd5e.spells24.Item.phbsplCircleofPo
-        - Compendium.dnd5e.spells24.Item.phbsplCloudkill0
-        - Compendium.dnd5e.spells24.Item.phbsplCommune000
-        - Compendium.dnd5e.spells24.Item.phbsplCommunewit
-        - Compendium.dnd5e.spells24.Item.phbsplConeofCold
-        - Compendium.dnd5e.spells24.Item.phbsplConjureEle
-        - Compendium.dnd5e.spells24.Item.phbsplConjureVol
-        - Compendium.dnd5e.spells24.Item.phbsplContactOth
-        - Compendium.dnd5e.spells24.Item.phbsplContagion0
-        - Compendium.dnd5e.spells24.Item.phbsplCreation00
-        - Compendium.dnd5e.spells24.Item.phbsplDestructiv
-        - Compendium.dnd5e.spells24.Item.phbsplDispelEvil
-        - Compendium.dnd5e.spells24.Item.phbsplDominatePe
-        - Compendium.dnd5e.spells24.Item.phbsplDream00000
-        - Compendium.dnd5e.spells24.Item.phbsplFlameStrik
-        - Compendium.dnd5e.spells24.Item.phbsplGeas000000
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterRes
-        - Compendium.dnd5e.spells24.Item.phbsplHallow0000
-        - Compendium.dnd5e.spells24.Item.phbsplHoldMonste
-        - Compendium.dnd5e.spells24.Item.phbsplInsectPlag
-        - Compendium.dnd5e.spells24.Item.phbsplJallarzisS
-        - Compendium.dnd5e.spells24.Item.phbsplLegendLore
-        - Compendium.dnd5e.spells24.Item.phbsplMassCureWo
-        - Compendium.dnd5e.spells24.Item.phbsplMislead000
-        - Compendium.dnd5e.spells24.Item.phbsplModifyMemo
-        - Compendium.dnd5e.spells24.Item.phbsplPasswall00
-        - Compendium.dnd5e.spells24.Item.phbsplPlanarBind
-        - Compendium.dnd5e.spells24.Item.phbsplRaiseDead0
-        - Compendium.dnd5e.spells24.Item.phbsplRarysTelep
-        - Compendium.dnd5e.spells24.Item.phbsplReincarnat
-        - Compendium.dnd5e.spells24.Item.phbsplScrying000
-        - Compendium.dnd5e.spells24.Item.phbsplSeeming000
-        - Compendium.dnd5e.spells24.Item.phbsplSteelWindS
-        - Compendium.dnd5e.spells24.Item.phbsplSummonCele
-        - Compendium.dnd5e.spells24.Item.phbsplSummonDrag
-        - Compendium.dnd5e.spells24.Item.phbsplSwiftQuive
-        - Compendium.dnd5e.spells24.Item.phbsplSynapticSt
-        - Compendium.dnd5e.spells24.Item.phbsplTelekinesi
-        - Compendium.dnd5e.spells24.Item.phbsplTeleportat
-        - Compendium.dnd5e.spells24.Item.phbsplTreeStride
-        - Compendium.dnd5e.spells24.Item.phbsplWallofForc
-        - Compendium.dnd5e.spells24.Item.phbsplWallofSton
-        - Compendium.dnd5e.spells24.Item.phbsplYolandesRe
-        - Compendium.dnd5e.spells24.Item.phbsplBladeBarri
-        - Compendium.dnd5e.spells24.Item.phbsplChainLight
-        - Compendium.dnd5e.spells24.Item.phbsplCircleofDe
-        - Compendium.dnd5e.spells24.Item.phbsplConjureFey
-        - Compendium.dnd5e.spells24.Item.phbsplContingenc
-        - Compendium.dnd5e.spells24.Item.phbsplCreateUnde
-        - Compendium.dnd5e.spells24.Item.phbsplDisintegra
-        - Compendium.dnd5e.spells24.Item.phbsplDrawmijsIn
-        - Compendium.dnd5e.spells24.Item.phbsplEyebite000
-        - Compendium.dnd5e.spells24.Item.phbsplFindthePat
-        - Compendium.dnd5e.spells24.Item.phbsplFleshtoSto
-        - Compendium.dnd5e.spells24.Item.phbsplForbiddanc
-        - Compendium.dnd5e.spells24.Item.phbsplGlobeofInv
-        - Compendium.dnd5e.spells24.Item.phbsplGuardsandW
-        - Compendium.dnd5e.spells24.Item.phbsplHarm000000
-        - Compendium.dnd5e.spells24.Item.phbsplHeal000000
-        - Compendium.dnd5e.spells24.Item.phbsplHeroesFeas
-        - Compendium.dnd5e.spells24.Item.phbsplMagicJar00
-        - Compendium.dnd5e.spells24.Item.phbsplMassSugges
-        - Compendium.dnd5e.spells24.Item.phbsplMoveEarth0
-        - Compendium.dnd5e.spells24.Item.phbsplOtilukesFr
-        - Compendium.dnd5e.spells24.Item.phbsplOtilukesRe
-        - Compendium.dnd5e.spells24.Item.phbsplOttosIrres
-        - Compendium.dnd5e.spells24.Item.phbsplPlanarAlly
-        - Compendium.dnd5e.spells24.Item.phbsplProgrammed
-        - Compendium.dnd5e.spells24.Item.phbsplSummonFien
-        - Compendium.dnd5e.spells24.Item.phbsplSunbeam000
-        - Compendium.dnd5e.spells24.Item.phbsplTashasBubb
-        - Compendium.dnd5e.spells24.Item.phbsplTransportv
-        - Compendium.dnd5e.spells24.Item.phbsplTrueSeeing
-        - Compendium.dnd5e.spells24.Item.phbsplWallofIce0
-        - Compendium.dnd5e.spells24.Item.phbsplWallofThor
-        - Compendium.dnd5e.spells24.Item.phbsplWindWalk00
-        - Compendium.dnd5e.spells24.Item.phbsplWordofReca
-        - Compendium.dnd5e.spells24.Item.phbsplConjureCel
-        - Compendium.dnd5e.spells24.Item.phbsplDelayedBla
-        - Compendium.dnd5e.spells24.Item.phbsplDivineWord
-        - Compendium.dnd5e.spells24.Item.phbsplEtherealne
-        - Compendium.dnd5e.spells24.Item.phbsplFingerofDe
-        - Compendium.dnd5e.spells24.Item.phbsplFireStorm0
-        - Compendium.dnd5e.spells24.Item.phbsplForcecage0
-        - Compendium.dnd5e.spells24.Item.phbsplMirageArca
-        - Compendium.dnd5e.spells24.Item.phbsplMordenkain
-        - Compendium.dnd5e.spells24.Item.phbsplPlaneShift
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordF
-        - Compendium.dnd5e.spells24.Item.phbsplPrismaticS
-        - Compendium.dnd5e.spells24.Item.phbsplProjectIma
-        - Compendium.dnd5e.spells24.Item.phbsplRegenerate
-        - Compendium.dnd5e.spells24.Item.phbsplResurrecti
-        - Compendium.dnd5e.spells24.Item.phbsplReverseGra
-        - Compendium.dnd5e.spells24.Item.phbsplSequester0
-        - Compendium.dnd5e.spells24.Item.phbsplSimulacrum
-        - Compendium.dnd5e.spells24.Item.phbsplSymbol0000
-        - Compendium.dnd5e.spells24.Item.phbsplTeleport00
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalShap
-        - Compendium.dnd5e.spells24.Item.phbsplAntimagicF
-        - Compendium.dnd5e.spells24.Item.phbsplAntipathyS
-        - Compendium.dnd5e.spells24.Item.phbsplBefuddleme
-        - Compendium.dnd5e.spells24.Item.phbsplClone00000
-        - Compendium.dnd5e.spells24.Item.phbsplControlWea
-        - Compendium.dnd5e.spells24.Item.phbsplDemiplane0
-        - Compendium.dnd5e.spells24.Item.phbsplDominateMo
-        - Compendium.dnd5e.spells24.Item.phbsplEarthquake
-        - Compendium.dnd5e.spells24.Item.phbsplGlibness00
-        - Compendium.dnd5e.spells24.Item.phbsplHolyAura00
-        - Compendium.dnd5e.spells24.Item.phbsplIncendiary
-        - Compendium.dnd5e.spells24.Item.phbsplMaze000000
-        - Compendium.dnd5e.spells24.Item.phbsplMindBlank0
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordS
-        - Compendium.dnd5e.spells24.Item.phbsplSunburst00
-        - Compendium.dnd5e.spells24.Item.phbsplTelepathy0
-        - Compendium.dnd5e.spells24.Item.phbsplTsunami000
-        - Compendium.dnd5e.spells24.Item.phbsplAstralProj
-        - Compendium.dnd5e.spells24.Item.phbsplForesight0
-        - Compendium.dnd5e.spells24.Item.phbsplGate000000
-        - Compendium.dnd5e.spells24.Item.phbsplImprisonme
-        - Compendium.dnd5e.spells24.Item.phbsplMassHeal00
-        - Compendium.dnd5e.spells24.Item.phbsplMeteorSwar
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordH
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordK
-        - Compendium.dnd5e.spells24.Item.phbsplPrismaticW
-        - Compendium.dnd5e.spells24.Item.phbsplShapechang
-        - Compendium.dnd5e.spells24.Item.phbsplStormofVen
-        - Compendium.dnd5e.spells24.Item.phbsplTimeStop00
-        - Compendium.dnd5e.spells24.Item.phbsplTruePolymo
-        - Compendium.dnd5e.spells24.Item.phbsplTrueResurr
-        - Compendium.dnd5e.spells24.Item.phbsplWeird00000
-        - Compendium.dnd5e.spells24.Item.phbsplWish000000
-        - Compendium.dnd5e.spells24.Item.phbsplAcidSplash
-        - Compendium.dnd5e.spells24.Item.phbsplBladeWard0
-        - Compendium.dnd5e.spells24.Item.phbsplChillTouch
-        - Compendium.dnd5e.spells24.Item.phbsplDancingLig
-        - Compendium.dnd5e.spells24.Item.phbsplDruidcraft
-        - Compendium.dnd5e.spells24.Item.phbsplEldritchBl
-        - Compendium.dnd5e.spells24.Item.phbsplElementali
-        - Compendium.dnd5e.spells24.Item.phbsplFireBolt00
-        - Compendium.dnd5e.spells24.Item.phbsplFriends000
-        - Compendium.dnd5e.spells24.Item.phbsplGuidance00
-        - Compendium.dnd5e.spells24.Item.phbsplLight00000
-        - Compendium.dnd5e.spells24.Item.phbsplMageHand00
-        - Compendium.dnd5e.spells24.Item.phbsplMending000
-        - Compendium.dnd5e.spells24.Item.phbsplMessage000
-        - Compendium.dnd5e.spells24.Item.phbsplMindSliver
-        - Compendium.dnd5e.spells24.Item.phbsplMinorIllus
-        - Compendium.dnd5e.spells24.Item.phbsplPoisonSpra
-        - Compendium.dnd5e.spells24.Item.phbsplPrestidigi
-        - Compendium.dnd5e.spells24.Item.phbsplProduceFla
-        - Compendium.dnd5e.spells24.Item.phbsplRayofFrost
-        - Compendium.dnd5e.spells24.Item.phbsplResistance
-        - Compendium.dnd5e.spells24.Item.phbsplSacredFlam
-        - Compendium.dnd5e.spells24.Item.phbsplShillelagh
-        - Compendium.dnd5e.spells24.Item.phbsplShockingGr
-        - Compendium.dnd5e.spells24.Item.phbsplSorcerousB
-        - Compendium.dnd5e.spells24.Item.phbsplSparetheDy
-        - Compendium.dnd5e.spells24.Item.phbsplStarryWisp
-        - Compendium.dnd5e.spells24.Item.phbsplThaumaturg
-        - Compendium.dnd5e.spells24.Item.phbsplThornWhip0
-        - Compendium.dnd5e.spells24.Item.phbsplThundercla
-        - Compendium.dnd5e.spells24.Item.phbsplTolltheDea
-        - Compendium.dnd5e.spells24.Item.phbsplTrueStrike
-        - Compendium.dnd5e.spells24.Item.phbsplViciousMoc
-        - Compendium.dnd5e.spells24.Item.phbsplWordofRadi
-        - Compendium.dnd5e.spells24.Item.phbArcaneGate000
-        - Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr
-        - Compendium.dnd5e.spells24.Item.phbFaithfulHound
-        - Compendium.dnd5e.spells24.Item.phbMagnificentMa
-        - Compendium.dnd5e.spells24.Item.phbPhantasmalFor
-        - Compendium.dnd5e.spells24.Item.phbPrivateSanctu
-        - Compendium.dnd5e.spells24.Item.phbProtectionFro
-        - Compendium.dnd5e.spells24.Item.phbSanctuary0000
-        - Compendium.dnd5e.spells24.Item.phbswdMordenkain
+        - Compendium.bb1e.spells24.Item.phbsplAlarm00000
+        - Compendium.bb1e.spells24.Item.phbsplAnimalFrie
+        - Compendium.bb1e.spells24.Item.phbsplArmorofAga
+        - Compendium.bb1e.spells24.Item.phbsplArmsofHada
+        - Compendium.bb1e.spells24.Item.phbsplBane000000
+        - Compendium.bb1e.spells24.Item.phbsplBless00000
+        - Compendium.bb1e.spells24.Item.phbsplBurningHan
+        - Compendium.bb1e.spells24.Item.phbsplCharmPerso
+        - Compendium.bb1e.spells24.Item.phbsplChromaticO
+        - Compendium.bb1e.spells24.Item.phbsplColorSpray
+        - Compendium.bb1e.spells24.Item.phbsplCommand000
+        - Compendium.bb1e.spells24.Item.phbsplCompelledD
+        - Compendium.bb1e.spells24.Item.phbsplComprehend
+        - Compendium.bb1e.spells24.Item.phbsplCreateorDe
+        - Compendium.bb1e.spells24.Item.phbsplCureWounds
+        - Compendium.bb1e.spells24.Item.phbsplDetectEvil
+        - Compendium.bb1e.spells24.Item.phbsplDetectMagi
+        - Compendium.bb1e.spells24.Item.phbsplDetectPois
+        - Compendium.bb1e.spells24.Item.phbsplDisguiseSe
+        - Compendium.bb1e.spells24.Item.phbsplDissonantW
+        - Compendium.bb1e.spells24.Item.phbsplDivineFavo
+        - Compendium.bb1e.spells24.Item.phbsplDivineSmit
+        - Compendium.bb1e.spells24.Item.phbsplEnsnaringS
+        - Compendium.bb1e.spells24.Item.phbsplEntangle00
+        - Compendium.bb1e.spells24.Item.phbsplExpeditiou
+        - Compendium.bb1e.spells24.Item.phbsplFaerieFire
+        - Compendium.bb1e.spells24.Item.phbsplFalseLife0
+        - Compendium.bb1e.spells24.Item.phbsplFeatherFal
+        - Compendium.bb1e.spells24.Item.phbsplFindFamili
+        - Compendium.bb1e.spells24.Item.phbsplFogCloud00
+        - Compendium.bb1e.spells24.Item.phbsplGoodberry0
+        - Compendium.bb1e.spells24.Item.phbsplGrease0000
+        - Compendium.bb1e.spells24.Item.phbsplGuidingBol
+        - Compendium.bb1e.spells24.Item.phbsplHailofThor
+        - Compendium.bb1e.spells24.Item.phbsplHealingWor
+        - Compendium.bb1e.spells24.Item.phbsplHellishReb
+        - Compendium.bb1e.spells24.Item.phbsplHeroism000
+        - Compendium.bb1e.spells24.Item.phbsplHex0000000
+        - Compendium.bb1e.spells24.Item.phbsplHuntersMar
+        - Compendium.bb1e.spells24.Item.phbsplIceKnife00
+        - Compendium.bb1e.spells24.Item.phbsplIdentify00
+        - Compendium.bb1e.spells24.Item.phbsplIllusorySc
+        - Compendium.bb1e.spells24.Item.phbsplInflictWou
+        - Compendium.bb1e.spells24.Item.phbsplJump000000
+        - Compendium.bb1e.spells24.Item.phbsplLongstride
+        - Compendium.bb1e.spells24.Item.phbsplMageArmor0
+        - Compendium.bb1e.spells24.Item.phbsplMagicMissi
+        - Compendium.bb1e.spells24.Item.phbsplPurifyFood
+        - Compendium.bb1e.spells24.Item.phbsplRayofSickn
+        - Compendium.bb1e.spells24.Item.phbsplSearingSmi
+        - Compendium.bb1e.spells24.Item.phbsplShield0000
+        - Compendium.bb1e.spells24.Item.phbsplShieldofFa
+        - Compendium.bb1e.spells24.Item.phbsplSilentImag
+        - Compendium.bb1e.spells24.Item.phbsplSleep00000
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithA
+        - Compendium.bb1e.spells24.Item.phbsplTashasHide
+        - Compendium.bb1e.spells24.Item.phbsplTensersFlo
+        - Compendium.bb1e.spells24.Item.phbsplThunderous
+        - Compendium.bb1e.spells24.Item.phbsplThunderwav
+        - Compendium.bb1e.spells24.Item.phbsplUnseenServ
+        - Compendium.bb1e.spells24.Item.phbsplWitchBolt0
+        - Compendium.bb1e.spells24.Item.phbsplWrathfulSm
+        - Compendium.bb1e.spells24.Item.phbsplAid0000000
+        - Compendium.bb1e.spells24.Item.phbsplAlterSelf0
+        - Compendium.bb1e.spells24.Item.phbsplAnimalMess
+        - Compendium.bb1e.spells24.Item.phbsplArcaneLock
+        - Compendium.bb1e.spells24.Item.phbsplArcaneVigo
+        - Compendium.bb1e.spells24.Item.phbsplAugury0000
+        - Compendium.bb1e.spells24.Item.phbsplBarkskin00
+        - Compendium.bb1e.spells24.Item.phbsplBeastSense
+        - Compendium.bb1e.spells24.Item.phbsplBlindnessD
+        - Compendium.bb1e.spells24.Item.phbsplBlur000000
+        - Compendium.bb1e.spells24.Item.phbsplCalmEmotio
+        - Compendium.bb1e.spells24.Item.phbsplCloudofDag
+        - Compendium.bb1e.spells24.Item.phbsplContinualF
+        - Compendium.bb1e.spells24.Item.phbsplCordonofAr
+        - Compendium.bb1e.spells24.Item.phbsplCrownofMad
+        - Compendium.bb1e.spells24.Item.phbsplDarkness00
+        - Compendium.bb1e.spells24.Item.phbsplDarkvision
+        - Compendium.bb1e.spells24.Item.phbsplDetectThou
+        - Compendium.bb1e.spells24.Item.phbsplDragonsBre
+        - Compendium.bb1e.spells24.Item.phbsplEnhanceAbi
+        - Compendium.bb1e.spells24.Item.phbsplEnlargeRed
+        - Compendium.bb1e.spells24.Item.phbsplEnthrall00
+        - Compendium.bb1e.spells24.Item.phbsplFindSteed0
+        - Compendium.bb1e.spells24.Item.phbsplFindTraps0
+        - Compendium.bb1e.spells24.Item.phbsplFlameBlade
+        - Compendium.bb1e.spells24.Item.phbsplFlamingSph
+        - Compendium.bb1e.spells24.Item.phbsplGentleRepo
+        - Compendium.bb1e.spells24.Item.phbsplGustofWind
+        - Compendium.bb1e.spells24.Item.phbsplHeatMetal0
+        - Compendium.bb1e.spells24.Item.phbsplHoldPerson
+        - Compendium.bb1e.spells24.Item.phbsplInvisibili
+        - Compendium.bb1e.spells24.Item.phbsplKnock00000
+        - Compendium.bb1e.spells24.Item.phbsplLesserRest
+        - Compendium.bb1e.spells24.Item.phbsplLevitate00
+        - Compendium.bb1e.spells24.Item.phbsplLocateAnim
+        - Compendium.bb1e.spells24.Item.phbsplLocateObje
+        - Compendium.bb1e.spells24.Item.phbsplMagicMouth
+        - Compendium.bb1e.spells24.Item.phbsplMagicWeapo
+        - Compendium.bb1e.spells24.Item.phbsplMelfsAcidA
+        - Compendium.bb1e.spells24.Item.phbsplMindSpike0
+        - Compendium.bb1e.spells24.Item.phbsplMistyStep0
+        - Compendium.bb1e.spells24.Item.phbsplMoonbeam00
+        - Compendium.bb1e.spells24.Item.phbsplNystulsMag
+        - Compendium.bb1e.spells24.Item.phbsplPasswithou
+        - Compendium.bb1e.spells24.Item.phbsplPrayerofHe
+        - Compendium.bb1e.spells24.Item.phbsplProtection
+        - Compendium.bb1e.spells24.Item.phbsplRayofEnfee
+        - Compendium.bb1e.spells24.Item.phbsplRopeTrick0
+        - Compendium.bb1e.spells24.Item.phbsplScorchingR
+        - Compendium.bb1e.spells24.Item.phbsplSeeInvisib
+        - Compendium.bb1e.spells24.Item.phbsplShatter000
+        - Compendium.bb1e.spells24.Item.phbsplShiningSmi
+        - Compendium.bb1e.spells24.Item.phbsplSilence000
+        - Compendium.bb1e.spells24.Item.phbsplSpiderClim
+        - Compendium.bb1e.spells24.Item.phbsplSpikeGrowt
+        - Compendium.bb1e.spells24.Item.phbsplSpiritualW
+        - Compendium.bb1e.spells24.Item.phbsplSuggestion
+        - Compendium.bb1e.spells24.Item.phbsplSummonBeas
+        - Compendium.bb1e.spells24.Item.phbsplWardingBon
+        - Compendium.bb1e.spells24.Item.phbsplWeb0000000
+        - Compendium.bb1e.spells24.Item.phbsplZoneofTrut
+        - Compendium.bb1e.spells24.Item.phbsplAnimateDea
+        - Compendium.bb1e.spells24.Item.phbsplAuraofVita
+        - Compendium.bb1e.spells24.Item.phbsplBeaconofHo
+        - Compendium.bb1e.spells24.Item.phbsplBestowCurs
+        - Compendium.bb1e.spells24.Item.phbsplBlindingSm
+        - Compendium.bb1e.spells24.Item.phbsplBlink00000
+        - Compendium.bb1e.spells24.Item.phbsplCallLightn
+        - Compendium.bb1e.spells24.Item.phbsplClairvoyan
+        - Compendium.bb1e.spells24.Item.phbsplConjureAni
+        - Compendium.bb1e.spells24.Item.phbsplConjureBar
+        - Compendium.bb1e.spells24.Item.phbsplCounterspe
+        - Compendium.bb1e.spells24.Item.phbsplCreateFood
+        - Compendium.bb1e.spells24.Item.phbsplCrusadersM
+        - Compendium.bb1e.spells24.Item.phbsplDaylight00
+        - Compendium.bb1e.spells24.Item.phbsplDispelMagi
+        - Compendium.bb1e.spells24.Item.phbsplElementalW
+        - Compendium.bb1e.spells24.Item.phbsplFear000000
+        - Compendium.bb1e.spells24.Item.phbsplFeignDeath
+        - Compendium.bb1e.spells24.Item.phbsplFireball00
+        - Compendium.bb1e.spells24.Item.phbsplFly0000000
+        - Compendium.bb1e.spells24.Item.phbsplGaseousFor
+        - Compendium.bb1e.spells24.Item.phbsplGlyphofWar
+        - Compendium.bb1e.spells24.Item.phbsplHaste00000
+        - Compendium.bb1e.spells24.Item.phbsplHungerofHa
+        - Compendium.bb1e.spells24.Item.phbsplHypnoticPa
+        - Compendium.bb1e.spells24.Item.phbsplLeomundsTi
+        - Compendium.bb1e.spells24.Item.phbsplLightningA
+        - Compendium.bb1e.spells24.Item.phbsplLightningB
+        - Compendium.bb1e.spells24.Item.phbsplMagicCircl
+        - Compendium.bb1e.spells24.Item.phbsplMajorImage
+        - Compendium.bb1e.spells24.Item.phbsplMassHealin
+        - Compendium.bb1e.spells24.Item.phbsplMeldintoSt
+        - Compendium.bb1e.spells24.Item.phbsplMirrorImag
+        - Compendium.bb1e.spells24.Item.phbsplNondetecti
+        - Compendium.bb1e.spells24.Item.phbsplPhantomSte
+        - Compendium.bb1e.spells24.Item.phbsplPlantGrowt
+        - Compendium.bb1e.spells24.Item.phbsplRemoveCurs
+        - Compendium.bb1e.spells24.Item.phbsplRevivify00
+        - Compendium.bb1e.spells24.Item.phbsplSending000
+        - Compendium.bb1e.spells24.Item.phbsplSleetStorm
+        - Compendium.bb1e.spells24.Item.phbsplSlow000000
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithD
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithP
+        - Compendium.bb1e.spells24.Item.phbsplSpiritGuar
+        - Compendium.bb1e.spells24.Item.phbsplStinkingCl
+        - Compendium.bb1e.spells24.Item.phbsplSummonFey0
+        - Compendium.bb1e.spells24.Item.phbsplSummonUnde
+        - Compendium.bb1e.spells24.Item.phbsplTongues000
+        - Compendium.bb1e.spells24.Item.phbsplVampiricTo
+        - Compendium.bb1e.spells24.Item.phbsplWaterBreat
+        - Compendium.bb1e.spells24.Item.phbsplWaterWalk0
+        - Compendium.bb1e.spells24.Item.phbsplWindWall00
+        - Compendium.bb1e.spells24.Item.phbsplArcaneEye0
+        - Compendium.bb1e.spells24.Item.phbsplAuraofLife
+        - Compendium.bb1e.spells24.Item.phbsplAuraofPuri
+        - Compendium.bb1e.spells24.Item.phbsplBanishment
+        - Compendium.bb1e.spells24.Item.phbsplBlight0000
+        - Compendium.bb1e.spells24.Item.phbsplCharmMonst
+        - Compendium.bb1e.spells24.Item.phbsplCompulsion
+        - Compendium.bb1e.spells24.Item.phbsplConfusion0
+        - Compendium.bb1e.spells24.Item.phbsplConjureMin
+        - Compendium.bb1e.spells24.Item.phbsplConjureWoo
+        - Compendium.bb1e.spells24.Item.phbsplControlWat
+        - Compendium.bb1e.spells24.Item.phbsplDeathWard0
+        - Compendium.bb1e.spells24.Item.phbsplDimensionD
+        - Compendium.bb1e.spells24.Item.phbsplDivination
+        - Compendium.bb1e.spells24.Item.phbsplDominateBe
+        - Compendium.bb1e.spells24.Item.phbsplEvardsBlac
+        - Compendium.bb1e.spells24.Item.phbsplFabricate0
+        - Compendium.bb1e.spells24.Item.phbsplFireShield
+        - Compendium.bb1e.spells24.Item.phbsplFountofMoo
+        - Compendium.bb1e.spells24.Item.phbsplFreedomofM
+        - Compendium.bb1e.spells24.Item.phbsplGiantInsec
+        - Compendium.bb1e.spells24.Item.phbsplGraspingVi
+        - Compendium.bb1e.spells24.Item.phbsplGreaterInv
+        - Compendium.bb1e.spells24.Item.phbsplGuardianof
+        - Compendium.bb1e.spells24.Item.phbsplHallucinat
+        - Compendium.bb1e.spells24.Item.phbsplIceStorm00
+        - Compendium.bb1e.spells24.Item.phbsplLeomundsSe
+        - Compendium.bb1e.spells24.Item.phbsplLocateCrea
+        - Compendium.bb1e.spells24.Item.phbsplPhantasmal
+        - Compendium.bb1e.spells24.Item.phbsplPolymorph0
+        - Compendium.bb1e.spells24.Item.phbsplStaggering
+        - Compendium.bb1e.spells24.Item.phbsplStoneShape
+        - Compendium.bb1e.spells24.Item.phbsplStoneskin0
+        - Compendium.bb1e.spells24.Item.phbsplSummonAber
+        - Compendium.bb1e.spells24.Item.phbsplSummonCons
+        - Compendium.bb1e.spells24.Item.phbsplSummonElem
+        - Compendium.bb1e.spells24.Item.phbsplVitriolicS
+        - Compendium.bb1e.spells24.Item.phbsplWallofFire
+        - Compendium.bb1e.spells24.Item.phbsplAnimateObj
+        - Compendium.bb1e.spells24.Item.phbsplAntilifeSh
+        - Compendium.bb1e.spells24.Item.phbsplAwaken0000
+        - Compendium.bb1e.spells24.Item.phbsplBanishingS
+        - Compendium.bb1e.spells24.Item.phbsplBigbysHand
+        - Compendium.bb1e.spells24.Item.phbsplCircleofPo
+        - Compendium.bb1e.spells24.Item.phbsplCloudkill0
+        - Compendium.bb1e.spells24.Item.phbsplCommune000
+        - Compendium.bb1e.spells24.Item.phbsplCommunewit
+        - Compendium.bb1e.spells24.Item.phbsplConeofCold
+        - Compendium.bb1e.spells24.Item.phbsplConjureEle
+        - Compendium.bb1e.spells24.Item.phbsplConjureVol
+        - Compendium.bb1e.spells24.Item.phbsplContactOth
+        - Compendium.bb1e.spells24.Item.phbsplContagion0
+        - Compendium.bb1e.spells24.Item.phbsplCreation00
+        - Compendium.bb1e.spells24.Item.phbsplDestructiv
+        - Compendium.bb1e.spells24.Item.phbsplDispelEvil
+        - Compendium.bb1e.spells24.Item.phbsplDominatePe
+        - Compendium.bb1e.spells24.Item.phbsplDream00000
+        - Compendium.bb1e.spells24.Item.phbsplFlameStrik
+        - Compendium.bb1e.spells24.Item.phbsplGeas000000
+        - Compendium.bb1e.spells24.Item.phbsplGreaterRes
+        - Compendium.bb1e.spells24.Item.phbsplHallow0000
+        - Compendium.bb1e.spells24.Item.phbsplHoldMonste
+        - Compendium.bb1e.spells24.Item.phbsplInsectPlag
+        - Compendium.bb1e.spells24.Item.phbsplJallarzisS
+        - Compendium.bb1e.spells24.Item.phbsplLegendLore
+        - Compendium.bb1e.spells24.Item.phbsplMassCureWo
+        - Compendium.bb1e.spells24.Item.phbsplMislead000
+        - Compendium.bb1e.spells24.Item.phbsplModifyMemo
+        - Compendium.bb1e.spells24.Item.phbsplPasswall00
+        - Compendium.bb1e.spells24.Item.phbsplPlanarBind
+        - Compendium.bb1e.spells24.Item.phbsplRaiseDead0
+        - Compendium.bb1e.spells24.Item.phbsplRarysTelep
+        - Compendium.bb1e.spells24.Item.phbsplReincarnat
+        - Compendium.bb1e.spells24.Item.phbsplScrying000
+        - Compendium.bb1e.spells24.Item.phbsplSeeming000
+        - Compendium.bb1e.spells24.Item.phbsplSteelWindS
+        - Compendium.bb1e.spells24.Item.phbsplSummonCele
+        - Compendium.bb1e.spells24.Item.phbsplSummonDrag
+        - Compendium.bb1e.spells24.Item.phbsplSwiftQuive
+        - Compendium.bb1e.spells24.Item.phbsplSynapticSt
+        - Compendium.bb1e.spells24.Item.phbsplTelekinesi
+        - Compendium.bb1e.spells24.Item.phbsplTeleportat
+        - Compendium.bb1e.spells24.Item.phbsplTreeStride
+        - Compendium.bb1e.spells24.Item.phbsplWallofForc
+        - Compendium.bb1e.spells24.Item.phbsplWallofSton
+        - Compendium.bb1e.spells24.Item.phbsplYolandesRe
+        - Compendium.bb1e.spells24.Item.phbsplBladeBarri
+        - Compendium.bb1e.spells24.Item.phbsplChainLight
+        - Compendium.bb1e.spells24.Item.phbsplCircleofDe
+        - Compendium.bb1e.spells24.Item.phbsplConjureFey
+        - Compendium.bb1e.spells24.Item.phbsplContingenc
+        - Compendium.bb1e.spells24.Item.phbsplCreateUnde
+        - Compendium.bb1e.spells24.Item.phbsplDisintegra
+        - Compendium.bb1e.spells24.Item.phbsplDrawmijsIn
+        - Compendium.bb1e.spells24.Item.phbsplEyebite000
+        - Compendium.bb1e.spells24.Item.phbsplFindthePat
+        - Compendium.bb1e.spells24.Item.phbsplFleshtoSto
+        - Compendium.bb1e.spells24.Item.phbsplForbiddanc
+        - Compendium.bb1e.spells24.Item.phbsplGlobeofInv
+        - Compendium.bb1e.spells24.Item.phbsplGuardsandW
+        - Compendium.bb1e.spells24.Item.phbsplHarm000000
+        - Compendium.bb1e.spells24.Item.phbsplHeal000000
+        - Compendium.bb1e.spells24.Item.phbsplHeroesFeas
+        - Compendium.bb1e.spells24.Item.phbsplMagicJar00
+        - Compendium.bb1e.spells24.Item.phbsplMassSugges
+        - Compendium.bb1e.spells24.Item.phbsplMoveEarth0
+        - Compendium.bb1e.spells24.Item.phbsplOtilukesFr
+        - Compendium.bb1e.spells24.Item.phbsplOtilukesRe
+        - Compendium.bb1e.spells24.Item.phbsplOttosIrres
+        - Compendium.bb1e.spells24.Item.phbsplPlanarAlly
+        - Compendium.bb1e.spells24.Item.phbsplProgrammed
+        - Compendium.bb1e.spells24.Item.phbsplSummonFien
+        - Compendium.bb1e.spells24.Item.phbsplSunbeam000
+        - Compendium.bb1e.spells24.Item.phbsplTashasBubb
+        - Compendium.bb1e.spells24.Item.phbsplTransportv
+        - Compendium.bb1e.spells24.Item.phbsplTrueSeeing
+        - Compendium.bb1e.spells24.Item.phbsplWallofIce0
+        - Compendium.bb1e.spells24.Item.phbsplWallofThor
+        - Compendium.bb1e.spells24.Item.phbsplWindWalk00
+        - Compendium.bb1e.spells24.Item.phbsplWordofReca
+        - Compendium.bb1e.spells24.Item.phbsplConjureCel
+        - Compendium.bb1e.spells24.Item.phbsplDelayedBla
+        - Compendium.bb1e.spells24.Item.phbsplDivineWord
+        - Compendium.bb1e.spells24.Item.phbsplEtherealne
+        - Compendium.bb1e.spells24.Item.phbsplFingerofDe
+        - Compendium.bb1e.spells24.Item.phbsplFireStorm0
+        - Compendium.bb1e.spells24.Item.phbsplForcecage0
+        - Compendium.bb1e.spells24.Item.phbsplMirageArca
+        - Compendium.bb1e.spells24.Item.phbsplMordenkain
+        - Compendium.bb1e.spells24.Item.phbsplPlaneShift
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordF
+        - Compendium.bb1e.spells24.Item.phbsplPrismaticS
+        - Compendium.bb1e.spells24.Item.phbsplProjectIma
+        - Compendium.bb1e.spells24.Item.phbsplRegenerate
+        - Compendium.bb1e.spells24.Item.phbsplResurrecti
+        - Compendium.bb1e.spells24.Item.phbsplReverseGra
+        - Compendium.bb1e.spells24.Item.phbsplSequester0
+        - Compendium.bb1e.spells24.Item.phbsplSimulacrum
+        - Compendium.bb1e.spells24.Item.phbsplSymbol0000
+        - Compendium.bb1e.spells24.Item.phbsplTeleport00
+        - Compendium.bb1e.spells24.Item.phbsplAnimalShap
+        - Compendium.bb1e.spells24.Item.phbsplAntimagicF
+        - Compendium.bb1e.spells24.Item.phbsplAntipathyS
+        - Compendium.bb1e.spells24.Item.phbsplBefuddleme
+        - Compendium.bb1e.spells24.Item.phbsplClone00000
+        - Compendium.bb1e.spells24.Item.phbsplControlWea
+        - Compendium.bb1e.spells24.Item.phbsplDemiplane0
+        - Compendium.bb1e.spells24.Item.phbsplDominateMo
+        - Compendium.bb1e.spells24.Item.phbsplEarthquake
+        - Compendium.bb1e.spells24.Item.phbsplGlibness00
+        - Compendium.bb1e.spells24.Item.phbsplHolyAura00
+        - Compendium.bb1e.spells24.Item.phbsplIncendiary
+        - Compendium.bb1e.spells24.Item.phbsplMaze000000
+        - Compendium.bb1e.spells24.Item.phbsplMindBlank0
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordS
+        - Compendium.bb1e.spells24.Item.phbsplSunburst00
+        - Compendium.bb1e.spells24.Item.phbsplTelepathy0
+        - Compendium.bb1e.spells24.Item.phbsplTsunami000
+        - Compendium.bb1e.spells24.Item.phbsplAstralProj
+        - Compendium.bb1e.spells24.Item.phbsplForesight0
+        - Compendium.bb1e.spells24.Item.phbsplGate000000
+        - Compendium.bb1e.spells24.Item.phbsplImprisonme
+        - Compendium.bb1e.spells24.Item.phbsplMassHeal00
+        - Compendium.bb1e.spells24.Item.phbsplMeteorSwar
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordH
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordK
+        - Compendium.bb1e.spells24.Item.phbsplPrismaticW
+        - Compendium.bb1e.spells24.Item.phbsplShapechang
+        - Compendium.bb1e.spells24.Item.phbsplStormofVen
+        - Compendium.bb1e.spells24.Item.phbsplTimeStop00
+        - Compendium.bb1e.spells24.Item.phbsplTruePolymo
+        - Compendium.bb1e.spells24.Item.phbsplTrueResurr
+        - Compendium.bb1e.spells24.Item.phbsplWeird00000
+        - Compendium.bb1e.spells24.Item.phbsplWish000000
+        - Compendium.bb1e.spells24.Item.phbsplAcidSplash
+        - Compendium.bb1e.spells24.Item.phbsplBladeWard0
+        - Compendium.bb1e.spells24.Item.phbsplChillTouch
+        - Compendium.bb1e.spells24.Item.phbsplDancingLig
+        - Compendium.bb1e.spells24.Item.phbsplDruidcraft
+        - Compendium.bb1e.spells24.Item.phbsplEldritchBl
+        - Compendium.bb1e.spells24.Item.phbsplElementali
+        - Compendium.bb1e.spells24.Item.phbsplFireBolt00
+        - Compendium.bb1e.spells24.Item.phbsplFriends000
+        - Compendium.bb1e.spells24.Item.phbsplGuidance00
+        - Compendium.bb1e.spells24.Item.phbsplLight00000
+        - Compendium.bb1e.spells24.Item.phbsplMageHand00
+        - Compendium.bb1e.spells24.Item.phbsplMending000
+        - Compendium.bb1e.spells24.Item.phbsplMessage000
+        - Compendium.bb1e.spells24.Item.phbsplMindSliver
+        - Compendium.bb1e.spells24.Item.phbsplMinorIllus
+        - Compendium.bb1e.spells24.Item.phbsplPoisonSpra
+        - Compendium.bb1e.spells24.Item.phbsplPrestidigi
+        - Compendium.bb1e.spells24.Item.phbsplProduceFla
+        - Compendium.bb1e.spells24.Item.phbsplRayofFrost
+        - Compendium.bb1e.spells24.Item.phbsplResistance
+        - Compendium.bb1e.spells24.Item.phbsplSacredFlam
+        - Compendium.bb1e.spells24.Item.phbsplShillelagh
+        - Compendium.bb1e.spells24.Item.phbsplShockingGr
+        - Compendium.bb1e.spells24.Item.phbsplSorcerousB
+        - Compendium.bb1e.spells24.Item.phbsplSparetheDy
+        - Compendium.bb1e.spells24.Item.phbsplStarryWisp
+        - Compendium.bb1e.spells24.Item.phbsplThaumaturg
+        - Compendium.bb1e.spells24.Item.phbsplThornWhip0
+        - Compendium.bb1e.spells24.Item.phbsplThundercla
+        - Compendium.bb1e.spells24.Item.phbsplTolltheDea
+        - Compendium.bb1e.spells24.Item.phbsplTrueStrike
+        - Compendium.bb1e.spells24.Item.phbsplViciousMoc
+        - Compendium.bb1e.spells24.Item.phbsplWordofRadi
+        - Compendium.bb1e.spells24.Item.phbArcaneGate000
+        - Compendium.bb1e.spells24.Item.phbEvilAndGoodPr
+        - Compendium.bb1e.spells24.Item.phbFaithfulHound
+        - Compendium.bb1e.spells24.Item.phbMagnificentMa
+        - Compendium.bb1e.spells24.Item.phbPhantasmalFor
+        - Compendium.bb1e.spells24.Item.phbPrivateSanctu
+        - Compendium.bb1e.spells24.Item.phbProtectionFro
+        - Compendium.bb1e.spells24.Item.phbSanctuary0000
+        - Compendium.bb1e.spells24.Item.phbswdMordenkain
       unlinkedSpells: []
       identifier: ''
     title:
@@ -418,16 +418,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         order: 900300
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745623783364
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.dWVioXxEGjcPsI9Y'
@@ -445,7 +445,7 @@ pages:
       content: >-
         <p>Before you can cast a spell, you must have the spell prepared in your
         mind or have access to the spell from a magic item, such as a
-        @UUID[Compendium.dnd5e.equipment24.Item.phbagSpellScroll]{Spell Scroll}.
+        @UUID[Compendium.bb1e.equipment24.Item.phbagSpellScroll]{Spell Scroll}.
         Your features specify which spells you have access to, if any; whether
         you always have certain spells prepared; and whether you can change the
         list of spells you have prepared.</p><h2>Preparing Spells</h2><p>If you
@@ -455,21 +455,21 @@ pages:
         table.</p><table><caption>Spell Preparation by
         Class</caption><thead><tr><th><p>Class</p></th><th><p>Change When You
         …</p></th><th><p>Number of
-        Spells</p></th></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd5e.classes24.Item.phbbrdBard000000]{Bard}</p></td><td><p>Gain
+        Spells</p></th></tr></thead><tbody><tr><td><p>@UUID[Compendium.bb1e.classes24.Item.phbbrdBard000000]{Bard}</p></td><td><p>Gain
         a
-        level</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.classes24.Item.phbclcCleric0000]{Cleric}</p></td><td><p>Finish
+        level</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.bb1e.classes24.Item.phbclcCleric0000]{Cleric}</p></td><td><p>Finish
         a Long
-        Rest</p></td><td><p>Any</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.classes24.Item.phbdrdDruid00000]{Druid}</p></td><td><p>Finish
+        Rest</p></td><td><p>Any</p></td></tr><tr><td><p>@UUID[Compendium.bb1e.classes24.Item.phbdrdDruid00000]{Druid}</p></td><td><p>Finish
         a Long
-        Rest</p></td><td><p>Any</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.classes24.Item.phbpdnPaladin000]{Paladin}</p></td><td><p>Finish
+        Rest</p></td><td><p>Any</p></td></tr><tr><td><p>@UUID[Compendium.bb1e.classes24.Item.phbpdnPaladin000]{Paladin}</p></td><td><p>Finish
         a Long
-        Rest</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.classes24.Item.phbrgrRanger0000]{Ranger}</p></td><td><p>Finish
+        Rest</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.bb1e.classes24.Item.phbrgrRanger0000]{Ranger}</p></td><td><p>Finish
         a Long
-        Rest</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.classes24.Item.phbscrSorcerer00]{Sorcerer}</p></td><td><p>Gain
+        Rest</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.bb1e.classes24.Item.phbscrSorcerer00]{Sorcerer}</p></td><td><p>Gain
         a
-        level</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.classes24.Item.phbwlkWarlock000]{Warlock}</p></td><td><p>Gain
+        level</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.bb1e.classes24.Item.phbwlkWarlock000]{Warlock}</p></td><td><p>Gain
         a
-        level</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.dnd5e.classes24.Item.phbwzdWizard0000]{Wizard}</p></td><td><p>Finish
+        level</p></td><td><p>One</p></td></tr><tr><td><p>@UUID[Compendium.bb1e.classes24.Item.phbwzdWizard0000]{Wizard}</p></td><td><p>Finish
         a Long Rest</p></td><td><p>Any</p></td></tr></tbody></table><p>Most
         spellcasting monsters don’t change their lists of prepared spells, but
         the GM is free to alter them.</p><h2>Always-Prepared
@@ -484,17 +484,17 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: false
         order: 900100
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.1
       createdTime: null
       modifiedTime: 1745525525713
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.b2QVn25z2N1ykWpf'
@@ -523,16 +523,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         order: 900200
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.1
       createdTime: null
       modifiedTime: 1745525532651
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.iBFe4NyaCUinDoz3'
@@ -564,7 +564,7 @@ pages:
         larger for a higher-level spell. A level 1 spell fits into a slot of any
         size, but a level 2 spell fits only into a slot that’s at least level 2.
         So when a level 3 Wizard casts
-        @UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Magic Missile}, a
+        @UUID[Compendium.bb1e.spells24.Item.phbsplMagicMissi]{Magic Missile}, a
         level 1 spell, that Wizard spends one of four level 1 slots and has
         three remaining.</p><p>Finishing a Long Rest restores any expended spell
         slots.</p><h3>Casting without Slots</h3><p>There are several ways to
@@ -580,18 +580,18 @@ pages:
         without a spell slot. This casting is usually limited in another way,
         such as being able to cast the spell a limited number of times per
         day.</p><p><strong>Magic Items.</strong>
-        @UUID[Compendium.dnd5e.equipment24.Item.phbagSpellScroll]{Spell Scrolls}
+        @UUID[Compendium.bb1e.equipment24.Item.phbagSpellScroll]{Spell Scrolls}
         and some other magic items contain spells that can be cast without a
         spell slot. The description of such an item specifies how many times a
         spell can be cast from it.</p><h3>Using a Higher-Level Spell
         Slot</h3><p>When a spellcaster casts a spell using a slot that is of a
         higher level than the spell, the spell takes on the higher level for
         that casting. For instance, if a Wizard casts
-        @UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Magic Missile}
+        @UUID[Compendium.bb1e.spells24.Item.phbsplMagicMissi]{Magic Missile}
         using a level 2 slot, that Magic Missile is level 2. Effectively, the
         spell expands to fill the slot it is put into.</p><p>Some spells, such
         as Magic Missile and
-        @UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Cure Wounds},
+        @UUID[Compendium.bb1e.spells24.Item.phbsplCureWounds]{Cure Wounds},
         have more powerful effects when cast at a higher level, as detailed in a
         spell’s description.</p>
     video:
@@ -601,16 +601,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: 1726538395407
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.YSB1QtxZW2BI9f4Y'
@@ -652,12 +652,12 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: null
@@ -696,17 +696,17 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
         order: 900400
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.1
       createdTime: null
       modifiedTime: 1726538636011
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.yspaGdvukcwiodvl'
@@ -747,16 +747,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: 1725972487386
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.7moTWd8pOCzvlES1'
@@ -789,12 +789,12 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: null
@@ -835,13 +835,13 @@ pages:
         access them, but it can be the same hand used to perform Somatic
         components, if any.</p><p>If a spell doesn’t consume its materials and
         doesn’t specify a cost for them, a spellcaster can use a
-        @UUID[Compendium.dnd5e.equipment24.Item.phbagComponentPo]{Component
+        @UUID[Compendium.bb1e.equipment24.Item.phbagComponentPo]{Component
         Pouch} instead of providing the materials specified in the spell, or the
         spellcaster can substitute a Spellcasting Focus if the caster has a
         feature that allows that substitution. To use a Component Pouch, you
         must have a hand free to reach into it, and to use a Spellcasting Focus,
         you must hold it unless its description says otherwise (see
-        @UUID[Compendium.dnd5e.content24.JournalEntry.phbEquipment0000.JournalEntryPage.xIDcbjgXOndS8zRl]{Equipment}
+        @UUID[Compendium.bb1e.content24.JournalEntry.phbEquipment0000.JournalEntryPage.xIDcbjgXOndS8zRl]{Equipment}
         for descriptions).</p>
     video:
       controls: true
@@ -850,16 +850,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: 1745525702846
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.9gz1xBZF5YsMScrk'
@@ -894,16 +894,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: 1725972791238
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.refKbEYwscmjfGrH'
@@ -934,7 +934,7 @@ pages:
         targets a creature of your choice, you can choose yourself unless the
         creature must be Hostile or specifically a creature other than
         you.</p><p><em><strong>Areas of Effect.</strong></em> Some spells, such
-        as @UUID[Compendium.dnd5e.spells24.Item.phbsplThunderwav]{Thunderwave},
+        as @UUID[Compendium.bb1e.spells24.Item.phbsplThunderwav]{Thunderwave},
         cover an area called an area of effect, which is defined in the rules
         glossary. The area determines what the spell targets. The description of
         a spell specifies whether it has an area of effect, which is typically
@@ -969,7 +969,7 @@ pages:
         applies while their durations overlap. The most recent effect applies if
         the castings are equally potent and their durations overlap. For
         example, if two Clerics cast
-        @UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Bless} on the
+        @UUID[Compendium.bb1e.spells24.Item.phbsplBless00000]{Bless} on the
         same target, that target gains the spell’s benefit only once; the target
         doesn’t receive two bonus dice. But if the durations of the spells
         overlap, the effect continues until the duration of the second
@@ -985,16 +985,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.0.0
       createdTime: null
       modifiedTime: 1736028414672
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.ujhsaI8nVkjXwMHD'
@@ -1008,146 +1008,146 @@ pages:
       description:
         value: ''
       spells:
-        - Compendium.dnd5e.spells24.Item.phbsplBladeWard0
-        - Compendium.dnd5e.spells24.Item.phbsplDancingLig
-        - Compendium.dnd5e.spells24.Item.phbsplFriends000
-        - Compendium.dnd5e.spells24.Item.phbsplLight00000
-        - Compendium.dnd5e.spells24.Item.phbsplMageHand00
-        - Compendium.dnd5e.spells24.Item.phbsplMending000
-        - Compendium.dnd5e.spells24.Item.phbsplMessage000
-        - Compendium.dnd5e.spells24.Item.phbsplMinorIllus
-        - Compendium.dnd5e.spells24.Item.phbsplPrestidigi
-        - Compendium.dnd5e.spells24.Item.phbsplStarryWisp
-        - Compendium.dnd5e.spells24.Item.phbsplThundercla
-        - Compendium.dnd5e.spells24.Item.phbsplTrueStrike
-        - Compendium.dnd5e.spells24.Item.phbsplViciousMoc
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalFrie
-        - Compendium.dnd5e.spells24.Item.phbsplBane000000
-        - Compendium.dnd5e.spells24.Item.phbsplCharmPerso
-        - Compendium.dnd5e.spells24.Item.phbsplColorSpray
-        - Compendium.dnd5e.spells24.Item.phbsplCommand000
-        - Compendium.dnd5e.spells24.Item.phbsplComprehend
-        - Compendium.dnd5e.spells24.Item.phbsplCureWounds
-        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
-        - Compendium.dnd5e.spells24.Item.phbsplDisguiseSe
-        - Compendium.dnd5e.spells24.Item.phbsplDissonantW
-        - Compendium.dnd5e.spells24.Item.phbsplFaerieFire
-        - Compendium.dnd5e.spells24.Item.phbsplFeatherFal
-        - Compendium.dnd5e.spells24.Item.phbsplHealingWor
-        - Compendium.dnd5e.spells24.Item.phbsplHeroism000
-        - Compendium.dnd5e.spells24.Item.phbsplIdentify00
-        - Compendium.dnd5e.spells24.Item.phbsplIllusorySc
-        - Compendium.dnd5e.spells24.Item.phbsplLongstride
-        - Compendium.dnd5e.spells24.Item.phbsplSilentImag
-        - Compendium.dnd5e.spells24.Item.phbsplSleep00000
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithA
-        - Compendium.dnd5e.spells24.Item.phbsplThunderwav
-        - Compendium.dnd5e.spells24.Item.phbsplUnseenServ
-        - Compendium.dnd5e.spells24.Item.phbsplTashasHide
-        - Compendium.dnd5e.spells24.Item.phbsplAid0000000
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalMess
-        - Compendium.dnd5e.spells24.Item.phbsplBlindnessD
-        - Compendium.dnd5e.spells24.Item.phbsplCalmEmotio
-        - Compendium.dnd5e.spells24.Item.phbsplCloudofDag
-        - Compendium.dnd5e.spells24.Item.phbsplCrownofMad
-        - Compendium.dnd5e.spells24.Item.phbsplDetectThou
-        - Compendium.dnd5e.spells24.Item.phbsplEnhanceAbi
-        - Compendium.dnd5e.spells24.Item.phbsplEnlargeRed
-        - Compendium.dnd5e.spells24.Item.phbsplEnthrall00
-        - Compendium.dnd5e.spells24.Item.phbsplHeatMetal0
-        - Compendium.dnd5e.spells24.Item.phbsplHoldPerson
-        - Compendium.dnd5e.spells24.Item.phbsplInvisibili
-        - Compendium.dnd5e.spells24.Item.phbsplKnock00000
-        - Compendium.dnd5e.spells24.Item.phbsplLesserRest
-        - Compendium.dnd5e.spells24.Item.phbsplLocateAnim
-        - Compendium.dnd5e.spells24.Item.phbsplLocateObje
-        - Compendium.dnd5e.spells24.Item.phbsplMagicMouth
-        - Compendium.dnd5e.spells24.Item.phbsplMirrorImag
-        - Compendium.dnd5e.spells24.Item.phbPhantasmalFor
-        - Compendium.dnd5e.spells24.Item.phbsplSeeInvisib
-        - Compendium.dnd5e.spells24.Item.phbsplShatter000
-        - Compendium.dnd5e.spells24.Item.phbsplSilence000
-        - Compendium.dnd5e.spells24.Item.phbsplSuggestion
-        - Compendium.dnd5e.spells24.Item.phbsplZoneofTrut
-        - Compendium.dnd5e.spells24.Item.phbsplBestowCurs
-        - Compendium.dnd5e.spells24.Item.phbsplClairvoyan
-        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
-        - Compendium.dnd5e.spells24.Item.phbsplFear000000
-        - Compendium.dnd5e.spells24.Item.phbsplFeignDeath
-        - Compendium.dnd5e.spells24.Item.phbsplGlyphofWar
-        - Compendium.dnd5e.spells24.Item.phbsplHypnoticPa
-        - Compendium.dnd5e.spells24.Item.phbsplMajorImage
-        - Compendium.dnd5e.spells24.Item.phbsplMassHealin
-        - Compendium.dnd5e.spells24.Item.phbsplNondetecti
-        - Compendium.dnd5e.spells24.Item.phbsplPlantGrowt
-        - Compendium.dnd5e.spells24.Item.phbsplSending000
-        - Compendium.dnd5e.spells24.Item.phbsplSlow000000
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithD
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithP
-        - Compendium.dnd5e.spells24.Item.phbsplStinkingCl
-        - Compendium.dnd5e.spells24.Item.phbsplTongues000
-        - Compendium.dnd5e.spells24.Item.phbsplLeomundsTi
-        - Compendium.dnd5e.spells24.Item.phbsplCharmMonst
-        - Compendium.dnd5e.spells24.Item.phbsplCompulsion
-        - Compendium.dnd5e.spells24.Item.phbsplConfusion0
-        - Compendium.dnd5e.spells24.Item.phbsplDimensionD
-        - Compendium.dnd5e.spells24.Item.phbsplFountofMoo
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterInv
-        - Compendium.dnd5e.spells24.Item.phbsplHallucinat
-        - Compendium.dnd5e.spells24.Item.phbsplLocateCrea
-        - Compendium.dnd5e.spells24.Item.phbsplPhantasmal
-        - Compendium.dnd5e.spells24.Item.phbsplPolymorph0
-        - Compendium.dnd5e.spells24.Item.phbsplAnimateObj
-        - Compendium.dnd5e.spells24.Item.phbsplAwaken0000
-        - Compendium.dnd5e.spells24.Item.phbsplDominatePe
-        - Compendium.dnd5e.spells24.Item.phbsplDream00000
-        - Compendium.dnd5e.spells24.Item.phbsplGeas000000
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterRes
-        - Compendium.dnd5e.spells24.Item.phbsplHoldMonste
-        - Compendium.dnd5e.spells24.Item.phbsplLegendLore
-        - Compendium.dnd5e.spells24.Item.phbsplMassCureWo
-        - Compendium.dnd5e.spells24.Item.phbsplMislead000
-        - Compendium.dnd5e.spells24.Item.phbsplModifyMemo
-        - Compendium.dnd5e.spells24.Item.phbsplPlanarBind
-        - Compendium.dnd5e.spells24.Item.phbsplRaiseDead0
-        - Compendium.dnd5e.spells24.Item.phbsplScrying000
-        - Compendium.dnd5e.spells24.Item.phbsplSeeming000
-        - Compendium.dnd5e.spells24.Item.phbsplSynapticSt
-        - Compendium.dnd5e.spells24.Item.phbsplTeleportat
-        - Compendium.dnd5e.spells24.Item.phbsplRarysTelep
-        - Compendium.dnd5e.spells24.Item.phbsplYolandesRe
-        - Compendium.dnd5e.spells24.Item.phbsplEyebite000
-        - Compendium.dnd5e.spells24.Item.phbsplFindthePat
-        - Compendium.dnd5e.spells24.Item.phbsplGuardsandW
-        - Compendium.dnd5e.spells24.Item.phbsplMassSugges
-        - Compendium.dnd5e.spells24.Item.phbsplProgrammed
-        - Compendium.dnd5e.spells24.Item.phbsplTrueSeeing
-        - Compendium.dnd5e.spells24.Item.phbsplEtherealne
-        - Compendium.dnd5e.spells24.Item.phbsplForcecage0
-        - Compendium.dnd5e.spells24.Item.phbsplMirageArca
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordF
-        - Compendium.dnd5e.spells24.Item.phbsplPrismaticS
-        - Compendium.dnd5e.spells24.Item.phbsplProjectIma
-        - Compendium.dnd5e.spells24.Item.phbsplRegenerate
-        - Compendium.dnd5e.spells24.Item.phbsplResurrecti
-        - Compendium.dnd5e.spells24.Item.phbsplSymbol0000
-        - Compendium.dnd5e.spells24.Item.phbsplTeleport00
-        - Compendium.dnd5e.spells24.Item.phbsplHeroesFeas
-        - Compendium.dnd5e.spells24.Item.phbsplOttosIrres
-        - Compendium.dnd5e.spells24.Item.phbsplMordenkain
-        - Compendium.dnd5e.spells24.Item.phbMagnificentMa
-        - Compendium.dnd5e.spells24.Item.phbsplAntipathyS
-        - Compendium.dnd5e.spells24.Item.phbsplBefuddleme
-        - Compendium.dnd5e.spells24.Item.phbsplDominateMo
-        - Compendium.dnd5e.spells24.Item.phbsplGlibness00
-        - Compendium.dnd5e.spells24.Item.phbsplMindBlank0
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordS
-        - Compendium.dnd5e.spells24.Item.phbsplForesight0
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordH
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordK
-        - Compendium.dnd5e.spells24.Item.phbsplPrismaticW
-        - Compendium.dnd5e.spells24.Item.phbsplTruePolymo
-        - Compendium.dnd5e.spells24.Item.phbswdMordenkain
+        - Compendium.bb1e.spells24.Item.phbsplBladeWard0
+        - Compendium.bb1e.spells24.Item.phbsplDancingLig
+        - Compendium.bb1e.spells24.Item.phbsplFriends000
+        - Compendium.bb1e.spells24.Item.phbsplLight00000
+        - Compendium.bb1e.spells24.Item.phbsplMageHand00
+        - Compendium.bb1e.spells24.Item.phbsplMending000
+        - Compendium.bb1e.spells24.Item.phbsplMessage000
+        - Compendium.bb1e.spells24.Item.phbsplMinorIllus
+        - Compendium.bb1e.spells24.Item.phbsplPrestidigi
+        - Compendium.bb1e.spells24.Item.phbsplStarryWisp
+        - Compendium.bb1e.spells24.Item.phbsplThundercla
+        - Compendium.bb1e.spells24.Item.phbsplTrueStrike
+        - Compendium.bb1e.spells24.Item.phbsplViciousMoc
+        - Compendium.bb1e.spells24.Item.phbsplAnimalFrie
+        - Compendium.bb1e.spells24.Item.phbsplBane000000
+        - Compendium.bb1e.spells24.Item.phbsplCharmPerso
+        - Compendium.bb1e.spells24.Item.phbsplColorSpray
+        - Compendium.bb1e.spells24.Item.phbsplCommand000
+        - Compendium.bb1e.spells24.Item.phbsplComprehend
+        - Compendium.bb1e.spells24.Item.phbsplCureWounds
+        - Compendium.bb1e.spells24.Item.phbsplDetectMagi
+        - Compendium.bb1e.spells24.Item.phbsplDisguiseSe
+        - Compendium.bb1e.spells24.Item.phbsplDissonantW
+        - Compendium.bb1e.spells24.Item.phbsplFaerieFire
+        - Compendium.bb1e.spells24.Item.phbsplFeatherFal
+        - Compendium.bb1e.spells24.Item.phbsplHealingWor
+        - Compendium.bb1e.spells24.Item.phbsplHeroism000
+        - Compendium.bb1e.spells24.Item.phbsplIdentify00
+        - Compendium.bb1e.spells24.Item.phbsplIllusorySc
+        - Compendium.bb1e.spells24.Item.phbsplLongstride
+        - Compendium.bb1e.spells24.Item.phbsplSilentImag
+        - Compendium.bb1e.spells24.Item.phbsplSleep00000
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithA
+        - Compendium.bb1e.spells24.Item.phbsplThunderwav
+        - Compendium.bb1e.spells24.Item.phbsplUnseenServ
+        - Compendium.bb1e.spells24.Item.phbsplTashasHide
+        - Compendium.bb1e.spells24.Item.phbsplAid0000000
+        - Compendium.bb1e.spells24.Item.phbsplAnimalMess
+        - Compendium.bb1e.spells24.Item.phbsplBlindnessD
+        - Compendium.bb1e.spells24.Item.phbsplCalmEmotio
+        - Compendium.bb1e.spells24.Item.phbsplCloudofDag
+        - Compendium.bb1e.spells24.Item.phbsplCrownofMad
+        - Compendium.bb1e.spells24.Item.phbsplDetectThou
+        - Compendium.bb1e.spells24.Item.phbsplEnhanceAbi
+        - Compendium.bb1e.spells24.Item.phbsplEnlargeRed
+        - Compendium.bb1e.spells24.Item.phbsplEnthrall00
+        - Compendium.bb1e.spells24.Item.phbsplHeatMetal0
+        - Compendium.bb1e.spells24.Item.phbsplHoldPerson
+        - Compendium.bb1e.spells24.Item.phbsplInvisibili
+        - Compendium.bb1e.spells24.Item.phbsplKnock00000
+        - Compendium.bb1e.spells24.Item.phbsplLesserRest
+        - Compendium.bb1e.spells24.Item.phbsplLocateAnim
+        - Compendium.bb1e.spells24.Item.phbsplLocateObje
+        - Compendium.bb1e.spells24.Item.phbsplMagicMouth
+        - Compendium.bb1e.spells24.Item.phbsplMirrorImag
+        - Compendium.bb1e.spells24.Item.phbPhantasmalFor
+        - Compendium.bb1e.spells24.Item.phbsplSeeInvisib
+        - Compendium.bb1e.spells24.Item.phbsplShatter000
+        - Compendium.bb1e.spells24.Item.phbsplSilence000
+        - Compendium.bb1e.spells24.Item.phbsplSuggestion
+        - Compendium.bb1e.spells24.Item.phbsplZoneofTrut
+        - Compendium.bb1e.spells24.Item.phbsplBestowCurs
+        - Compendium.bb1e.spells24.Item.phbsplClairvoyan
+        - Compendium.bb1e.spells24.Item.phbsplDispelMagi
+        - Compendium.bb1e.spells24.Item.phbsplFear000000
+        - Compendium.bb1e.spells24.Item.phbsplFeignDeath
+        - Compendium.bb1e.spells24.Item.phbsplGlyphofWar
+        - Compendium.bb1e.spells24.Item.phbsplHypnoticPa
+        - Compendium.bb1e.spells24.Item.phbsplMajorImage
+        - Compendium.bb1e.spells24.Item.phbsplMassHealin
+        - Compendium.bb1e.spells24.Item.phbsplNondetecti
+        - Compendium.bb1e.spells24.Item.phbsplPlantGrowt
+        - Compendium.bb1e.spells24.Item.phbsplSending000
+        - Compendium.bb1e.spells24.Item.phbsplSlow000000
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithD
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithP
+        - Compendium.bb1e.spells24.Item.phbsplStinkingCl
+        - Compendium.bb1e.spells24.Item.phbsplTongues000
+        - Compendium.bb1e.spells24.Item.phbsplLeomundsTi
+        - Compendium.bb1e.spells24.Item.phbsplCharmMonst
+        - Compendium.bb1e.spells24.Item.phbsplCompulsion
+        - Compendium.bb1e.spells24.Item.phbsplConfusion0
+        - Compendium.bb1e.spells24.Item.phbsplDimensionD
+        - Compendium.bb1e.spells24.Item.phbsplFountofMoo
+        - Compendium.bb1e.spells24.Item.phbsplGreaterInv
+        - Compendium.bb1e.spells24.Item.phbsplHallucinat
+        - Compendium.bb1e.spells24.Item.phbsplLocateCrea
+        - Compendium.bb1e.spells24.Item.phbsplPhantasmal
+        - Compendium.bb1e.spells24.Item.phbsplPolymorph0
+        - Compendium.bb1e.spells24.Item.phbsplAnimateObj
+        - Compendium.bb1e.spells24.Item.phbsplAwaken0000
+        - Compendium.bb1e.spells24.Item.phbsplDominatePe
+        - Compendium.bb1e.spells24.Item.phbsplDream00000
+        - Compendium.bb1e.spells24.Item.phbsplGeas000000
+        - Compendium.bb1e.spells24.Item.phbsplGreaterRes
+        - Compendium.bb1e.spells24.Item.phbsplHoldMonste
+        - Compendium.bb1e.spells24.Item.phbsplLegendLore
+        - Compendium.bb1e.spells24.Item.phbsplMassCureWo
+        - Compendium.bb1e.spells24.Item.phbsplMislead000
+        - Compendium.bb1e.spells24.Item.phbsplModifyMemo
+        - Compendium.bb1e.spells24.Item.phbsplPlanarBind
+        - Compendium.bb1e.spells24.Item.phbsplRaiseDead0
+        - Compendium.bb1e.spells24.Item.phbsplScrying000
+        - Compendium.bb1e.spells24.Item.phbsplSeeming000
+        - Compendium.bb1e.spells24.Item.phbsplSynapticSt
+        - Compendium.bb1e.spells24.Item.phbsplTeleportat
+        - Compendium.bb1e.spells24.Item.phbsplRarysTelep
+        - Compendium.bb1e.spells24.Item.phbsplYolandesRe
+        - Compendium.bb1e.spells24.Item.phbsplEyebite000
+        - Compendium.bb1e.spells24.Item.phbsplFindthePat
+        - Compendium.bb1e.spells24.Item.phbsplGuardsandW
+        - Compendium.bb1e.spells24.Item.phbsplMassSugges
+        - Compendium.bb1e.spells24.Item.phbsplProgrammed
+        - Compendium.bb1e.spells24.Item.phbsplTrueSeeing
+        - Compendium.bb1e.spells24.Item.phbsplEtherealne
+        - Compendium.bb1e.spells24.Item.phbsplForcecage0
+        - Compendium.bb1e.spells24.Item.phbsplMirageArca
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordF
+        - Compendium.bb1e.spells24.Item.phbsplPrismaticS
+        - Compendium.bb1e.spells24.Item.phbsplProjectIma
+        - Compendium.bb1e.spells24.Item.phbsplRegenerate
+        - Compendium.bb1e.spells24.Item.phbsplResurrecti
+        - Compendium.bb1e.spells24.Item.phbsplSymbol0000
+        - Compendium.bb1e.spells24.Item.phbsplTeleport00
+        - Compendium.bb1e.spells24.Item.phbsplHeroesFeas
+        - Compendium.bb1e.spells24.Item.phbsplOttosIrres
+        - Compendium.bb1e.spells24.Item.phbsplMordenkain
+        - Compendium.bb1e.spells24.Item.phbMagnificentMa
+        - Compendium.bb1e.spells24.Item.phbsplAntipathyS
+        - Compendium.bb1e.spells24.Item.phbsplBefuddleme
+        - Compendium.bb1e.spells24.Item.phbsplDominateMo
+        - Compendium.bb1e.spells24.Item.phbsplGlibness00
+        - Compendium.bb1e.spells24.Item.phbsplMindBlank0
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordS
+        - Compendium.bb1e.spells24.Item.phbsplForesight0
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordH
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordK
+        - Compendium.bb1e.spells24.Item.phbsplPrismaticW
+        - Compendium.bb1e.spells24.Item.phbsplTruePolymo
+        - Compendium.bb1e.spells24.Item.phbswdMordenkain
       unlinkedSpells: []
       identifier: bard
     title:
@@ -1163,16 +1163,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.2.0
       createdTime: null
       modifiedTime: 1736029659105
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.wwia6Wwo4BgE9GSI'
@@ -1186,123 +1186,123 @@ pages:
       description:
         value: ''
       spells:
-        - Compendium.dnd5e.spells24.Item.phbsplGuidance00
-        - Compendium.dnd5e.spells24.Item.phbsplLight00000
-        - Compendium.dnd5e.spells24.Item.phbsplMending000
-        - Compendium.dnd5e.spells24.Item.phbsplResistance
-        - Compendium.dnd5e.spells24.Item.phbsplSacredFlam
-        - Compendium.dnd5e.spells24.Item.phbsplSparetheDy
-        - Compendium.dnd5e.spells24.Item.phbsplThaumaturg
-        - Compendium.dnd5e.spells24.Item.phbsplTolltheDea
-        - Compendium.dnd5e.spells24.Item.phbsplWordofRadi
-        - Compendium.dnd5e.spells24.Item.phbsplBane000000
-        - Compendium.dnd5e.spells24.Item.phbsplBless00000
-        - Compendium.dnd5e.spells24.Item.phbsplCommand000
-        - Compendium.dnd5e.spells24.Item.phbsplCreateorDe
-        - Compendium.dnd5e.spells24.Item.phbsplCureWounds
-        - Compendium.dnd5e.spells24.Item.phbsplDetectEvil
-        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
-        - Compendium.dnd5e.spells24.Item.phbsplDetectPois
-        - Compendium.dnd5e.spells24.Item.phbsplGuidingBol
-        - Compendium.dnd5e.spells24.Item.phbsplHealingWor
-        - Compendium.dnd5e.spells24.Item.phbsplInflictWou
-        - Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr
-        - Compendium.dnd5e.spells24.Item.phbsplPurifyFood
-        - Compendium.dnd5e.spells24.Item.phbSanctuary0000
-        - Compendium.dnd5e.spells24.Item.phbsplShieldofFa
-        - Compendium.dnd5e.spells24.Item.phbsplAid0000000
-        - Compendium.dnd5e.spells24.Item.phbsplAugury0000
-        - Compendium.dnd5e.spells24.Item.phbsplBlindnessD
-        - Compendium.dnd5e.spells24.Item.phbsplCalmEmotio
-        - Compendium.dnd5e.spells24.Item.phbsplContinualF
-        - Compendium.dnd5e.spells24.Item.phbsplEnhanceAbi
-        - Compendium.dnd5e.spells24.Item.phbsplFindTraps0
-        - Compendium.dnd5e.spells24.Item.phbsplGentleRepo
-        - Compendium.dnd5e.spells24.Item.phbsplHoldPerson
-        - Compendium.dnd5e.spells24.Item.phbsplLesserRest
-        - Compendium.dnd5e.spells24.Item.phbsplLocateObje
-        - Compendium.dnd5e.spells24.Item.phbsplPrayerofHe
-        - Compendium.dnd5e.spells24.Item.phbsplProtection
-        - Compendium.dnd5e.spells24.Item.phbsplSilence000
-        - Compendium.dnd5e.spells24.Item.phbsplSpiritualW
-        - Compendium.dnd5e.spells24.Item.phbsplWardingBon
-        - Compendium.dnd5e.spells24.Item.phbsplZoneofTrut
-        - Compendium.dnd5e.spells24.Item.phbsplAnimateDea
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofVita
-        - Compendium.dnd5e.spells24.Item.phbsplBeaconofHo
-        - Compendium.dnd5e.spells24.Item.phbsplBestowCurs
-        - Compendium.dnd5e.spells24.Item.phbsplClairvoyan
-        - Compendium.dnd5e.spells24.Item.phbsplCreateFood
-        - Compendium.dnd5e.spells24.Item.phbsplDaylight00
-        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
-        - Compendium.dnd5e.spells24.Item.phbsplFeignDeath
-        - Compendium.dnd5e.spells24.Item.phbsplGlyphofWar
-        - Compendium.dnd5e.spells24.Item.phbsplMagicCircl
-        - Compendium.dnd5e.spells24.Item.phbsplMassHealin
-        - Compendium.dnd5e.spells24.Item.phbsplMeldintoSt
-        - Compendium.dnd5e.spells24.Item.phbsplRemoveCurs
-        - Compendium.dnd5e.spells24.Item.phbsplRevivify00
-        - Compendium.dnd5e.spells24.Item.phbsplSending000
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithD
-        - Compendium.dnd5e.spells24.Item.phbsplSpiritGuar
-        - Compendium.dnd5e.spells24.Item.phbsplTongues000
-        - Compendium.dnd5e.spells24.Item.phbsplWaterWalk0
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofLife
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofPuri
-        - Compendium.dnd5e.spells24.Item.phbsplBanishment
-        - Compendium.dnd5e.spells24.Item.phbsplControlWat
-        - Compendium.dnd5e.spells24.Item.phbsplDeathWard0
-        - Compendium.dnd5e.spells24.Item.phbsplDivination
-        - Compendium.dnd5e.spells24.Item.phbsplFreedomofM
-        - Compendium.dnd5e.spells24.Item.phbsplGuardianof
-        - Compendium.dnd5e.spells24.Item.phbsplLocateCrea
-        - Compendium.dnd5e.spells24.Item.phbsplStoneShape
-        - Compendium.dnd5e.spells24.Item.phbsplCircleofPo
-        - Compendium.dnd5e.spells24.Item.phbsplCommune000
-        - Compendium.dnd5e.spells24.Item.phbsplContagion0
-        - Compendium.dnd5e.spells24.Item.phbsplDispelEvil
-        - Compendium.dnd5e.spells24.Item.phbsplFlameStrik
-        - Compendium.dnd5e.spells24.Item.phbsplGeas000000
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterRes
-        - Compendium.dnd5e.spells24.Item.phbsplHallow0000
-        - Compendium.dnd5e.spells24.Item.phbsplInsectPlag
-        - Compendium.dnd5e.spells24.Item.phbsplLegendLore
-        - Compendium.dnd5e.spells24.Item.phbsplMassCureWo
-        - Compendium.dnd5e.spells24.Item.phbsplPlanarBind
-        - Compendium.dnd5e.spells24.Item.phbsplRaiseDead0
-        - Compendium.dnd5e.spells24.Item.phbsplScrying000
-        - Compendium.dnd5e.spells24.Item.phbsplSummonCele
-        - Compendium.dnd5e.spells24.Item.phbsplBladeBarri
-        - Compendium.dnd5e.spells24.Item.phbsplCreateUnde
-        - Compendium.dnd5e.spells24.Item.phbsplFindthePat
-        - Compendium.dnd5e.spells24.Item.phbsplForbiddanc
-        - Compendium.dnd5e.spells24.Item.phbsplHarm000000
-        - Compendium.dnd5e.spells24.Item.phbsplHeal000000
-        - Compendium.dnd5e.spells24.Item.phbsplHeroesFeas
-        - Compendium.dnd5e.spells24.Item.phbsplPlanarAlly
-        - Compendium.dnd5e.spells24.Item.phbsplSunbeam000
-        - Compendium.dnd5e.spells24.Item.phbsplTrueSeeing
-        - Compendium.dnd5e.spells24.Item.phbsplWordofReca
-        - Compendium.dnd5e.spells24.Item.phbsplConjureCel
-        - Compendium.dnd5e.spells24.Item.phbsplDivineWord
-        - Compendium.dnd5e.spells24.Item.phbsplEtherealne
-        - Compendium.dnd5e.spells24.Item.phbsplFireStorm0
-        - Compendium.dnd5e.spells24.Item.phbsplPlaneShift
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordF
-        - Compendium.dnd5e.spells24.Item.phbsplRegenerate
-        - Compendium.dnd5e.spells24.Item.phbsplResurrecti
-        - Compendium.dnd5e.spells24.Item.phbsplSymbol0000
-        - Compendium.dnd5e.spells24.Item.phbsplAntimagicF
-        - Compendium.dnd5e.spells24.Item.phbsplControlWea
-        - Compendium.dnd5e.spells24.Item.phbsplEarthquake
-        - Compendium.dnd5e.spells24.Item.phbsplHolyAura00
-        - Compendium.dnd5e.spells24.Item.phbsplSunburst00
-        - Compendium.dnd5e.spells24.Item.phbsplAstralProj
-        - Compendium.dnd5e.spells24.Item.phbsplGate000000
-        - Compendium.dnd5e.spells24.Item.phbsplMassHeal00
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordH
-        - Compendium.dnd5e.spells24.Item.phbsplTrueResurr
-        - Compendium.dnd5e.spells24.Item.phbProtectionFro
+        - Compendium.bb1e.spells24.Item.phbsplGuidance00
+        - Compendium.bb1e.spells24.Item.phbsplLight00000
+        - Compendium.bb1e.spells24.Item.phbsplMending000
+        - Compendium.bb1e.spells24.Item.phbsplResistance
+        - Compendium.bb1e.spells24.Item.phbsplSacredFlam
+        - Compendium.bb1e.spells24.Item.phbsplSparetheDy
+        - Compendium.bb1e.spells24.Item.phbsplThaumaturg
+        - Compendium.bb1e.spells24.Item.phbsplTolltheDea
+        - Compendium.bb1e.spells24.Item.phbsplWordofRadi
+        - Compendium.bb1e.spells24.Item.phbsplBane000000
+        - Compendium.bb1e.spells24.Item.phbsplBless00000
+        - Compendium.bb1e.spells24.Item.phbsplCommand000
+        - Compendium.bb1e.spells24.Item.phbsplCreateorDe
+        - Compendium.bb1e.spells24.Item.phbsplCureWounds
+        - Compendium.bb1e.spells24.Item.phbsplDetectEvil
+        - Compendium.bb1e.spells24.Item.phbsplDetectMagi
+        - Compendium.bb1e.spells24.Item.phbsplDetectPois
+        - Compendium.bb1e.spells24.Item.phbsplGuidingBol
+        - Compendium.bb1e.spells24.Item.phbsplHealingWor
+        - Compendium.bb1e.spells24.Item.phbsplInflictWou
+        - Compendium.bb1e.spells24.Item.phbEvilAndGoodPr
+        - Compendium.bb1e.spells24.Item.phbsplPurifyFood
+        - Compendium.bb1e.spells24.Item.phbSanctuary0000
+        - Compendium.bb1e.spells24.Item.phbsplShieldofFa
+        - Compendium.bb1e.spells24.Item.phbsplAid0000000
+        - Compendium.bb1e.spells24.Item.phbsplAugury0000
+        - Compendium.bb1e.spells24.Item.phbsplBlindnessD
+        - Compendium.bb1e.spells24.Item.phbsplCalmEmotio
+        - Compendium.bb1e.spells24.Item.phbsplContinualF
+        - Compendium.bb1e.spells24.Item.phbsplEnhanceAbi
+        - Compendium.bb1e.spells24.Item.phbsplFindTraps0
+        - Compendium.bb1e.spells24.Item.phbsplGentleRepo
+        - Compendium.bb1e.spells24.Item.phbsplHoldPerson
+        - Compendium.bb1e.spells24.Item.phbsplLesserRest
+        - Compendium.bb1e.spells24.Item.phbsplLocateObje
+        - Compendium.bb1e.spells24.Item.phbsplPrayerofHe
+        - Compendium.bb1e.spells24.Item.phbsplProtection
+        - Compendium.bb1e.spells24.Item.phbsplSilence000
+        - Compendium.bb1e.spells24.Item.phbsplSpiritualW
+        - Compendium.bb1e.spells24.Item.phbsplWardingBon
+        - Compendium.bb1e.spells24.Item.phbsplZoneofTrut
+        - Compendium.bb1e.spells24.Item.phbsplAnimateDea
+        - Compendium.bb1e.spells24.Item.phbsplAuraofVita
+        - Compendium.bb1e.spells24.Item.phbsplBeaconofHo
+        - Compendium.bb1e.spells24.Item.phbsplBestowCurs
+        - Compendium.bb1e.spells24.Item.phbsplClairvoyan
+        - Compendium.bb1e.spells24.Item.phbsplCreateFood
+        - Compendium.bb1e.spells24.Item.phbsplDaylight00
+        - Compendium.bb1e.spells24.Item.phbsplDispelMagi
+        - Compendium.bb1e.spells24.Item.phbsplFeignDeath
+        - Compendium.bb1e.spells24.Item.phbsplGlyphofWar
+        - Compendium.bb1e.spells24.Item.phbsplMagicCircl
+        - Compendium.bb1e.spells24.Item.phbsplMassHealin
+        - Compendium.bb1e.spells24.Item.phbsplMeldintoSt
+        - Compendium.bb1e.spells24.Item.phbsplRemoveCurs
+        - Compendium.bb1e.spells24.Item.phbsplRevivify00
+        - Compendium.bb1e.spells24.Item.phbsplSending000
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithD
+        - Compendium.bb1e.spells24.Item.phbsplSpiritGuar
+        - Compendium.bb1e.spells24.Item.phbsplTongues000
+        - Compendium.bb1e.spells24.Item.phbsplWaterWalk0
+        - Compendium.bb1e.spells24.Item.phbsplAuraofLife
+        - Compendium.bb1e.spells24.Item.phbsplAuraofPuri
+        - Compendium.bb1e.spells24.Item.phbsplBanishment
+        - Compendium.bb1e.spells24.Item.phbsplControlWat
+        - Compendium.bb1e.spells24.Item.phbsplDeathWard0
+        - Compendium.bb1e.spells24.Item.phbsplDivination
+        - Compendium.bb1e.spells24.Item.phbsplFreedomofM
+        - Compendium.bb1e.spells24.Item.phbsplGuardianof
+        - Compendium.bb1e.spells24.Item.phbsplLocateCrea
+        - Compendium.bb1e.spells24.Item.phbsplStoneShape
+        - Compendium.bb1e.spells24.Item.phbsplCircleofPo
+        - Compendium.bb1e.spells24.Item.phbsplCommune000
+        - Compendium.bb1e.spells24.Item.phbsplContagion0
+        - Compendium.bb1e.spells24.Item.phbsplDispelEvil
+        - Compendium.bb1e.spells24.Item.phbsplFlameStrik
+        - Compendium.bb1e.spells24.Item.phbsplGeas000000
+        - Compendium.bb1e.spells24.Item.phbsplGreaterRes
+        - Compendium.bb1e.spells24.Item.phbsplHallow0000
+        - Compendium.bb1e.spells24.Item.phbsplInsectPlag
+        - Compendium.bb1e.spells24.Item.phbsplLegendLore
+        - Compendium.bb1e.spells24.Item.phbsplMassCureWo
+        - Compendium.bb1e.spells24.Item.phbsplPlanarBind
+        - Compendium.bb1e.spells24.Item.phbsplRaiseDead0
+        - Compendium.bb1e.spells24.Item.phbsplScrying000
+        - Compendium.bb1e.spells24.Item.phbsplSummonCele
+        - Compendium.bb1e.spells24.Item.phbsplBladeBarri
+        - Compendium.bb1e.spells24.Item.phbsplCreateUnde
+        - Compendium.bb1e.spells24.Item.phbsplFindthePat
+        - Compendium.bb1e.spells24.Item.phbsplForbiddanc
+        - Compendium.bb1e.spells24.Item.phbsplHarm000000
+        - Compendium.bb1e.spells24.Item.phbsplHeal000000
+        - Compendium.bb1e.spells24.Item.phbsplHeroesFeas
+        - Compendium.bb1e.spells24.Item.phbsplPlanarAlly
+        - Compendium.bb1e.spells24.Item.phbsplSunbeam000
+        - Compendium.bb1e.spells24.Item.phbsplTrueSeeing
+        - Compendium.bb1e.spells24.Item.phbsplWordofReca
+        - Compendium.bb1e.spells24.Item.phbsplConjureCel
+        - Compendium.bb1e.spells24.Item.phbsplDivineWord
+        - Compendium.bb1e.spells24.Item.phbsplEtherealne
+        - Compendium.bb1e.spells24.Item.phbsplFireStorm0
+        - Compendium.bb1e.spells24.Item.phbsplPlaneShift
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordF
+        - Compendium.bb1e.spells24.Item.phbsplRegenerate
+        - Compendium.bb1e.spells24.Item.phbsplResurrecti
+        - Compendium.bb1e.spells24.Item.phbsplSymbol0000
+        - Compendium.bb1e.spells24.Item.phbsplAntimagicF
+        - Compendium.bb1e.spells24.Item.phbsplControlWea
+        - Compendium.bb1e.spells24.Item.phbsplEarthquake
+        - Compendium.bb1e.spells24.Item.phbsplHolyAura00
+        - Compendium.bb1e.spells24.Item.phbsplSunburst00
+        - Compendium.bb1e.spells24.Item.phbsplAstralProj
+        - Compendium.bb1e.spells24.Item.phbsplGate000000
+        - Compendium.bb1e.spells24.Item.phbsplMassHeal00
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordH
+        - Compendium.bb1e.spells24.Item.phbsplTrueResurr
+        - Compendium.bb1e.spells24.Item.phbProtectionFro
       unlinkedSpells: []
       identifier: cleric
     title:
@@ -1318,16 +1318,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.2.0
       createdTime: null
       modifiedTime: 1736029663237
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.SkHptN2PTzFGDaEj'
@@ -1341,141 +1341,141 @@ pages:
       description:
         value: ''
       spells:
-        - Compendium.dnd5e.spells24.Item.phbsplDruidcraft
-        - Compendium.dnd5e.spells24.Item.phbsplElementali
-        - Compendium.dnd5e.spells24.Item.phbsplGuidance00
-        - Compendium.dnd5e.spells24.Item.phbsplMending000
-        - Compendium.dnd5e.spells24.Item.phbsplMessage000
-        - Compendium.dnd5e.spells24.Item.phbsplPoisonSpra
-        - Compendium.dnd5e.spells24.Item.phbsplProduceFla
-        - Compendium.dnd5e.spells24.Item.phbsplResistance
-        - Compendium.dnd5e.spells24.Item.phbsplShillelagh
-        - Compendium.dnd5e.spells24.Item.phbsplSparetheDy
-        - Compendium.dnd5e.spells24.Item.phbsplStarryWisp
-        - Compendium.dnd5e.spells24.Item.phbsplThornWhip0
-        - Compendium.dnd5e.spells24.Item.phbsplThundercla
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalFrie
-        - Compendium.dnd5e.spells24.Item.phbsplCharmPerso
-        - Compendium.dnd5e.spells24.Item.phbsplCreateorDe
-        - Compendium.dnd5e.spells24.Item.phbsplCureWounds
-        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
-        - Compendium.dnd5e.spells24.Item.phbsplDetectPois
-        - Compendium.dnd5e.spells24.Item.phbsplEntangle00
-        - Compendium.dnd5e.spells24.Item.phbsplFaerieFire
-        - Compendium.dnd5e.spells24.Item.phbsplFogCloud00
-        - Compendium.dnd5e.spells24.Item.phbsplGoodberry0
-        - Compendium.dnd5e.spells24.Item.phbsplHealingWor
-        - Compendium.dnd5e.spells24.Item.phbsplIceKnife00
-        - Compendium.dnd5e.spells24.Item.phbsplJump000000
-        - Compendium.dnd5e.spells24.Item.phbsplLongstride
-        - Compendium.dnd5e.spells24.Item.phbsplPurifyFood
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithA
-        - Compendium.dnd5e.spells24.Item.phbsplThunderwav
-        - Compendium.dnd5e.spells24.Item.phbsplAid0000000
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalMess
-        - Compendium.dnd5e.spells24.Item.phbsplAugury0000
-        - Compendium.dnd5e.spells24.Item.phbsplBarkskin00
-        - Compendium.dnd5e.spells24.Item.phbsplBeastSense
-        - Compendium.dnd5e.spells24.Item.phbsplContinualF
-        - Compendium.dnd5e.spells24.Item.phbsplDarkvision
-        - Compendium.dnd5e.spells24.Item.phbsplEnhanceAbi
-        - Compendium.dnd5e.spells24.Item.phbsplEnlargeRed
-        - Compendium.dnd5e.spells24.Item.phbsplFindTraps0
-        - Compendium.dnd5e.spells24.Item.phbsplFlameBlade
-        - Compendium.dnd5e.spells24.Item.phbsplFlamingSph
-        - Compendium.dnd5e.spells24.Item.phbsplGustofWind
-        - Compendium.dnd5e.spells24.Item.phbsplHeatMetal0
-        - Compendium.dnd5e.spells24.Item.phbsplHoldPerson
-        - Compendium.dnd5e.spells24.Item.phbsplLesserRest
-        - Compendium.dnd5e.spells24.Item.phbsplLocateAnim
-        - Compendium.dnd5e.spells24.Item.phbsplLocateObje
-        - Compendium.dnd5e.spells24.Item.phbsplMoonbeam00
-        - Compendium.dnd5e.spells24.Item.phbsplPasswithou
-        - Compendium.dnd5e.spells24.Item.phbsplProtection
-        - Compendium.dnd5e.spells24.Item.phbsplSpikeGrowt
-        - Compendium.dnd5e.spells24.Item.phbsplSummonBeas
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofVita
-        - Compendium.dnd5e.spells24.Item.phbsplCallLightn
-        - Compendium.dnd5e.spells24.Item.phbsplConjureAni
-        - Compendium.dnd5e.spells24.Item.phbsplDaylight00
-        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
-        - Compendium.dnd5e.spells24.Item.phbsplElementalW
-        - Compendium.dnd5e.spells24.Item.phbsplFeignDeath
-        - Compendium.dnd5e.spells24.Item.phbsplMeldintoSt
-        - Compendium.dnd5e.spells24.Item.phbsplPlantGrowt
-        - Compendium.dnd5e.spells24.Item.phbsplRevivify00
-        - Compendium.dnd5e.spells24.Item.phbsplSleetStorm
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithP
-        - Compendium.dnd5e.spells24.Item.phbsplSummonFey0
-        - Compendium.dnd5e.spells24.Item.phbsplWaterBreat
-        - Compendium.dnd5e.spells24.Item.phbsplWaterWalk0
-        - Compendium.dnd5e.spells24.Item.phbsplWindWall00
-        - Compendium.dnd5e.spells24.Item.phbsplBlight0000
-        - Compendium.dnd5e.spells24.Item.phbsplCharmMonst
-        - Compendium.dnd5e.spells24.Item.phbsplConfusion0
-        - Compendium.dnd5e.spells24.Item.phbsplConjureMin
-        - Compendium.dnd5e.spells24.Item.phbsplConjureWoo
-        - Compendium.dnd5e.spells24.Item.phbsplControlWat
-        - Compendium.dnd5e.spells24.Item.phbsplDivination
-        - Compendium.dnd5e.spells24.Item.phbsplDominateBe
-        - Compendium.dnd5e.spells24.Item.phbsplFireShield
-        - Compendium.dnd5e.spells24.Item.phbsplFountofMoo
-        - Compendium.dnd5e.spells24.Item.phbsplFreedomofM
-        - Compendium.dnd5e.spells24.Item.phbsplGiantInsec
-        - Compendium.dnd5e.spells24.Item.phbsplGraspingVi
-        - Compendium.dnd5e.spells24.Item.phbsplHallucinat
-        - Compendium.dnd5e.spells24.Item.phbsplIceStorm00
-        - Compendium.dnd5e.spells24.Item.phbsplLocateCrea
-        - Compendium.dnd5e.spells24.Item.phbsplPolymorph0
-        - Compendium.dnd5e.spells24.Item.phbsplStoneShape
-        - Compendium.dnd5e.spells24.Item.phbsplStoneskin0
-        - Compendium.dnd5e.spells24.Item.phbsplSummonElem
-        - Compendium.dnd5e.spells24.Item.phbsplWallofFire
-        - Compendium.dnd5e.spells24.Item.phbsplAntilifeSh
-        - Compendium.dnd5e.spells24.Item.phbsplAwaken0000
-        - Compendium.dnd5e.spells24.Item.phbsplCommunewit
-        - Compendium.dnd5e.spells24.Item.phbsplConeofCold
-        - Compendium.dnd5e.spells24.Item.phbsplConjureEle
-        - Compendium.dnd5e.spells24.Item.phbsplContagion0
-        - Compendium.dnd5e.spells24.Item.phbsplGeas000000
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterRes
-        - Compendium.dnd5e.spells24.Item.phbsplInsectPlag
-        - Compendium.dnd5e.spells24.Item.phbsplMassCureWo
-        - Compendium.dnd5e.spells24.Item.phbsplPlanarBind
-        - Compendium.dnd5e.spells24.Item.phbsplReincarnat
-        - Compendium.dnd5e.spells24.Item.phbsplScrying000
-        - Compendium.dnd5e.spells24.Item.phbsplTreeStride
-        - Compendium.dnd5e.spells24.Item.phbsplWallofSton
-        - Compendium.dnd5e.spells24.Item.phbsplConjureFey
-        - Compendium.dnd5e.spells24.Item.phbsplFindthePat
-        - Compendium.dnd5e.spells24.Item.phbsplFleshtoSto
-        - Compendium.dnd5e.spells24.Item.phbsplHeal000000
-        - Compendium.dnd5e.spells24.Item.phbsplHeroesFeas
-        - Compendium.dnd5e.spells24.Item.phbsplMoveEarth0
-        - Compendium.dnd5e.spells24.Item.phbsplSunbeam000
-        - Compendium.dnd5e.spells24.Item.phbsplTransportv
-        - Compendium.dnd5e.spells24.Item.phbsplWallofThor
-        - Compendium.dnd5e.spells24.Item.phbsplWindWalk00
-        - Compendium.dnd5e.spells24.Item.phbsplFireStorm0
-        - Compendium.dnd5e.spells24.Item.phbsplMirageArca
-        - Compendium.dnd5e.spells24.Item.phbsplPlaneShift
-        - Compendium.dnd5e.spells24.Item.phbsplRegenerate
-        - Compendium.dnd5e.spells24.Item.phbsplReverseGra
-        - Compendium.dnd5e.spells24.Item.phbsplSymbol0000
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalShap
-        - Compendium.dnd5e.spells24.Item.phbsplAntipathyS
-        - Compendium.dnd5e.spells24.Item.phbsplBefuddleme
-        - Compendium.dnd5e.spells24.Item.phbsplControlWea
-        - Compendium.dnd5e.spells24.Item.phbsplEarthquake
-        - Compendium.dnd5e.spells24.Item.phbsplIncendiary
-        - Compendium.dnd5e.spells24.Item.phbsplSunburst00
-        - Compendium.dnd5e.spells24.Item.phbsplTsunami000
-        - Compendium.dnd5e.spells24.Item.phbsplForesight0
-        - Compendium.dnd5e.spells24.Item.phbsplShapechang
-        - Compendium.dnd5e.spells24.Item.phbsplStormofVen
-        - Compendium.dnd5e.spells24.Item.phbsplTrueResurr
-        - Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr
-        - Compendium.dnd5e.spells24.Item.phbProtectionFro
+        - Compendium.bb1e.spells24.Item.phbsplDruidcraft
+        - Compendium.bb1e.spells24.Item.phbsplElementali
+        - Compendium.bb1e.spells24.Item.phbsplGuidance00
+        - Compendium.bb1e.spells24.Item.phbsplMending000
+        - Compendium.bb1e.spells24.Item.phbsplMessage000
+        - Compendium.bb1e.spells24.Item.phbsplPoisonSpra
+        - Compendium.bb1e.spells24.Item.phbsplProduceFla
+        - Compendium.bb1e.spells24.Item.phbsplResistance
+        - Compendium.bb1e.spells24.Item.phbsplShillelagh
+        - Compendium.bb1e.spells24.Item.phbsplSparetheDy
+        - Compendium.bb1e.spells24.Item.phbsplStarryWisp
+        - Compendium.bb1e.spells24.Item.phbsplThornWhip0
+        - Compendium.bb1e.spells24.Item.phbsplThundercla
+        - Compendium.bb1e.spells24.Item.phbsplAnimalFrie
+        - Compendium.bb1e.spells24.Item.phbsplCharmPerso
+        - Compendium.bb1e.spells24.Item.phbsplCreateorDe
+        - Compendium.bb1e.spells24.Item.phbsplCureWounds
+        - Compendium.bb1e.spells24.Item.phbsplDetectMagi
+        - Compendium.bb1e.spells24.Item.phbsplDetectPois
+        - Compendium.bb1e.spells24.Item.phbsplEntangle00
+        - Compendium.bb1e.spells24.Item.phbsplFaerieFire
+        - Compendium.bb1e.spells24.Item.phbsplFogCloud00
+        - Compendium.bb1e.spells24.Item.phbsplGoodberry0
+        - Compendium.bb1e.spells24.Item.phbsplHealingWor
+        - Compendium.bb1e.spells24.Item.phbsplIceKnife00
+        - Compendium.bb1e.spells24.Item.phbsplJump000000
+        - Compendium.bb1e.spells24.Item.phbsplLongstride
+        - Compendium.bb1e.spells24.Item.phbsplPurifyFood
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithA
+        - Compendium.bb1e.spells24.Item.phbsplThunderwav
+        - Compendium.bb1e.spells24.Item.phbsplAid0000000
+        - Compendium.bb1e.spells24.Item.phbsplAnimalMess
+        - Compendium.bb1e.spells24.Item.phbsplAugury0000
+        - Compendium.bb1e.spells24.Item.phbsplBarkskin00
+        - Compendium.bb1e.spells24.Item.phbsplBeastSense
+        - Compendium.bb1e.spells24.Item.phbsplContinualF
+        - Compendium.bb1e.spells24.Item.phbsplDarkvision
+        - Compendium.bb1e.spells24.Item.phbsplEnhanceAbi
+        - Compendium.bb1e.spells24.Item.phbsplEnlargeRed
+        - Compendium.bb1e.spells24.Item.phbsplFindTraps0
+        - Compendium.bb1e.spells24.Item.phbsplFlameBlade
+        - Compendium.bb1e.spells24.Item.phbsplFlamingSph
+        - Compendium.bb1e.spells24.Item.phbsplGustofWind
+        - Compendium.bb1e.spells24.Item.phbsplHeatMetal0
+        - Compendium.bb1e.spells24.Item.phbsplHoldPerson
+        - Compendium.bb1e.spells24.Item.phbsplLesserRest
+        - Compendium.bb1e.spells24.Item.phbsplLocateAnim
+        - Compendium.bb1e.spells24.Item.phbsplLocateObje
+        - Compendium.bb1e.spells24.Item.phbsplMoonbeam00
+        - Compendium.bb1e.spells24.Item.phbsplPasswithou
+        - Compendium.bb1e.spells24.Item.phbsplProtection
+        - Compendium.bb1e.spells24.Item.phbsplSpikeGrowt
+        - Compendium.bb1e.spells24.Item.phbsplSummonBeas
+        - Compendium.bb1e.spells24.Item.phbsplAuraofVita
+        - Compendium.bb1e.spells24.Item.phbsplCallLightn
+        - Compendium.bb1e.spells24.Item.phbsplConjureAni
+        - Compendium.bb1e.spells24.Item.phbsplDaylight00
+        - Compendium.bb1e.spells24.Item.phbsplDispelMagi
+        - Compendium.bb1e.spells24.Item.phbsplElementalW
+        - Compendium.bb1e.spells24.Item.phbsplFeignDeath
+        - Compendium.bb1e.spells24.Item.phbsplMeldintoSt
+        - Compendium.bb1e.spells24.Item.phbsplPlantGrowt
+        - Compendium.bb1e.spells24.Item.phbsplRevivify00
+        - Compendium.bb1e.spells24.Item.phbsplSleetStorm
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithP
+        - Compendium.bb1e.spells24.Item.phbsplSummonFey0
+        - Compendium.bb1e.spells24.Item.phbsplWaterBreat
+        - Compendium.bb1e.spells24.Item.phbsplWaterWalk0
+        - Compendium.bb1e.spells24.Item.phbsplWindWall00
+        - Compendium.bb1e.spells24.Item.phbsplBlight0000
+        - Compendium.bb1e.spells24.Item.phbsplCharmMonst
+        - Compendium.bb1e.spells24.Item.phbsplConfusion0
+        - Compendium.bb1e.spells24.Item.phbsplConjureMin
+        - Compendium.bb1e.spells24.Item.phbsplConjureWoo
+        - Compendium.bb1e.spells24.Item.phbsplControlWat
+        - Compendium.bb1e.spells24.Item.phbsplDivination
+        - Compendium.bb1e.spells24.Item.phbsplDominateBe
+        - Compendium.bb1e.spells24.Item.phbsplFireShield
+        - Compendium.bb1e.spells24.Item.phbsplFountofMoo
+        - Compendium.bb1e.spells24.Item.phbsplFreedomofM
+        - Compendium.bb1e.spells24.Item.phbsplGiantInsec
+        - Compendium.bb1e.spells24.Item.phbsplGraspingVi
+        - Compendium.bb1e.spells24.Item.phbsplHallucinat
+        - Compendium.bb1e.spells24.Item.phbsplIceStorm00
+        - Compendium.bb1e.spells24.Item.phbsplLocateCrea
+        - Compendium.bb1e.spells24.Item.phbsplPolymorph0
+        - Compendium.bb1e.spells24.Item.phbsplStoneShape
+        - Compendium.bb1e.spells24.Item.phbsplStoneskin0
+        - Compendium.bb1e.spells24.Item.phbsplSummonElem
+        - Compendium.bb1e.spells24.Item.phbsplWallofFire
+        - Compendium.bb1e.spells24.Item.phbsplAntilifeSh
+        - Compendium.bb1e.spells24.Item.phbsplAwaken0000
+        - Compendium.bb1e.spells24.Item.phbsplCommunewit
+        - Compendium.bb1e.spells24.Item.phbsplConeofCold
+        - Compendium.bb1e.spells24.Item.phbsplConjureEle
+        - Compendium.bb1e.spells24.Item.phbsplContagion0
+        - Compendium.bb1e.spells24.Item.phbsplGeas000000
+        - Compendium.bb1e.spells24.Item.phbsplGreaterRes
+        - Compendium.bb1e.spells24.Item.phbsplInsectPlag
+        - Compendium.bb1e.spells24.Item.phbsplMassCureWo
+        - Compendium.bb1e.spells24.Item.phbsplPlanarBind
+        - Compendium.bb1e.spells24.Item.phbsplReincarnat
+        - Compendium.bb1e.spells24.Item.phbsplScrying000
+        - Compendium.bb1e.spells24.Item.phbsplTreeStride
+        - Compendium.bb1e.spells24.Item.phbsplWallofSton
+        - Compendium.bb1e.spells24.Item.phbsplConjureFey
+        - Compendium.bb1e.spells24.Item.phbsplFindthePat
+        - Compendium.bb1e.spells24.Item.phbsplFleshtoSto
+        - Compendium.bb1e.spells24.Item.phbsplHeal000000
+        - Compendium.bb1e.spells24.Item.phbsplHeroesFeas
+        - Compendium.bb1e.spells24.Item.phbsplMoveEarth0
+        - Compendium.bb1e.spells24.Item.phbsplSunbeam000
+        - Compendium.bb1e.spells24.Item.phbsplTransportv
+        - Compendium.bb1e.spells24.Item.phbsplWallofThor
+        - Compendium.bb1e.spells24.Item.phbsplWindWalk00
+        - Compendium.bb1e.spells24.Item.phbsplFireStorm0
+        - Compendium.bb1e.spells24.Item.phbsplMirageArca
+        - Compendium.bb1e.spells24.Item.phbsplPlaneShift
+        - Compendium.bb1e.spells24.Item.phbsplRegenerate
+        - Compendium.bb1e.spells24.Item.phbsplReverseGra
+        - Compendium.bb1e.spells24.Item.phbsplSymbol0000
+        - Compendium.bb1e.spells24.Item.phbsplAnimalShap
+        - Compendium.bb1e.spells24.Item.phbsplAntipathyS
+        - Compendium.bb1e.spells24.Item.phbsplBefuddleme
+        - Compendium.bb1e.spells24.Item.phbsplControlWea
+        - Compendium.bb1e.spells24.Item.phbsplEarthquake
+        - Compendium.bb1e.spells24.Item.phbsplIncendiary
+        - Compendium.bb1e.spells24.Item.phbsplSunburst00
+        - Compendium.bb1e.spells24.Item.phbsplTsunami000
+        - Compendium.bb1e.spells24.Item.phbsplForesight0
+        - Compendium.bb1e.spells24.Item.phbsplShapechang
+        - Compendium.bb1e.spells24.Item.phbsplStormofVen
+        - Compendium.bb1e.spells24.Item.phbsplTrueResurr
+        - Compendium.bb1e.spells24.Item.phbEvilAndGoodPr
+        - Compendium.bb1e.spells24.Item.phbProtectionFro
       unlinkedSpells: []
       identifier: druid
     title:
@@ -1491,16 +1491,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.2.0
       createdTime: null
       modifiedTime: 1736029667480
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.LhvuDQEyrCdg5EfU'
@@ -1514,57 +1514,57 @@ pages:
       description:
         value: ''
       spells:
-        - Compendium.dnd5e.spells24.Item.phbsplBless00000
-        - Compendium.dnd5e.spells24.Item.phbsplCommand000
-        - Compendium.dnd5e.spells24.Item.phbsplCompelledD
-        - Compendium.dnd5e.spells24.Item.phbsplCureWounds
-        - Compendium.dnd5e.spells24.Item.phbsplDetectEvil
-        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
-        - Compendium.dnd5e.spells24.Item.phbsplDetectPois
-        - Compendium.dnd5e.spells24.Item.phbsplDivineFavo
-        - Compendium.dnd5e.spells24.Item.phbsplDivineSmit
-        - Compendium.dnd5e.spells24.Item.phbsplHeroism000
-        - Compendium.dnd5e.spells24.Item.phbsplPurifyFood
-        - Compendium.dnd5e.spells24.Item.phbsplSearingSmi
-        - Compendium.dnd5e.spells24.Item.phbsplShieldofFa
-        - Compendium.dnd5e.spells24.Item.phbsplThunderous
-        - Compendium.dnd5e.spells24.Item.phbsplWrathfulSm
-        - Compendium.dnd5e.spells24.Item.phbsplAid0000000
-        - Compendium.dnd5e.spells24.Item.phbsplFindSteed0
-        - Compendium.dnd5e.spells24.Item.phbsplGentleRepo
-        - Compendium.dnd5e.spells24.Item.phbsplLesserRest
-        - Compendium.dnd5e.spells24.Item.phbsplLocateObje
-        - Compendium.dnd5e.spells24.Item.phbsplMagicWeapo
-        - Compendium.dnd5e.spells24.Item.phbsplPrayerofHe
-        - Compendium.dnd5e.spells24.Item.phbsplProtection
-        - Compendium.dnd5e.spells24.Item.phbsplShiningSmi
-        - Compendium.dnd5e.spells24.Item.phbsplWardingBon
-        - Compendium.dnd5e.spells24.Item.phbsplZoneofTrut
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofVita
-        - Compendium.dnd5e.spells24.Item.phbsplBlindingSm
-        - Compendium.dnd5e.spells24.Item.phbsplCreateFood
-        - Compendium.dnd5e.spells24.Item.phbsplCrusadersM
-        - Compendium.dnd5e.spells24.Item.phbsplDaylight00
-        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
-        - Compendium.dnd5e.spells24.Item.phbsplElementalW
-        - Compendium.dnd5e.spells24.Item.phbsplMagicCircl
-        - Compendium.dnd5e.spells24.Item.phbsplRemoveCurs
-        - Compendium.dnd5e.spells24.Item.phbsplRevivify00
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofLife
-        - Compendium.dnd5e.spells24.Item.phbsplAuraofPuri
-        - Compendium.dnd5e.spells24.Item.phbsplBanishment
-        - Compendium.dnd5e.spells24.Item.phbsplDeathWard0
-        - Compendium.dnd5e.spells24.Item.phbsplLocateCrea
-        - Compendium.dnd5e.spells24.Item.phbsplStaggering
-        - Compendium.dnd5e.spells24.Item.phbsplBanishingS
-        - Compendium.dnd5e.spells24.Item.phbsplCircleofPo
-        - Compendium.dnd5e.spells24.Item.phbsplDestructiv
-        - Compendium.dnd5e.spells24.Item.phbsplDispelEvil
-        - Compendium.dnd5e.spells24.Item.phbsplGeas000000
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterRes
-        - Compendium.dnd5e.spells24.Item.phbsplRaiseDead0
-        - Compendium.dnd5e.spells24.Item.phbsplSummonCele
-        - Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr
+        - Compendium.bb1e.spells24.Item.phbsplBless00000
+        - Compendium.bb1e.spells24.Item.phbsplCommand000
+        - Compendium.bb1e.spells24.Item.phbsplCompelledD
+        - Compendium.bb1e.spells24.Item.phbsplCureWounds
+        - Compendium.bb1e.spells24.Item.phbsplDetectEvil
+        - Compendium.bb1e.spells24.Item.phbsplDetectMagi
+        - Compendium.bb1e.spells24.Item.phbsplDetectPois
+        - Compendium.bb1e.spells24.Item.phbsplDivineFavo
+        - Compendium.bb1e.spells24.Item.phbsplDivineSmit
+        - Compendium.bb1e.spells24.Item.phbsplHeroism000
+        - Compendium.bb1e.spells24.Item.phbsplPurifyFood
+        - Compendium.bb1e.spells24.Item.phbsplSearingSmi
+        - Compendium.bb1e.spells24.Item.phbsplShieldofFa
+        - Compendium.bb1e.spells24.Item.phbsplThunderous
+        - Compendium.bb1e.spells24.Item.phbsplWrathfulSm
+        - Compendium.bb1e.spells24.Item.phbsplAid0000000
+        - Compendium.bb1e.spells24.Item.phbsplFindSteed0
+        - Compendium.bb1e.spells24.Item.phbsplGentleRepo
+        - Compendium.bb1e.spells24.Item.phbsplLesserRest
+        - Compendium.bb1e.spells24.Item.phbsplLocateObje
+        - Compendium.bb1e.spells24.Item.phbsplMagicWeapo
+        - Compendium.bb1e.spells24.Item.phbsplPrayerofHe
+        - Compendium.bb1e.spells24.Item.phbsplProtection
+        - Compendium.bb1e.spells24.Item.phbsplShiningSmi
+        - Compendium.bb1e.spells24.Item.phbsplWardingBon
+        - Compendium.bb1e.spells24.Item.phbsplZoneofTrut
+        - Compendium.bb1e.spells24.Item.phbsplAuraofVita
+        - Compendium.bb1e.spells24.Item.phbsplBlindingSm
+        - Compendium.bb1e.spells24.Item.phbsplCreateFood
+        - Compendium.bb1e.spells24.Item.phbsplCrusadersM
+        - Compendium.bb1e.spells24.Item.phbsplDaylight00
+        - Compendium.bb1e.spells24.Item.phbsplDispelMagi
+        - Compendium.bb1e.spells24.Item.phbsplElementalW
+        - Compendium.bb1e.spells24.Item.phbsplMagicCircl
+        - Compendium.bb1e.spells24.Item.phbsplRemoveCurs
+        - Compendium.bb1e.spells24.Item.phbsplRevivify00
+        - Compendium.bb1e.spells24.Item.phbsplAuraofLife
+        - Compendium.bb1e.spells24.Item.phbsplAuraofPuri
+        - Compendium.bb1e.spells24.Item.phbsplBanishment
+        - Compendium.bb1e.spells24.Item.phbsplDeathWard0
+        - Compendium.bb1e.spells24.Item.phbsplLocateCrea
+        - Compendium.bb1e.spells24.Item.phbsplStaggering
+        - Compendium.bb1e.spells24.Item.phbsplBanishingS
+        - Compendium.bb1e.spells24.Item.phbsplCircleofPo
+        - Compendium.bb1e.spells24.Item.phbsplDestructiv
+        - Compendium.bb1e.spells24.Item.phbsplDispelEvil
+        - Compendium.bb1e.spells24.Item.phbsplGeas000000
+        - Compendium.bb1e.spells24.Item.phbsplGreaterRes
+        - Compendium.bb1e.spells24.Item.phbsplRaiseDead0
+        - Compendium.bb1e.spells24.Item.phbsplSummonCele
+        - Compendium.bb1e.spells24.Item.phbEvilAndGoodPr
       unlinkedSpells: []
       identifier: paladin
     title:
@@ -1580,16 +1580,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.2.0
       createdTime: null
       modifiedTime: 1736029671624
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.8yD9Jgp404hfZ9ie'
@@ -1603,67 +1603,67 @@ pages:
       description:
         value: ''
       spells:
-        - Compendium.dnd5e.spells24.Item.phbsplAlarm00000
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalFrie
-        - Compendium.dnd5e.spells24.Item.phbsplCureWounds
-        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
-        - Compendium.dnd5e.spells24.Item.phbsplDetectPois
-        - Compendium.dnd5e.spells24.Item.phbsplEnsnaringS
-        - Compendium.dnd5e.spells24.Item.phbsplEntangle00
-        - Compendium.dnd5e.spells24.Item.phbsplFogCloud00
-        - Compendium.dnd5e.spells24.Item.phbsplGoodberry0
-        - Compendium.dnd5e.spells24.Item.phbsplHailofThor
-        - Compendium.dnd5e.spells24.Item.phbsplHuntersMar
-        - Compendium.dnd5e.spells24.Item.phbsplJump000000
-        - Compendium.dnd5e.spells24.Item.phbsplLongstride
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithA
-        - Compendium.dnd5e.spells24.Item.phbsplAid0000000
-        - Compendium.dnd5e.spells24.Item.phbsplAnimalMess
-        - Compendium.dnd5e.spells24.Item.phbsplBarkskin00
-        - Compendium.dnd5e.spells24.Item.phbsplBeastSense
-        - Compendium.dnd5e.spells24.Item.phbsplCordonofAr
-        - Compendium.dnd5e.spells24.Item.phbsplDarkvision
-        - Compendium.dnd5e.spells24.Item.phbsplEnhanceAbi
-        - Compendium.dnd5e.spells24.Item.phbsplFindTraps0
-        - Compendium.dnd5e.spells24.Item.phbsplGustofWind
-        - Compendium.dnd5e.spells24.Item.phbsplLesserRest
-        - Compendium.dnd5e.spells24.Item.phbsplLocateAnim
-        - Compendium.dnd5e.spells24.Item.phbsplLocateObje
-        - Compendium.dnd5e.spells24.Item.phbsplMagicWeapo
-        - Compendium.dnd5e.spells24.Item.phbsplPasswithou
-        - Compendium.dnd5e.spells24.Item.phbsplProtection
-        - Compendium.dnd5e.spells24.Item.phbsplSilence000
-        - Compendium.dnd5e.spells24.Item.phbsplSpikeGrowt
-        - Compendium.dnd5e.spells24.Item.phbsplSummonBeas
-        - Compendium.dnd5e.spells24.Item.phbsplConjureAni
-        - Compendium.dnd5e.spells24.Item.phbsplConjureBar
-        - Compendium.dnd5e.spells24.Item.phbsplDaylight00
-        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
-        - Compendium.dnd5e.spells24.Item.phbsplElementalW
-        - Compendium.dnd5e.spells24.Item.phbsplLightningA
-        - Compendium.dnd5e.spells24.Item.phbsplMeldintoSt
-        - Compendium.dnd5e.spells24.Item.phbsplNondetecti
-        - Compendium.dnd5e.spells24.Item.phbsplPlantGrowt
-        - Compendium.dnd5e.spells24.Item.phbsplRevivify00
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithP
-        - Compendium.dnd5e.spells24.Item.phbsplSummonFey0
-        - Compendium.dnd5e.spells24.Item.phbsplWaterBreat
-        - Compendium.dnd5e.spells24.Item.phbsplWaterWalk0
-        - Compendium.dnd5e.spells24.Item.phbsplWindWall00
-        - Compendium.dnd5e.spells24.Item.phbsplConjureWoo
-        - Compendium.dnd5e.spells24.Item.phbsplDominateBe
-        - Compendium.dnd5e.spells24.Item.phbsplFreedomofM
-        - Compendium.dnd5e.spells24.Item.phbsplGraspingVi
-        - Compendium.dnd5e.spells24.Item.phbsplLocateCrea
-        - Compendium.dnd5e.spells24.Item.phbsplStoneskin0
-        - Compendium.dnd5e.spells24.Item.phbsplSummonElem
-        - Compendium.dnd5e.spells24.Item.phbsplCommunewit
-        - Compendium.dnd5e.spells24.Item.phbsplConjureVol
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterRes
-        - Compendium.dnd5e.spells24.Item.phbsplSteelWindS
-        - Compendium.dnd5e.spells24.Item.phbsplSwiftQuive
-        - Compendium.dnd5e.spells24.Item.phbsplTreeStride
-        - Compendium.dnd5e.spells24.Item.phbProtectionFro
+        - Compendium.bb1e.spells24.Item.phbsplAlarm00000
+        - Compendium.bb1e.spells24.Item.phbsplAnimalFrie
+        - Compendium.bb1e.spells24.Item.phbsplCureWounds
+        - Compendium.bb1e.spells24.Item.phbsplDetectMagi
+        - Compendium.bb1e.spells24.Item.phbsplDetectPois
+        - Compendium.bb1e.spells24.Item.phbsplEnsnaringS
+        - Compendium.bb1e.spells24.Item.phbsplEntangle00
+        - Compendium.bb1e.spells24.Item.phbsplFogCloud00
+        - Compendium.bb1e.spells24.Item.phbsplGoodberry0
+        - Compendium.bb1e.spells24.Item.phbsplHailofThor
+        - Compendium.bb1e.spells24.Item.phbsplHuntersMar
+        - Compendium.bb1e.spells24.Item.phbsplJump000000
+        - Compendium.bb1e.spells24.Item.phbsplLongstride
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithA
+        - Compendium.bb1e.spells24.Item.phbsplAid0000000
+        - Compendium.bb1e.spells24.Item.phbsplAnimalMess
+        - Compendium.bb1e.spells24.Item.phbsplBarkskin00
+        - Compendium.bb1e.spells24.Item.phbsplBeastSense
+        - Compendium.bb1e.spells24.Item.phbsplCordonofAr
+        - Compendium.bb1e.spells24.Item.phbsplDarkvision
+        - Compendium.bb1e.spells24.Item.phbsplEnhanceAbi
+        - Compendium.bb1e.spells24.Item.phbsplFindTraps0
+        - Compendium.bb1e.spells24.Item.phbsplGustofWind
+        - Compendium.bb1e.spells24.Item.phbsplLesserRest
+        - Compendium.bb1e.spells24.Item.phbsplLocateAnim
+        - Compendium.bb1e.spells24.Item.phbsplLocateObje
+        - Compendium.bb1e.spells24.Item.phbsplMagicWeapo
+        - Compendium.bb1e.spells24.Item.phbsplPasswithou
+        - Compendium.bb1e.spells24.Item.phbsplProtection
+        - Compendium.bb1e.spells24.Item.phbsplSilence000
+        - Compendium.bb1e.spells24.Item.phbsplSpikeGrowt
+        - Compendium.bb1e.spells24.Item.phbsplSummonBeas
+        - Compendium.bb1e.spells24.Item.phbsplConjureAni
+        - Compendium.bb1e.spells24.Item.phbsplConjureBar
+        - Compendium.bb1e.spells24.Item.phbsplDaylight00
+        - Compendium.bb1e.spells24.Item.phbsplDispelMagi
+        - Compendium.bb1e.spells24.Item.phbsplElementalW
+        - Compendium.bb1e.spells24.Item.phbsplLightningA
+        - Compendium.bb1e.spells24.Item.phbsplMeldintoSt
+        - Compendium.bb1e.spells24.Item.phbsplNondetecti
+        - Compendium.bb1e.spells24.Item.phbsplPlantGrowt
+        - Compendium.bb1e.spells24.Item.phbsplRevivify00
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithP
+        - Compendium.bb1e.spells24.Item.phbsplSummonFey0
+        - Compendium.bb1e.spells24.Item.phbsplWaterBreat
+        - Compendium.bb1e.spells24.Item.phbsplWaterWalk0
+        - Compendium.bb1e.spells24.Item.phbsplWindWall00
+        - Compendium.bb1e.spells24.Item.phbsplConjureWoo
+        - Compendium.bb1e.spells24.Item.phbsplDominateBe
+        - Compendium.bb1e.spells24.Item.phbsplFreedomofM
+        - Compendium.bb1e.spells24.Item.phbsplGraspingVi
+        - Compendium.bb1e.spells24.Item.phbsplLocateCrea
+        - Compendium.bb1e.spells24.Item.phbsplStoneskin0
+        - Compendium.bb1e.spells24.Item.phbsplSummonElem
+        - Compendium.bb1e.spells24.Item.phbsplCommunewit
+        - Compendium.bb1e.spells24.Item.phbsplConjureVol
+        - Compendium.bb1e.spells24.Item.phbsplGreaterRes
+        - Compendium.bb1e.spells24.Item.phbsplSteelWindS
+        - Compendium.bb1e.spells24.Item.phbsplSwiftQuive
+        - Compendium.bb1e.spells24.Item.phbsplTreeStride
+        - Compendium.bb1e.spells24.Item.phbProtectionFro
       unlinkedSpells: []
       identifier: ranger
     title:
@@ -1679,16 +1679,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.2.0
       createdTime: null
       modifiedTime: 1736029676902
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.5HnIk6HsrSxkvkz5'
@@ -1702,156 +1702,156 @@ pages:
       description:
         value: ''
       spells:
-        - Compendium.dnd5e.spells24.Item.phbPhantasmalFor
-        - Compendium.dnd5e.spells24.Item.phbProtectionFro
-        - Compendium.dnd5e.spells24.Item.phbArcaneGate000
-        - Compendium.dnd5e.spells24.Item.phbsplAcidSplash
-        - Compendium.dnd5e.spells24.Item.phbsplBladeWard0
-        - Compendium.dnd5e.spells24.Item.phbsplChillTouch
-        - Compendium.dnd5e.spells24.Item.phbsplDancingLig
-        - Compendium.dnd5e.spells24.Item.phbsplElementali
-        - Compendium.dnd5e.spells24.Item.phbsplFireBolt00
-        - Compendium.dnd5e.spells24.Item.phbsplFriends000
-        - Compendium.dnd5e.spells24.Item.phbsplLight00000
-        - Compendium.dnd5e.spells24.Item.phbsplMageHand00
-        - Compendium.dnd5e.spells24.Item.phbsplMending000
-        - Compendium.dnd5e.spells24.Item.phbsplMessage000
-        - Compendium.dnd5e.spells24.Item.phbsplMindSliver
-        - Compendium.dnd5e.spells24.Item.phbsplMinorIllus
-        - Compendium.dnd5e.spells24.Item.phbsplPoisonSpra
-        - Compendium.dnd5e.spells24.Item.phbsplPrestidigi
-        - Compendium.dnd5e.spells24.Item.phbsplRayofFrost
-        - Compendium.dnd5e.spells24.Item.phbsplShockingGr
-        - Compendium.dnd5e.spells24.Item.phbsplSorcerousB
-        - Compendium.dnd5e.spells24.Item.phbsplThundercla
-        - Compendium.dnd5e.spells24.Item.phbsplTrueStrike
-        - Compendium.dnd5e.spells24.Item.phbsplBurningHan
-        - Compendium.dnd5e.spells24.Item.phbsplCharmPerso
-        - Compendium.dnd5e.spells24.Item.phbsplChromaticO
-        - Compendium.dnd5e.spells24.Item.phbsplColorSpray
-        - Compendium.dnd5e.spells24.Item.phbsplComprehend
-        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
-        - Compendium.dnd5e.spells24.Item.phbsplDisguiseSe
-        - Compendium.dnd5e.spells24.Item.phbsplExpeditiou
-        - Compendium.dnd5e.spells24.Item.phbsplFalseLife0
-        - Compendium.dnd5e.spells24.Item.phbsplFeatherFal
-        - Compendium.dnd5e.spells24.Item.phbsplFogCloud00
-        - Compendium.dnd5e.spells24.Item.phbsplGrease0000
-        - Compendium.dnd5e.spells24.Item.phbsplIceKnife00
-        - Compendium.dnd5e.spells24.Item.phbsplJump000000
-        - Compendium.dnd5e.spells24.Item.phbsplMageArmor0
-        - Compendium.dnd5e.spells24.Item.phbsplMagicMissi
-        - Compendium.dnd5e.spells24.Item.phbsplRayofSickn
-        - Compendium.dnd5e.spells24.Item.phbsplShield0000
-        - Compendium.dnd5e.spells24.Item.phbsplSilentImag
-        - Compendium.dnd5e.spells24.Item.phbsplSleep00000
-        - Compendium.dnd5e.spells24.Item.phbsplThunderwav
-        - Compendium.dnd5e.spells24.Item.phbsplWitchBolt0
-        - Compendium.dnd5e.spells24.Item.phbsplAlterSelf0
-        - Compendium.dnd5e.spells24.Item.phbsplArcaneVigo
-        - Compendium.dnd5e.spells24.Item.phbsplBlindnessD
-        - Compendium.dnd5e.spells24.Item.phbsplBlur000000
-        - Compendium.dnd5e.spells24.Item.phbsplCloudofDag
-        - Compendium.dnd5e.spells24.Item.phbsplCrownofMad
-        - Compendium.dnd5e.spells24.Item.phbsplDarkness00
-        - Compendium.dnd5e.spells24.Item.phbsplDarkvision
-        - Compendium.dnd5e.spells24.Item.phbsplDetectThou
-        - Compendium.dnd5e.spells24.Item.phbsplDragonsBre
-        - Compendium.dnd5e.spells24.Item.phbsplEnhanceAbi
-        - Compendium.dnd5e.spells24.Item.phbsplEnlargeRed
-        - Compendium.dnd5e.spells24.Item.phbsplFlameBlade
-        - Compendium.dnd5e.spells24.Item.phbsplFlamingSph
-        - Compendium.dnd5e.spells24.Item.phbsplGustofWind
-        - Compendium.dnd5e.spells24.Item.phbsplHoldPerson
-        - Compendium.dnd5e.spells24.Item.phbsplInvisibili
-        - Compendium.dnd5e.spells24.Item.phbsplKnock00000
-        - Compendium.dnd5e.spells24.Item.phbsplLevitate00
-        - Compendium.dnd5e.spells24.Item.phbsplMagicWeapo
-        - Compendium.dnd5e.spells24.Item.phbsplMindSpike0
-        - Compendium.dnd5e.spells24.Item.phbsplMirrorImag
-        - Compendium.dnd5e.spells24.Item.phbsplMistyStep0
-        - Compendium.dnd5e.spells24.Item.phbsplScorchingR
-        - Compendium.dnd5e.spells24.Item.phbsplSeeInvisib
-        - Compendium.dnd5e.spells24.Item.phbsplShatter000
-        - Compendium.dnd5e.spells24.Item.phbsplSpiderClim
-        - Compendium.dnd5e.spells24.Item.phbsplSuggestion
-        - Compendium.dnd5e.spells24.Item.phbsplWeb0000000
-        - Compendium.dnd5e.spells24.Item.phbsplBlink00000
-        - Compendium.dnd5e.spells24.Item.phbsplClairvoyan
-        - Compendium.dnd5e.spells24.Item.phbsplCounterspe
-        - Compendium.dnd5e.spells24.Item.phbsplDaylight00
-        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
-        - Compendium.dnd5e.spells24.Item.phbsplFear000000
-        - Compendium.dnd5e.spells24.Item.phbsplFireball00
-        - Compendium.dnd5e.spells24.Item.phbsplFly0000000
-        - Compendium.dnd5e.spells24.Item.phbsplGaseousFor
-        - Compendium.dnd5e.spells24.Item.phbsplHaste00000
-        - Compendium.dnd5e.spells24.Item.phbsplHypnoticPa
-        - Compendium.dnd5e.spells24.Item.phbsplLightningB
-        - Compendium.dnd5e.spells24.Item.phbsplMajorImage
-        - Compendium.dnd5e.spells24.Item.phbsplSleetStorm
-        - Compendium.dnd5e.spells24.Item.phbsplSlow000000
-        - Compendium.dnd5e.spells24.Item.phbsplStinkingCl
-        - Compendium.dnd5e.spells24.Item.phbsplTongues000
-        - Compendium.dnd5e.spells24.Item.phbsplVampiricTo
-        - Compendium.dnd5e.spells24.Item.phbsplWaterBreat
-        - Compendium.dnd5e.spells24.Item.phbsplWaterWalk0
-        - Compendium.dnd5e.spells24.Item.phbsplBanishment
-        - Compendium.dnd5e.spells24.Item.phbsplBlight0000
-        - Compendium.dnd5e.spells24.Item.phbsplCharmMonst
-        - Compendium.dnd5e.spells24.Item.phbsplConfusion0
-        - Compendium.dnd5e.spells24.Item.phbsplDimensionD
-        - Compendium.dnd5e.spells24.Item.phbsplDominateBe
-        - Compendium.dnd5e.spells24.Item.phbsplFireShield
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterInv
-        - Compendium.dnd5e.spells24.Item.phbsplIceStorm00
-        - Compendium.dnd5e.spells24.Item.phbsplPolymorph0
-        - Compendium.dnd5e.spells24.Item.phbsplStoneskin0
-        - Compendium.dnd5e.spells24.Item.phbsplVitriolicS
-        - Compendium.dnd5e.spells24.Item.phbsplWallofFire
-        - Compendium.dnd5e.spells24.Item.phbsplAnimateObj
-        - Compendium.dnd5e.spells24.Item.phbsplBigbysHand
-        - Compendium.dnd5e.spells24.Item.phbsplCloudkill0
-        - Compendium.dnd5e.spells24.Item.phbsplConeofCold
-        - Compendium.dnd5e.spells24.Item.phbsplCreation00
-        - Compendium.dnd5e.spells24.Item.phbsplDominatePe
-        - Compendium.dnd5e.spells24.Item.phbsplHoldMonste
-        - Compendium.dnd5e.spells24.Item.phbsplInsectPlag
-        - Compendium.dnd5e.spells24.Item.phbsplSeeming000
-        - Compendium.dnd5e.spells24.Item.phbsplSynapticSt
-        - Compendium.dnd5e.spells24.Item.phbsplTelekinesi
-        - Compendium.dnd5e.spells24.Item.phbsplTeleportat
-        - Compendium.dnd5e.spells24.Item.phbsplWallofSton
-        - Compendium.dnd5e.spells24.Item.phbsplChainLight
-        - Compendium.dnd5e.spells24.Item.phbsplCircleofDe
-        - Compendium.dnd5e.spells24.Item.phbsplDisintegra
-        - Compendium.dnd5e.spells24.Item.phbsplEyebite000
-        - Compendium.dnd5e.spells24.Item.phbsplFleshtoSto
-        - Compendium.dnd5e.spells24.Item.phbsplGlobeofInv
-        - Compendium.dnd5e.spells24.Item.phbsplMassSugges
-        - Compendium.dnd5e.spells24.Item.phbsplMoveEarth0
-        - Compendium.dnd5e.spells24.Item.phbsplOtilukesFr
-        - Compendium.dnd5e.spells24.Item.phbsplSunbeam000
-        - Compendium.dnd5e.spells24.Item.phbsplTrueSeeing
-        - Compendium.dnd5e.spells24.Item.phbsplDelayedBla
-        - Compendium.dnd5e.spells24.Item.phbsplEtherealne
-        - Compendium.dnd5e.spells24.Item.phbsplFingerofDe
-        - Compendium.dnd5e.spells24.Item.phbsplFireStorm0
-        - Compendium.dnd5e.spells24.Item.phbsplPlaneShift
-        - Compendium.dnd5e.spells24.Item.phbsplPrismaticS
-        - Compendium.dnd5e.spells24.Item.phbsplReverseGra
-        - Compendium.dnd5e.spells24.Item.phbsplTeleport00
-        - Compendium.dnd5e.spells24.Item.phbsplDemiplane0
-        - Compendium.dnd5e.spells24.Item.phbsplDominateMo
-        - Compendium.dnd5e.spells24.Item.phbsplEarthquake
-        - Compendium.dnd5e.spells24.Item.phbsplIncendiary
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordS
-        - Compendium.dnd5e.spells24.Item.phbsplSunburst00
-        - Compendium.dnd5e.spells24.Item.phbsplGate000000
-        - Compendium.dnd5e.spells24.Item.phbsplMeteorSwar
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordK
-        - Compendium.dnd5e.spells24.Item.phbsplTimeStop00
-        - Compendium.dnd5e.spells24.Item.phbsplWish000000
+        - Compendium.bb1e.spells24.Item.phbPhantasmalFor
+        - Compendium.bb1e.spells24.Item.phbProtectionFro
+        - Compendium.bb1e.spells24.Item.phbArcaneGate000
+        - Compendium.bb1e.spells24.Item.phbsplAcidSplash
+        - Compendium.bb1e.spells24.Item.phbsplBladeWard0
+        - Compendium.bb1e.spells24.Item.phbsplChillTouch
+        - Compendium.bb1e.spells24.Item.phbsplDancingLig
+        - Compendium.bb1e.spells24.Item.phbsplElementali
+        - Compendium.bb1e.spells24.Item.phbsplFireBolt00
+        - Compendium.bb1e.spells24.Item.phbsplFriends000
+        - Compendium.bb1e.spells24.Item.phbsplLight00000
+        - Compendium.bb1e.spells24.Item.phbsplMageHand00
+        - Compendium.bb1e.spells24.Item.phbsplMending000
+        - Compendium.bb1e.spells24.Item.phbsplMessage000
+        - Compendium.bb1e.spells24.Item.phbsplMindSliver
+        - Compendium.bb1e.spells24.Item.phbsplMinorIllus
+        - Compendium.bb1e.spells24.Item.phbsplPoisonSpra
+        - Compendium.bb1e.spells24.Item.phbsplPrestidigi
+        - Compendium.bb1e.spells24.Item.phbsplRayofFrost
+        - Compendium.bb1e.spells24.Item.phbsplShockingGr
+        - Compendium.bb1e.spells24.Item.phbsplSorcerousB
+        - Compendium.bb1e.spells24.Item.phbsplThundercla
+        - Compendium.bb1e.spells24.Item.phbsplTrueStrike
+        - Compendium.bb1e.spells24.Item.phbsplBurningHan
+        - Compendium.bb1e.spells24.Item.phbsplCharmPerso
+        - Compendium.bb1e.spells24.Item.phbsplChromaticO
+        - Compendium.bb1e.spells24.Item.phbsplColorSpray
+        - Compendium.bb1e.spells24.Item.phbsplComprehend
+        - Compendium.bb1e.spells24.Item.phbsplDetectMagi
+        - Compendium.bb1e.spells24.Item.phbsplDisguiseSe
+        - Compendium.bb1e.spells24.Item.phbsplExpeditiou
+        - Compendium.bb1e.spells24.Item.phbsplFalseLife0
+        - Compendium.bb1e.spells24.Item.phbsplFeatherFal
+        - Compendium.bb1e.spells24.Item.phbsplFogCloud00
+        - Compendium.bb1e.spells24.Item.phbsplGrease0000
+        - Compendium.bb1e.spells24.Item.phbsplIceKnife00
+        - Compendium.bb1e.spells24.Item.phbsplJump000000
+        - Compendium.bb1e.spells24.Item.phbsplMageArmor0
+        - Compendium.bb1e.spells24.Item.phbsplMagicMissi
+        - Compendium.bb1e.spells24.Item.phbsplRayofSickn
+        - Compendium.bb1e.spells24.Item.phbsplShield0000
+        - Compendium.bb1e.spells24.Item.phbsplSilentImag
+        - Compendium.bb1e.spells24.Item.phbsplSleep00000
+        - Compendium.bb1e.spells24.Item.phbsplThunderwav
+        - Compendium.bb1e.spells24.Item.phbsplWitchBolt0
+        - Compendium.bb1e.spells24.Item.phbsplAlterSelf0
+        - Compendium.bb1e.spells24.Item.phbsplArcaneVigo
+        - Compendium.bb1e.spells24.Item.phbsplBlindnessD
+        - Compendium.bb1e.spells24.Item.phbsplBlur000000
+        - Compendium.bb1e.spells24.Item.phbsplCloudofDag
+        - Compendium.bb1e.spells24.Item.phbsplCrownofMad
+        - Compendium.bb1e.spells24.Item.phbsplDarkness00
+        - Compendium.bb1e.spells24.Item.phbsplDarkvision
+        - Compendium.bb1e.spells24.Item.phbsplDetectThou
+        - Compendium.bb1e.spells24.Item.phbsplDragonsBre
+        - Compendium.bb1e.spells24.Item.phbsplEnhanceAbi
+        - Compendium.bb1e.spells24.Item.phbsplEnlargeRed
+        - Compendium.bb1e.spells24.Item.phbsplFlameBlade
+        - Compendium.bb1e.spells24.Item.phbsplFlamingSph
+        - Compendium.bb1e.spells24.Item.phbsplGustofWind
+        - Compendium.bb1e.spells24.Item.phbsplHoldPerson
+        - Compendium.bb1e.spells24.Item.phbsplInvisibili
+        - Compendium.bb1e.spells24.Item.phbsplKnock00000
+        - Compendium.bb1e.spells24.Item.phbsplLevitate00
+        - Compendium.bb1e.spells24.Item.phbsplMagicWeapo
+        - Compendium.bb1e.spells24.Item.phbsplMindSpike0
+        - Compendium.bb1e.spells24.Item.phbsplMirrorImag
+        - Compendium.bb1e.spells24.Item.phbsplMistyStep0
+        - Compendium.bb1e.spells24.Item.phbsplScorchingR
+        - Compendium.bb1e.spells24.Item.phbsplSeeInvisib
+        - Compendium.bb1e.spells24.Item.phbsplShatter000
+        - Compendium.bb1e.spells24.Item.phbsplSpiderClim
+        - Compendium.bb1e.spells24.Item.phbsplSuggestion
+        - Compendium.bb1e.spells24.Item.phbsplWeb0000000
+        - Compendium.bb1e.spells24.Item.phbsplBlink00000
+        - Compendium.bb1e.spells24.Item.phbsplClairvoyan
+        - Compendium.bb1e.spells24.Item.phbsplCounterspe
+        - Compendium.bb1e.spells24.Item.phbsplDaylight00
+        - Compendium.bb1e.spells24.Item.phbsplDispelMagi
+        - Compendium.bb1e.spells24.Item.phbsplFear000000
+        - Compendium.bb1e.spells24.Item.phbsplFireball00
+        - Compendium.bb1e.spells24.Item.phbsplFly0000000
+        - Compendium.bb1e.spells24.Item.phbsplGaseousFor
+        - Compendium.bb1e.spells24.Item.phbsplHaste00000
+        - Compendium.bb1e.spells24.Item.phbsplHypnoticPa
+        - Compendium.bb1e.spells24.Item.phbsplLightningB
+        - Compendium.bb1e.spells24.Item.phbsplMajorImage
+        - Compendium.bb1e.spells24.Item.phbsplSleetStorm
+        - Compendium.bb1e.spells24.Item.phbsplSlow000000
+        - Compendium.bb1e.spells24.Item.phbsplStinkingCl
+        - Compendium.bb1e.spells24.Item.phbsplTongues000
+        - Compendium.bb1e.spells24.Item.phbsplVampiricTo
+        - Compendium.bb1e.spells24.Item.phbsplWaterBreat
+        - Compendium.bb1e.spells24.Item.phbsplWaterWalk0
+        - Compendium.bb1e.spells24.Item.phbsplBanishment
+        - Compendium.bb1e.spells24.Item.phbsplBlight0000
+        - Compendium.bb1e.spells24.Item.phbsplCharmMonst
+        - Compendium.bb1e.spells24.Item.phbsplConfusion0
+        - Compendium.bb1e.spells24.Item.phbsplDimensionD
+        - Compendium.bb1e.spells24.Item.phbsplDominateBe
+        - Compendium.bb1e.spells24.Item.phbsplFireShield
+        - Compendium.bb1e.spells24.Item.phbsplGreaterInv
+        - Compendium.bb1e.spells24.Item.phbsplIceStorm00
+        - Compendium.bb1e.spells24.Item.phbsplPolymorph0
+        - Compendium.bb1e.spells24.Item.phbsplStoneskin0
+        - Compendium.bb1e.spells24.Item.phbsplVitriolicS
+        - Compendium.bb1e.spells24.Item.phbsplWallofFire
+        - Compendium.bb1e.spells24.Item.phbsplAnimateObj
+        - Compendium.bb1e.spells24.Item.phbsplBigbysHand
+        - Compendium.bb1e.spells24.Item.phbsplCloudkill0
+        - Compendium.bb1e.spells24.Item.phbsplConeofCold
+        - Compendium.bb1e.spells24.Item.phbsplCreation00
+        - Compendium.bb1e.spells24.Item.phbsplDominatePe
+        - Compendium.bb1e.spells24.Item.phbsplHoldMonste
+        - Compendium.bb1e.spells24.Item.phbsplInsectPlag
+        - Compendium.bb1e.spells24.Item.phbsplSeeming000
+        - Compendium.bb1e.spells24.Item.phbsplSynapticSt
+        - Compendium.bb1e.spells24.Item.phbsplTelekinesi
+        - Compendium.bb1e.spells24.Item.phbsplTeleportat
+        - Compendium.bb1e.spells24.Item.phbsplWallofSton
+        - Compendium.bb1e.spells24.Item.phbsplChainLight
+        - Compendium.bb1e.spells24.Item.phbsplCircleofDe
+        - Compendium.bb1e.spells24.Item.phbsplDisintegra
+        - Compendium.bb1e.spells24.Item.phbsplEyebite000
+        - Compendium.bb1e.spells24.Item.phbsplFleshtoSto
+        - Compendium.bb1e.spells24.Item.phbsplGlobeofInv
+        - Compendium.bb1e.spells24.Item.phbsplMassSugges
+        - Compendium.bb1e.spells24.Item.phbsplMoveEarth0
+        - Compendium.bb1e.spells24.Item.phbsplOtilukesFr
+        - Compendium.bb1e.spells24.Item.phbsplSunbeam000
+        - Compendium.bb1e.spells24.Item.phbsplTrueSeeing
+        - Compendium.bb1e.spells24.Item.phbsplDelayedBla
+        - Compendium.bb1e.spells24.Item.phbsplEtherealne
+        - Compendium.bb1e.spells24.Item.phbsplFingerofDe
+        - Compendium.bb1e.spells24.Item.phbsplFireStorm0
+        - Compendium.bb1e.spells24.Item.phbsplPlaneShift
+        - Compendium.bb1e.spells24.Item.phbsplPrismaticS
+        - Compendium.bb1e.spells24.Item.phbsplReverseGra
+        - Compendium.bb1e.spells24.Item.phbsplTeleport00
+        - Compendium.bb1e.spells24.Item.phbsplDemiplane0
+        - Compendium.bb1e.spells24.Item.phbsplDominateMo
+        - Compendium.bb1e.spells24.Item.phbsplEarthquake
+        - Compendium.bb1e.spells24.Item.phbsplIncendiary
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordS
+        - Compendium.bb1e.spells24.Item.phbsplSunburst00
+        - Compendium.bb1e.spells24.Item.phbsplGate000000
+        - Compendium.bb1e.spells24.Item.phbsplMeteorSwar
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordK
+        - Compendium.bb1e.spells24.Item.phbsplTimeStop00
+        - Compendium.bb1e.spells24.Item.phbsplWish000000
       unlinkedSpells: []
       identifier: sorcerer
     title:
@@ -1867,16 +1867,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.2.0
       createdTime: null
       modifiedTime: 1736029681321
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.VfZ5mH2ZuyFq82Ga'
@@ -1890,97 +1890,97 @@ pages:
       description:
         value: ''
       spells:
-        - Compendium.dnd5e.spells24.Item.phbArcaneGate000
-        - Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr
-        - Compendium.dnd5e.spells24.Item.phbsplBladeWard0
-        - Compendium.dnd5e.spells24.Item.phbsplChillTouch
-        - Compendium.dnd5e.spells24.Item.phbsplEldritchBl
-        - Compendium.dnd5e.spells24.Item.phbsplFriends000
-        - Compendium.dnd5e.spells24.Item.phbsplMageHand00
-        - Compendium.dnd5e.spells24.Item.phbsplMindSliver
-        - Compendium.dnd5e.spells24.Item.phbsplMinorIllus
-        - Compendium.dnd5e.spells24.Item.phbsplPoisonSpra
-        - Compendium.dnd5e.spells24.Item.phbsplPrestidigi
-        - Compendium.dnd5e.spells24.Item.phbsplThundercla
-        - Compendium.dnd5e.spells24.Item.phbsplTolltheDea
-        - Compendium.dnd5e.spells24.Item.phbsplTrueStrike
-        - Compendium.dnd5e.spells24.Item.phbsplArmorofAga
-        - Compendium.dnd5e.spells24.Item.phbsplArmsofHada
-        - Compendium.dnd5e.spells24.Item.phbsplBane000000
-        - Compendium.dnd5e.spells24.Item.phbsplCharmPerso
-        - Compendium.dnd5e.spells24.Item.phbsplComprehend
-        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
-        - Compendium.dnd5e.spells24.Item.phbsplExpeditiou
-        - Compendium.dnd5e.spells24.Item.phbsplHellishReb
-        - Compendium.dnd5e.spells24.Item.phbsplHex0000000
-        - Compendium.dnd5e.spells24.Item.phbsplIllusorySc
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithA
-        - Compendium.dnd5e.spells24.Item.phbsplTashasHide
-        - Compendium.dnd5e.spells24.Item.phbsplUnseenServ
-        - Compendium.dnd5e.spells24.Item.phbsplWitchBolt0
-        - Compendium.dnd5e.spells24.Item.phbsplCloudofDag
-        - Compendium.dnd5e.spells24.Item.phbsplCrownofMad
-        - Compendium.dnd5e.spells24.Item.phbsplDarkness00
-        - Compendium.dnd5e.spells24.Item.phbsplEnthrall00
-        - Compendium.dnd5e.spells24.Item.phbsplHoldPerson
-        - Compendium.dnd5e.spells24.Item.phbsplInvisibili
-        - Compendium.dnd5e.spells24.Item.phbsplMindSpike0
-        - Compendium.dnd5e.spells24.Item.phbsplMirrorImag
-        - Compendium.dnd5e.spells24.Item.phbsplMistyStep0
-        - Compendium.dnd5e.spells24.Item.phbsplRayofEnfee
-        - Compendium.dnd5e.spells24.Item.phbsplSpiderClim
-        - Compendium.dnd5e.spells24.Item.phbsplSuggestion
-        - Compendium.dnd5e.spells24.Item.phbsplCounterspe
-        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
-        - Compendium.dnd5e.spells24.Item.phbsplFear000000
-        - Compendium.dnd5e.spells24.Item.phbsplFly0000000
-        - Compendium.dnd5e.spells24.Item.phbsplGaseousFor
-        - Compendium.dnd5e.spells24.Item.phbsplHungerofHa
-        - Compendium.dnd5e.spells24.Item.phbsplHypnoticPa
-        - Compendium.dnd5e.spells24.Item.phbsplMagicCircl
-        - Compendium.dnd5e.spells24.Item.phbsplMajorImage
-        - Compendium.dnd5e.spells24.Item.phbsplRemoveCurs
-        - Compendium.dnd5e.spells24.Item.phbsplSummonFey0
-        - Compendium.dnd5e.spells24.Item.phbsplSummonUnde
-        - Compendium.dnd5e.spells24.Item.phbsplTongues000
-        - Compendium.dnd5e.spells24.Item.phbsplVampiricTo
-        - Compendium.dnd5e.spells24.Item.phbsplBanishment
-        - Compendium.dnd5e.spells24.Item.phbsplBlight0000
-        - Compendium.dnd5e.spells24.Item.phbsplCharmMonst
-        - Compendium.dnd5e.spells24.Item.phbsplDimensionD
-        - Compendium.dnd5e.spells24.Item.phbsplHallucinat
-        - Compendium.dnd5e.spells24.Item.phbsplSummonAber
-        - Compendium.dnd5e.spells24.Item.phbsplContactOth
-        - Compendium.dnd5e.spells24.Item.phbsplDream00000
-        - Compendium.dnd5e.spells24.Item.phbsplHoldMonste
-        - Compendium.dnd5e.spells24.Item.phbsplJallarzisS
-        - Compendium.dnd5e.spells24.Item.phbsplMislead000
-        - Compendium.dnd5e.spells24.Item.phbsplPlanarBind
-        - Compendium.dnd5e.spells24.Item.phbsplScrying000
-        - Compendium.dnd5e.spells24.Item.phbsplSynapticSt
-        - Compendium.dnd5e.spells24.Item.phbsplTeleportat
-        - Compendium.dnd5e.spells24.Item.phbsplCircleofDe
-        - Compendium.dnd5e.spells24.Item.phbsplCreateUnde
-        - Compendium.dnd5e.spells24.Item.phbsplEyebite000
-        - Compendium.dnd5e.spells24.Item.phbsplSummonFien
-        - Compendium.dnd5e.spells24.Item.phbsplTashasBubb
-        - Compendium.dnd5e.spells24.Item.phbsplTrueSeeing
-        - Compendium.dnd5e.spells24.Item.phbsplEtherealne
-        - Compendium.dnd5e.spells24.Item.phbsplFingerofDe
-        - Compendium.dnd5e.spells24.Item.phbsplForcecage0
-        - Compendium.dnd5e.spells24.Item.phbsplPlaneShift
-        - Compendium.dnd5e.spells24.Item.phbsplBefuddleme
-        - Compendium.dnd5e.spells24.Item.phbsplDemiplane0
-        - Compendium.dnd5e.spells24.Item.phbsplDominateMo
-        - Compendium.dnd5e.spells24.Item.phbsplGlibness00
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordS
-        - Compendium.dnd5e.spells24.Item.phbsplAstralProj
-        - Compendium.dnd5e.spells24.Item.phbsplForesight0
-        - Compendium.dnd5e.spells24.Item.phbsplGate000000
-        - Compendium.dnd5e.spells24.Item.phbsplImprisonme
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordK
-        - Compendium.dnd5e.spells24.Item.phbsplTruePolymo
-        - Compendium.dnd5e.spells24.Item.phbsplWeird00000
+        - Compendium.bb1e.spells24.Item.phbArcaneGate000
+        - Compendium.bb1e.spells24.Item.phbEvilAndGoodPr
+        - Compendium.bb1e.spells24.Item.phbsplBladeWard0
+        - Compendium.bb1e.spells24.Item.phbsplChillTouch
+        - Compendium.bb1e.spells24.Item.phbsplEldritchBl
+        - Compendium.bb1e.spells24.Item.phbsplFriends000
+        - Compendium.bb1e.spells24.Item.phbsplMageHand00
+        - Compendium.bb1e.spells24.Item.phbsplMindSliver
+        - Compendium.bb1e.spells24.Item.phbsplMinorIllus
+        - Compendium.bb1e.spells24.Item.phbsplPoisonSpra
+        - Compendium.bb1e.spells24.Item.phbsplPrestidigi
+        - Compendium.bb1e.spells24.Item.phbsplThundercla
+        - Compendium.bb1e.spells24.Item.phbsplTolltheDea
+        - Compendium.bb1e.spells24.Item.phbsplTrueStrike
+        - Compendium.bb1e.spells24.Item.phbsplArmorofAga
+        - Compendium.bb1e.spells24.Item.phbsplArmsofHada
+        - Compendium.bb1e.spells24.Item.phbsplBane000000
+        - Compendium.bb1e.spells24.Item.phbsplCharmPerso
+        - Compendium.bb1e.spells24.Item.phbsplComprehend
+        - Compendium.bb1e.spells24.Item.phbsplDetectMagi
+        - Compendium.bb1e.spells24.Item.phbsplExpeditiou
+        - Compendium.bb1e.spells24.Item.phbsplHellishReb
+        - Compendium.bb1e.spells24.Item.phbsplHex0000000
+        - Compendium.bb1e.spells24.Item.phbsplIllusorySc
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithA
+        - Compendium.bb1e.spells24.Item.phbsplTashasHide
+        - Compendium.bb1e.spells24.Item.phbsplUnseenServ
+        - Compendium.bb1e.spells24.Item.phbsplWitchBolt0
+        - Compendium.bb1e.spells24.Item.phbsplCloudofDag
+        - Compendium.bb1e.spells24.Item.phbsplCrownofMad
+        - Compendium.bb1e.spells24.Item.phbsplDarkness00
+        - Compendium.bb1e.spells24.Item.phbsplEnthrall00
+        - Compendium.bb1e.spells24.Item.phbsplHoldPerson
+        - Compendium.bb1e.spells24.Item.phbsplInvisibili
+        - Compendium.bb1e.spells24.Item.phbsplMindSpike0
+        - Compendium.bb1e.spells24.Item.phbsplMirrorImag
+        - Compendium.bb1e.spells24.Item.phbsplMistyStep0
+        - Compendium.bb1e.spells24.Item.phbsplRayofEnfee
+        - Compendium.bb1e.spells24.Item.phbsplSpiderClim
+        - Compendium.bb1e.spells24.Item.phbsplSuggestion
+        - Compendium.bb1e.spells24.Item.phbsplCounterspe
+        - Compendium.bb1e.spells24.Item.phbsplDispelMagi
+        - Compendium.bb1e.spells24.Item.phbsplFear000000
+        - Compendium.bb1e.spells24.Item.phbsplFly0000000
+        - Compendium.bb1e.spells24.Item.phbsplGaseousFor
+        - Compendium.bb1e.spells24.Item.phbsplHungerofHa
+        - Compendium.bb1e.spells24.Item.phbsplHypnoticPa
+        - Compendium.bb1e.spells24.Item.phbsplMagicCircl
+        - Compendium.bb1e.spells24.Item.phbsplMajorImage
+        - Compendium.bb1e.spells24.Item.phbsplRemoveCurs
+        - Compendium.bb1e.spells24.Item.phbsplSummonFey0
+        - Compendium.bb1e.spells24.Item.phbsplSummonUnde
+        - Compendium.bb1e.spells24.Item.phbsplTongues000
+        - Compendium.bb1e.spells24.Item.phbsplVampiricTo
+        - Compendium.bb1e.spells24.Item.phbsplBanishment
+        - Compendium.bb1e.spells24.Item.phbsplBlight0000
+        - Compendium.bb1e.spells24.Item.phbsplCharmMonst
+        - Compendium.bb1e.spells24.Item.phbsplDimensionD
+        - Compendium.bb1e.spells24.Item.phbsplHallucinat
+        - Compendium.bb1e.spells24.Item.phbsplSummonAber
+        - Compendium.bb1e.spells24.Item.phbsplContactOth
+        - Compendium.bb1e.spells24.Item.phbsplDream00000
+        - Compendium.bb1e.spells24.Item.phbsplHoldMonste
+        - Compendium.bb1e.spells24.Item.phbsplJallarzisS
+        - Compendium.bb1e.spells24.Item.phbsplMislead000
+        - Compendium.bb1e.spells24.Item.phbsplPlanarBind
+        - Compendium.bb1e.spells24.Item.phbsplScrying000
+        - Compendium.bb1e.spells24.Item.phbsplSynapticSt
+        - Compendium.bb1e.spells24.Item.phbsplTeleportat
+        - Compendium.bb1e.spells24.Item.phbsplCircleofDe
+        - Compendium.bb1e.spells24.Item.phbsplCreateUnde
+        - Compendium.bb1e.spells24.Item.phbsplEyebite000
+        - Compendium.bb1e.spells24.Item.phbsplSummonFien
+        - Compendium.bb1e.spells24.Item.phbsplTashasBubb
+        - Compendium.bb1e.spells24.Item.phbsplTrueSeeing
+        - Compendium.bb1e.spells24.Item.phbsplEtherealne
+        - Compendium.bb1e.spells24.Item.phbsplFingerofDe
+        - Compendium.bb1e.spells24.Item.phbsplForcecage0
+        - Compendium.bb1e.spells24.Item.phbsplPlaneShift
+        - Compendium.bb1e.spells24.Item.phbsplBefuddleme
+        - Compendium.bb1e.spells24.Item.phbsplDemiplane0
+        - Compendium.bb1e.spells24.Item.phbsplDominateMo
+        - Compendium.bb1e.spells24.Item.phbsplGlibness00
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordS
+        - Compendium.bb1e.spells24.Item.phbsplAstralProj
+        - Compendium.bb1e.spells24.Item.phbsplForesight0
+        - Compendium.bb1e.spells24.Item.phbsplGate000000
+        - Compendium.bb1e.spells24.Item.phbsplImprisonme
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordK
+        - Compendium.bb1e.spells24.Item.phbsplTruePolymo
+        - Compendium.bb1e.spells24.Item.phbsplWeird00000
       unlinkedSpells: []
       identifier: warlock
     title:
@@ -1996,16 +1996,16 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.2.0
       createdTime: null
       modifiedTime: 1736029685562
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.sSzagq8GvYXpfmfs'
@@ -2019,249 +2019,249 @@ pages:
       description:
         value: ''
       spells:
-        - Compendium.dnd5e.spells24.Item.phbPhantasmalFor
-        - Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr
-        - Compendium.dnd5e.spells24.Item.phbProtectionFro
-        - Compendium.dnd5e.spells24.Item.phbArcaneGate000
-        - Compendium.dnd5e.spells24.Item.phbMagnificentMa
-        - Compendium.dnd5e.spells24.Item.phbFaithfulHound
-        - Compendium.dnd5e.spells24.Item.phbPrivateSanctu
-        - Compendium.dnd5e.spells24.Item.phbsplAcidSplash
-        - Compendium.dnd5e.spells24.Item.phbsplBladeWard0
-        - Compendium.dnd5e.spells24.Item.phbsplChillTouch
-        - Compendium.dnd5e.spells24.Item.phbsplDancingLig
-        - Compendium.dnd5e.spells24.Item.phbsplElementali
-        - Compendium.dnd5e.spells24.Item.phbsplFireBolt00
-        - Compendium.dnd5e.spells24.Item.phbsplFriends000
-        - Compendium.dnd5e.spells24.Item.phbsplLight00000
-        - Compendium.dnd5e.spells24.Item.phbsplMageHand00
-        - Compendium.dnd5e.spells24.Item.phbsplMending000
-        - Compendium.dnd5e.spells24.Item.phbsplMessage000
-        - Compendium.dnd5e.spells24.Item.phbsplMindSliver
-        - Compendium.dnd5e.spells24.Item.phbsplMinorIllus
-        - Compendium.dnd5e.spells24.Item.phbsplPoisonSpra
-        - Compendium.dnd5e.spells24.Item.phbsplPrestidigi
-        - Compendium.dnd5e.spells24.Item.phbsplRayofFrost
-        - Compendium.dnd5e.spells24.Item.phbsplShockingGr
-        - Compendium.dnd5e.spells24.Item.phbsplThundercla
-        - Compendium.dnd5e.spells24.Item.phbsplTolltheDea
-        - Compendium.dnd5e.spells24.Item.phbsplTrueStrike
-        - Compendium.dnd5e.spells24.Item.phbsplAlarm00000
-        - Compendium.dnd5e.spells24.Item.phbsplBurningHan
-        - Compendium.dnd5e.spells24.Item.phbsplCharmPerso
-        - Compendium.dnd5e.spells24.Item.phbsplChromaticO
-        - Compendium.dnd5e.spells24.Item.phbsplColorSpray
-        - Compendium.dnd5e.spells24.Item.phbsplComprehend
-        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
-        - Compendium.dnd5e.spells24.Item.phbsplDisguiseSe
-        - Compendium.dnd5e.spells24.Item.phbsplExpeditiou
-        - Compendium.dnd5e.spells24.Item.phbsplFalseLife0
-        - Compendium.dnd5e.spells24.Item.phbsplFeatherFal
-        - Compendium.dnd5e.spells24.Item.phbsplFindFamili
-        - Compendium.dnd5e.spells24.Item.phbsplFogCloud00
-        - Compendium.dnd5e.spells24.Item.phbsplGrease0000
-        - Compendium.dnd5e.spells24.Item.phbsplIceKnife00
-        - Compendium.dnd5e.spells24.Item.phbsplIdentify00
-        - Compendium.dnd5e.spells24.Item.phbsplIllusorySc
-        - Compendium.dnd5e.spells24.Item.phbsplJump000000
-        - Compendium.dnd5e.spells24.Item.phbsplLongstride
-        - Compendium.dnd5e.spells24.Item.phbsplMageArmor0
-        - Compendium.dnd5e.spells24.Item.phbsplMagicMissi
-        - Compendium.dnd5e.spells24.Item.phbsplRayofSickn
-        - Compendium.dnd5e.spells24.Item.phbsplShield0000
-        - Compendium.dnd5e.spells24.Item.phbsplSilentImag
-        - Compendium.dnd5e.spells24.Item.phbsplSleep00000
-        - Compendium.dnd5e.spells24.Item.phbsplTashasHide
-        - Compendium.dnd5e.spells24.Item.phbsplTensersFlo
-        - Compendium.dnd5e.spells24.Item.phbsplThunderwav
-        - Compendium.dnd5e.spells24.Item.phbsplUnseenServ
-        - Compendium.dnd5e.spells24.Item.phbsplWitchBolt0
-        - Compendium.dnd5e.spells24.Item.phbsplAlterSelf0
-        - Compendium.dnd5e.spells24.Item.phbsplArcaneLock
-        - Compendium.dnd5e.spells24.Item.phbsplArcaneVigo
-        - Compendium.dnd5e.spells24.Item.phbsplAugury0000
-        - Compendium.dnd5e.spells24.Item.phbsplBlindnessD
-        - Compendium.dnd5e.spells24.Item.phbsplBlur000000
-        - Compendium.dnd5e.spells24.Item.phbsplCloudofDag
-        - Compendium.dnd5e.spells24.Item.phbsplContinualF
-        - Compendium.dnd5e.spells24.Item.phbsplCrownofMad
-        - Compendium.dnd5e.spells24.Item.phbsplDarkness00
-        - Compendium.dnd5e.spells24.Item.phbsplDarkvision
-        - Compendium.dnd5e.spells24.Item.phbsplDetectThou
-        - Compendium.dnd5e.spells24.Item.phbsplDragonsBre
-        - Compendium.dnd5e.spells24.Item.phbsplEnhanceAbi
-        - Compendium.dnd5e.spells24.Item.phbsplEnlargeRed
-        - Compendium.dnd5e.spells24.Item.phbsplFlamingSph
-        - Compendium.dnd5e.spells24.Item.phbsplGentleRepo
-        - Compendium.dnd5e.spells24.Item.phbsplGustofWind
-        - Compendium.dnd5e.spells24.Item.phbsplHoldPerson
-        - Compendium.dnd5e.spells24.Item.phbsplInvisibili
-        - Compendium.dnd5e.spells24.Item.phbsplKnock00000
-        - Compendium.dnd5e.spells24.Item.phbsplLevitate00
-        - Compendium.dnd5e.spells24.Item.phbsplLocateObje
-        - Compendium.dnd5e.spells24.Item.phbsplMagicMouth
-        - Compendium.dnd5e.spells24.Item.phbsplMagicWeapo
-        - Compendium.dnd5e.spells24.Item.phbsplMelfsAcidA
-        - Compendium.dnd5e.spells24.Item.phbsplMindSpike0
-        - Compendium.dnd5e.spells24.Item.phbsplMirrorImag
-        - Compendium.dnd5e.spells24.Item.phbsplMistyStep0
-        - Compendium.dnd5e.spells24.Item.phbsplNystulsMag
-        - Compendium.dnd5e.spells24.Item.phbsplRayofEnfee
-        - Compendium.dnd5e.spells24.Item.phbsplRopeTrick0
-        - Compendium.dnd5e.spells24.Item.phbsplScorchingR
-        - Compendium.dnd5e.spells24.Item.phbsplSeeInvisib
-        - Compendium.dnd5e.spells24.Item.phbsplShatter000
-        - Compendium.dnd5e.spells24.Item.phbsplSpiderClim
-        - Compendium.dnd5e.spells24.Item.phbsplSuggestion
-        - Compendium.dnd5e.spells24.Item.phbsplWeb0000000
-        - Compendium.dnd5e.spells24.Item.phbsplAnimateDea
-        - Compendium.dnd5e.spells24.Item.phbsplBestowCurs
-        - Compendium.dnd5e.spells24.Item.phbsplBlink00000
-        - Compendium.dnd5e.spells24.Item.phbsplClairvoyan
-        - Compendium.dnd5e.spells24.Item.phbsplCounterspe
-        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
-        - Compendium.dnd5e.spells24.Item.phbsplFear000000
-        - Compendium.dnd5e.spells24.Item.phbsplFeignDeath
-        - Compendium.dnd5e.spells24.Item.phbsplFireball00
-        - Compendium.dnd5e.spells24.Item.phbsplFly0000000
-        - Compendium.dnd5e.spells24.Item.phbsplGaseousFor
-        - Compendium.dnd5e.spells24.Item.phbsplGlyphofWar
-        - Compendium.dnd5e.spells24.Item.phbsplHaste00000
-        - Compendium.dnd5e.spells24.Item.phbsplHypnoticPa
-        - Compendium.dnd5e.spells24.Item.phbsplLeomundsTi
-        - Compendium.dnd5e.spells24.Item.phbsplLightningB
-        - Compendium.dnd5e.spells24.Item.phbsplMagicCircl
-        - Compendium.dnd5e.spells24.Item.phbsplMajorImage
-        - Compendium.dnd5e.spells24.Item.phbsplNondetecti
-        - Compendium.dnd5e.spells24.Item.phbsplPhantomSte
-        - Compendium.dnd5e.spells24.Item.phbsplRemoveCurs
-        - Compendium.dnd5e.spells24.Item.phbsplSending000
-        - Compendium.dnd5e.spells24.Item.phbsplSleetStorm
-        - Compendium.dnd5e.spells24.Item.phbsplSlow000000
-        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithD
-        - Compendium.dnd5e.spells24.Item.phbsplStinkingCl
-        - Compendium.dnd5e.spells24.Item.phbsplSummonFey0
-        - Compendium.dnd5e.spells24.Item.phbsplSummonUnde
-        - Compendium.dnd5e.spells24.Item.phbsplTongues000
-        - Compendium.dnd5e.spells24.Item.phbsplVampiricTo
-        - Compendium.dnd5e.spells24.Item.phbsplWaterBreat
-        - Compendium.dnd5e.spells24.Item.phbsplArcaneEye0
-        - Compendium.dnd5e.spells24.Item.phbsplBanishment
-        - Compendium.dnd5e.spells24.Item.phbsplBlight0000
-        - Compendium.dnd5e.spells24.Item.phbsplCharmMonst
-        - Compendium.dnd5e.spells24.Item.phbsplConfusion0
-        - Compendium.dnd5e.spells24.Item.phbsplConjureMin
-        - Compendium.dnd5e.spells24.Item.phbsplControlWat
-        - Compendium.dnd5e.spells24.Item.phbsplDimensionD
-        - Compendium.dnd5e.spells24.Item.phbsplDivination
-        - Compendium.dnd5e.spells24.Item.phbsplEvardsBlac
-        - Compendium.dnd5e.spells24.Item.phbsplFabricate0
-        - Compendium.dnd5e.spells24.Item.phbsplFireShield
-        - Compendium.dnd5e.spells24.Item.phbsplGreaterInv
-        - Compendium.dnd5e.spells24.Item.phbsplHallucinat
-        - Compendium.dnd5e.spells24.Item.phbsplIceStorm00
-        - Compendium.dnd5e.spells24.Item.phbsplLeomundsSe
-        - Compendium.dnd5e.spells24.Item.phbsplLocateCrea
-        - Compendium.dnd5e.spells24.Item.phbsplOtilukesRe
-        - Compendium.dnd5e.spells24.Item.phbsplPhantasmal
-        - Compendium.dnd5e.spells24.Item.phbsplPolymorph0
-        - Compendium.dnd5e.spells24.Item.phbsplStoneShape
-        - Compendium.dnd5e.spells24.Item.phbsplStoneskin0
-        - Compendium.dnd5e.spells24.Item.phbsplSummonAber
-        - Compendium.dnd5e.spells24.Item.phbsplSummonCons
-        - Compendium.dnd5e.spells24.Item.phbsplSummonElem
-        - Compendium.dnd5e.spells24.Item.phbsplVitriolicS
-        - Compendium.dnd5e.spells24.Item.phbsplWallofFire
-        - Compendium.dnd5e.spells24.Item.phbsplAnimateObj
-        - Compendium.dnd5e.spells24.Item.phbsplBigbysHand
-        - Compendium.dnd5e.spells24.Item.phbsplCircleofPo
-        - Compendium.dnd5e.spells24.Item.phbsplCloudkill0
-        - Compendium.dnd5e.spells24.Item.phbsplConeofCold
-        - Compendium.dnd5e.spells24.Item.phbsplConjureEle
-        - Compendium.dnd5e.spells24.Item.phbsplContactOth
-        - Compendium.dnd5e.spells24.Item.phbsplCreation00
-        - Compendium.dnd5e.spells24.Item.phbsplDominatePe
-        - Compendium.dnd5e.spells24.Item.phbsplDream00000
-        - Compendium.dnd5e.spells24.Item.phbsplGeas000000
-        - Compendium.dnd5e.spells24.Item.phbsplHoldMonste
-        - Compendium.dnd5e.spells24.Item.phbsplJallarzisS
-        - Compendium.dnd5e.spells24.Item.phbsplLegendLore
-        - Compendium.dnd5e.spells24.Item.phbsplMislead000
-        - Compendium.dnd5e.spells24.Item.phbsplModifyMemo
-        - Compendium.dnd5e.spells24.Item.phbsplPasswall00
-        - Compendium.dnd5e.spells24.Item.phbsplPlanarBind
-        - Compendium.dnd5e.spells24.Item.phbsplRarysTelep
-        - Compendium.dnd5e.spells24.Item.phbsplScrying000
-        - Compendium.dnd5e.spells24.Item.phbsplSeeming000
-        - Compendium.dnd5e.spells24.Item.phbsplSteelWindS
-        - Compendium.dnd5e.spells24.Item.phbsplSummonDrag
-        - Compendium.dnd5e.spells24.Item.phbsplSynapticSt
-        - Compendium.dnd5e.spells24.Item.phbsplTelekinesi
-        - Compendium.dnd5e.spells24.Item.phbsplTeleportat
-        - Compendium.dnd5e.spells24.Item.phbsplWallofForc
-        - Compendium.dnd5e.spells24.Item.phbsplWallofSton
-        - Compendium.dnd5e.spells24.Item.phbsplYolandesRe
-        - Compendium.dnd5e.spells24.Item.phbsplChainLight
-        - Compendium.dnd5e.spells24.Item.phbsplCircleofDe
-        - Compendium.dnd5e.spells24.Item.phbsplContingenc
-        - Compendium.dnd5e.spells24.Item.phbsplCreateUnde
-        - Compendium.dnd5e.spells24.Item.phbsplDisintegra
-        - Compendium.dnd5e.spells24.Item.phbsplDrawmijsIn
-        - Compendium.dnd5e.spells24.Item.phbsplEyebite000
-        - Compendium.dnd5e.spells24.Item.phbsplFleshtoSto
-        - Compendium.dnd5e.spells24.Item.phbsplGlobeofInv
-        - Compendium.dnd5e.spells24.Item.phbsplGuardsandW
-        - Compendium.dnd5e.spells24.Item.phbsplMagicJar00
-        - Compendium.dnd5e.spells24.Item.phbsplMassSugges
-        - Compendium.dnd5e.spells24.Item.phbsplMoveEarth0
-        - Compendium.dnd5e.spells24.Item.phbsplOtilukesFr
-        - Compendium.dnd5e.spells24.Item.phbsplOttosIrres
-        - Compendium.dnd5e.spells24.Item.phbsplProgrammed
-        - Compendium.dnd5e.spells24.Item.phbsplSummonFien
-        - Compendium.dnd5e.spells24.Item.phbsplSunbeam000
-        - Compendium.dnd5e.spells24.Item.phbsplTashasBubb
-        - Compendium.dnd5e.spells24.Item.phbsplTrueSeeing
-        - Compendium.dnd5e.spells24.Item.phbsplWallofIce0
-        - Compendium.dnd5e.spells24.Item.phbsplDelayedBla
-        - Compendium.dnd5e.spells24.Item.phbsplEtherealne
-        - Compendium.dnd5e.spells24.Item.phbsplFingerofDe
-        - Compendium.dnd5e.spells24.Item.phbsplForcecage0
-        - Compendium.dnd5e.spells24.Item.phbsplMirageArca
-        - Compendium.dnd5e.spells24.Item.phbsplMordenkain
-        - Compendium.dnd5e.spells24.Item.phbsplPlaneShift
-        - Compendium.dnd5e.spells24.Item.phbsplPrismaticS
-        - Compendium.dnd5e.spells24.Item.phbsplProjectIma
-        - Compendium.dnd5e.spells24.Item.phbsplReverseGra
-        - Compendium.dnd5e.spells24.Item.phbsplSequester0
-        - Compendium.dnd5e.spells24.Item.phbsplSimulacrum
-        - Compendium.dnd5e.spells24.Item.phbsplSymbol0000
-        - Compendium.dnd5e.spells24.Item.phbsplTeleport00
-        - Compendium.dnd5e.spells24.Item.phbsplAntimagicF
-        - Compendium.dnd5e.spells24.Item.phbsplAntipathyS
-        - Compendium.dnd5e.spells24.Item.phbsplBefuddleme
-        - Compendium.dnd5e.spells24.Item.phbsplClone00000
-        - Compendium.dnd5e.spells24.Item.phbsplControlWea
-        - Compendium.dnd5e.spells24.Item.phbsplDemiplane0
-        - Compendium.dnd5e.spells24.Item.phbsplDominateMo
-        - Compendium.dnd5e.spells24.Item.phbsplIncendiary
-        - Compendium.dnd5e.spells24.Item.phbsplMaze000000
-        - Compendium.dnd5e.spells24.Item.phbsplMindBlank0
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordS
-        - Compendium.dnd5e.spells24.Item.phbsplSunburst00
-        - Compendium.dnd5e.spells24.Item.phbsplTelepathy0
-        - Compendium.dnd5e.spells24.Item.phbsplAstralProj
-        - Compendium.dnd5e.spells24.Item.phbsplForesight0
-        - Compendium.dnd5e.spells24.Item.phbsplGate000000
-        - Compendium.dnd5e.spells24.Item.phbsplImprisonme
-        - Compendium.dnd5e.spells24.Item.phbsplMeteorSwar
-        - Compendium.dnd5e.spells24.Item.phbsplPowerWordK
-        - Compendium.dnd5e.spells24.Item.phbsplPrismaticW
-        - Compendium.dnd5e.spells24.Item.phbsplShapechang
-        - Compendium.dnd5e.spells24.Item.phbsplTimeStop00
-        - Compendium.dnd5e.spells24.Item.phbsplTruePolymo
-        - Compendium.dnd5e.spells24.Item.phbsplWeird00000
-        - Compendium.dnd5e.spells24.Item.phbsplWish000000
-        - Compendium.dnd5e.spells24.Item.phbswdMordenkain
+        - Compendium.bb1e.spells24.Item.phbPhantasmalFor
+        - Compendium.bb1e.spells24.Item.phbEvilAndGoodPr
+        - Compendium.bb1e.spells24.Item.phbProtectionFro
+        - Compendium.bb1e.spells24.Item.phbArcaneGate000
+        - Compendium.bb1e.spells24.Item.phbMagnificentMa
+        - Compendium.bb1e.spells24.Item.phbFaithfulHound
+        - Compendium.bb1e.spells24.Item.phbPrivateSanctu
+        - Compendium.bb1e.spells24.Item.phbsplAcidSplash
+        - Compendium.bb1e.spells24.Item.phbsplBladeWard0
+        - Compendium.bb1e.spells24.Item.phbsplChillTouch
+        - Compendium.bb1e.spells24.Item.phbsplDancingLig
+        - Compendium.bb1e.spells24.Item.phbsplElementali
+        - Compendium.bb1e.spells24.Item.phbsplFireBolt00
+        - Compendium.bb1e.spells24.Item.phbsplFriends000
+        - Compendium.bb1e.spells24.Item.phbsplLight00000
+        - Compendium.bb1e.spells24.Item.phbsplMageHand00
+        - Compendium.bb1e.spells24.Item.phbsplMending000
+        - Compendium.bb1e.spells24.Item.phbsplMessage000
+        - Compendium.bb1e.spells24.Item.phbsplMindSliver
+        - Compendium.bb1e.spells24.Item.phbsplMinorIllus
+        - Compendium.bb1e.spells24.Item.phbsplPoisonSpra
+        - Compendium.bb1e.spells24.Item.phbsplPrestidigi
+        - Compendium.bb1e.spells24.Item.phbsplRayofFrost
+        - Compendium.bb1e.spells24.Item.phbsplShockingGr
+        - Compendium.bb1e.spells24.Item.phbsplThundercla
+        - Compendium.bb1e.spells24.Item.phbsplTolltheDea
+        - Compendium.bb1e.spells24.Item.phbsplTrueStrike
+        - Compendium.bb1e.spells24.Item.phbsplAlarm00000
+        - Compendium.bb1e.spells24.Item.phbsplBurningHan
+        - Compendium.bb1e.spells24.Item.phbsplCharmPerso
+        - Compendium.bb1e.spells24.Item.phbsplChromaticO
+        - Compendium.bb1e.spells24.Item.phbsplColorSpray
+        - Compendium.bb1e.spells24.Item.phbsplComprehend
+        - Compendium.bb1e.spells24.Item.phbsplDetectMagi
+        - Compendium.bb1e.spells24.Item.phbsplDisguiseSe
+        - Compendium.bb1e.spells24.Item.phbsplExpeditiou
+        - Compendium.bb1e.spells24.Item.phbsplFalseLife0
+        - Compendium.bb1e.spells24.Item.phbsplFeatherFal
+        - Compendium.bb1e.spells24.Item.phbsplFindFamili
+        - Compendium.bb1e.spells24.Item.phbsplFogCloud00
+        - Compendium.bb1e.spells24.Item.phbsplGrease0000
+        - Compendium.bb1e.spells24.Item.phbsplIceKnife00
+        - Compendium.bb1e.spells24.Item.phbsplIdentify00
+        - Compendium.bb1e.spells24.Item.phbsplIllusorySc
+        - Compendium.bb1e.spells24.Item.phbsplJump000000
+        - Compendium.bb1e.spells24.Item.phbsplLongstride
+        - Compendium.bb1e.spells24.Item.phbsplMageArmor0
+        - Compendium.bb1e.spells24.Item.phbsplMagicMissi
+        - Compendium.bb1e.spells24.Item.phbsplRayofSickn
+        - Compendium.bb1e.spells24.Item.phbsplShield0000
+        - Compendium.bb1e.spells24.Item.phbsplSilentImag
+        - Compendium.bb1e.spells24.Item.phbsplSleep00000
+        - Compendium.bb1e.spells24.Item.phbsplTashasHide
+        - Compendium.bb1e.spells24.Item.phbsplTensersFlo
+        - Compendium.bb1e.spells24.Item.phbsplThunderwav
+        - Compendium.bb1e.spells24.Item.phbsplUnseenServ
+        - Compendium.bb1e.spells24.Item.phbsplWitchBolt0
+        - Compendium.bb1e.spells24.Item.phbsplAlterSelf0
+        - Compendium.bb1e.spells24.Item.phbsplArcaneLock
+        - Compendium.bb1e.spells24.Item.phbsplArcaneVigo
+        - Compendium.bb1e.spells24.Item.phbsplAugury0000
+        - Compendium.bb1e.spells24.Item.phbsplBlindnessD
+        - Compendium.bb1e.spells24.Item.phbsplBlur000000
+        - Compendium.bb1e.spells24.Item.phbsplCloudofDag
+        - Compendium.bb1e.spells24.Item.phbsplContinualF
+        - Compendium.bb1e.spells24.Item.phbsplCrownofMad
+        - Compendium.bb1e.spells24.Item.phbsplDarkness00
+        - Compendium.bb1e.spells24.Item.phbsplDarkvision
+        - Compendium.bb1e.spells24.Item.phbsplDetectThou
+        - Compendium.bb1e.spells24.Item.phbsplDragonsBre
+        - Compendium.bb1e.spells24.Item.phbsplEnhanceAbi
+        - Compendium.bb1e.spells24.Item.phbsplEnlargeRed
+        - Compendium.bb1e.spells24.Item.phbsplFlamingSph
+        - Compendium.bb1e.spells24.Item.phbsplGentleRepo
+        - Compendium.bb1e.spells24.Item.phbsplGustofWind
+        - Compendium.bb1e.spells24.Item.phbsplHoldPerson
+        - Compendium.bb1e.spells24.Item.phbsplInvisibili
+        - Compendium.bb1e.spells24.Item.phbsplKnock00000
+        - Compendium.bb1e.spells24.Item.phbsplLevitate00
+        - Compendium.bb1e.spells24.Item.phbsplLocateObje
+        - Compendium.bb1e.spells24.Item.phbsplMagicMouth
+        - Compendium.bb1e.spells24.Item.phbsplMagicWeapo
+        - Compendium.bb1e.spells24.Item.phbsplMelfsAcidA
+        - Compendium.bb1e.spells24.Item.phbsplMindSpike0
+        - Compendium.bb1e.spells24.Item.phbsplMirrorImag
+        - Compendium.bb1e.spells24.Item.phbsplMistyStep0
+        - Compendium.bb1e.spells24.Item.phbsplNystulsMag
+        - Compendium.bb1e.spells24.Item.phbsplRayofEnfee
+        - Compendium.bb1e.spells24.Item.phbsplRopeTrick0
+        - Compendium.bb1e.spells24.Item.phbsplScorchingR
+        - Compendium.bb1e.spells24.Item.phbsplSeeInvisib
+        - Compendium.bb1e.spells24.Item.phbsplShatter000
+        - Compendium.bb1e.spells24.Item.phbsplSpiderClim
+        - Compendium.bb1e.spells24.Item.phbsplSuggestion
+        - Compendium.bb1e.spells24.Item.phbsplWeb0000000
+        - Compendium.bb1e.spells24.Item.phbsplAnimateDea
+        - Compendium.bb1e.spells24.Item.phbsplBestowCurs
+        - Compendium.bb1e.spells24.Item.phbsplBlink00000
+        - Compendium.bb1e.spells24.Item.phbsplClairvoyan
+        - Compendium.bb1e.spells24.Item.phbsplCounterspe
+        - Compendium.bb1e.spells24.Item.phbsplDispelMagi
+        - Compendium.bb1e.spells24.Item.phbsplFear000000
+        - Compendium.bb1e.spells24.Item.phbsplFeignDeath
+        - Compendium.bb1e.spells24.Item.phbsplFireball00
+        - Compendium.bb1e.spells24.Item.phbsplFly0000000
+        - Compendium.bb1e.spells24.Item.phbsplGaseousFor
+        - Compendium.bb1e.spells24.Item.phbsplGlyphofWar
+        - Compendium.bb1e.spells24.Item.phbsplHaste00000
+        - Compendium.bb1e.spells24.Item.phbsplHypnoticPa
+        - Compendium.bb1e.spells24.Item.phbsplLeomundsTi
+        - Compendium.bb1e.spells24.Item.phbsplLightningB
+        - Compendium.bb1e.spells24.Item.phbsplMagicCircl
+        - Compendium.bb1e.spells24.Item.phbsplMajorImage
+        - Compendium.bb1e.spells24.Item.phbsplNondetecti
+        - Compendium.bb1e.spells24.Item.phbsplPhantomSte
+        - Compendium.bb1e.spells24.Item.phbsplRemoveCurs
+        - Compendium.bb1e.spells24.Item.phbsplSending000
+        - Compendium.bb1e.spells24.Item.phbsplSleetStorm
+        - Compendium.bb1e.spells24.Item.phbsplSlow000000
+        - Compendium.bb1e.spells24.Item.phbsplSpeakwithD
+        - Compendium.bb1e.spells24.Item.phbsplStinkingCl
+        - Compendium.bb1e.spells24.Item.phbsplSummonFey0
+        - Compendium.bb1e.spells24.Item.phbsplSummonUnde
+        - Compendium.bb1e.spells24.Item.phbsplTongues000
+        - Compendium.bb1e.spells24.Item.phbsplVampiricTo
+        - Compendium.bb1e.spells24.Item.phbsplWaterBreat
+        - Compendium.bb1e.spells24.Item.phbsplArcaneEye0
+        - Compendium.bb1e.spells24.Item.phbsplBanishment
+        - Compendium.bb1e.spells24.Item.phbsplBlight0000
+        - Compendium.bb1e.spells24.Item.phbsplCharmMonst
+        - Compendium.bb1e.spells24.Item.phbsplConfusion0
+        - Compendium.bb1e.spells24.Item.phbsplConjureMin
+        - Compendium.bb1e.spells24.Item.phbsplControlWat
+        - Compendium.bb1e.spells24.Item.phbsplDimensionD
+        - Compendium.bb1e.spells24.Item.phbsplDivination
+        - Compendium.bb1e.spells24.Item.phbsplEvardsBlac
+        - Compendium.bb1e.spells24.Item.phbsplFabricate0
+        - Compendium.bb1e.spells24.Item.phbsplFireShield
+        - Compendium.bb1e.spells24.Item.phbsplGreaterInv
+        - Compendium.bb1e.spells24.Item.phbsplHallucinat
+        - Compendium.bb1e.spells24.Item.phbsplIceStorm00
+        - Compendium.bb1e.spells24.Item.phbsplLeomundsSe
+        - Compendium.bb1e.spells24.Item.phbsplLocateCrea
+        - Compendium.bb1e.spells24.Item.phbsplOtilukesRe
+        - Compendium.bb1e.spells24.Item.phbsplPhantasmal
+        - Compendium.bb1e.spells24.Item.phbsplPolymorph0
+        - Compendium.bb1e.spells24.Item.phbsplStoneShape
+        - Compendium.bb1e.spells24.Item.phbsplStoneskin0
+        - Compendium.bb1e.spells24.Item.phbsplSummonAber
+        - Compendium.bb1e.spells24.Item.phbsplSummonCons
+        - Compendium.bb1e.spells24.Item.phbsplSummonElem
+        - Compendium.bb1e.spells24.Item.phbsplVitriolicS
+        - Compendium.bb1e.spells24.Item.phbsplWallofFire
+        - Compendium.bb1e.spells24.Item.phbsplAnimateObj
+        - Compendium.bb1e.spells24.Item.phbsplBigbysHand
+        - Compendium.bb1e.spells24.Item.phbsplCircleofPo
+        - Compendium.bb1e.spells24.Item.phbsplCloudkill0
+        - Compendium.bb1e.spells24.Item.phbsplConeofCold
+        - Compendium.bb1e.spells24.Item.phbsplConjureEle
+        - Compendium.bb1e.spells24.Item.phbsplContactOth
+        - Compendium.bb1e.spells24.Item.phbsplCreation00
+        - Compendium.bb1e.spells24.Item.phbsplDominatePe
+        - Compendium.bb1e.spells24.Item.phbsplDream00000
+        - Compendium.bb1e.spells24.Item.phbsplGeas000000
+        - Compendium.bb1e.spells24.Item.phbsplHoldMonste
+        - Compendium.bb1e.spells24.Item.phbsplJallarzisS
+        - Compendium.bb1e.spells24.Item.phbsplLegendLore
+        - Compendium.bb1e.spells24.Item.phbsplMislead000
+        - Compendium.bb1e.spells24.Item.phbsplModifyMemo
+        - Compendium.bb1e.spells24.Item.phbsplPasswall00
+        - Compendium.bb1e.spells24.Item.phbsplPlanarBind
+        - Compendium.bb1e.spells24.Item.phbsplRarysTelep
+        - Compendium.bb1e.spells24.Item.phbsplScrying000
+        - Compendium.bb1e.spells24.Item.phbsplSeeming000
+        - Compendium.bb1e.spells24.Item.phbsplSteelWindS
+        - Compendium.bb1e.spells24.Item.phbsplSummonDrag
+        - Compendium.bb1e.spells24.Item.phbsplSynapticSt
+        - Compendium.bb1e.spells24.Item.phbsplTelekinesi
+        - Compendium.bb1e.spells24.Item.phbsplTeleportat
+        - Compendium.bb1e.spells24.Item.phbsplWallofForc
+        - Compendium.bb1e.spells24.Item.phbsplWallofSton
+        - Compendium.bb1e.spells24.Item.phbsplYolandesRe
+        - Compendium.bb1e.spells24.Item.phbsplChainLight
+        - Compendium.bb1e.spells24.Item.phbsplCircleofDe
+        - Compendium.bb1e.spells24.Item.phbsplContingenc
+        - Compendium.bb1e.spells24.Item.phbsplCreateUnde
+        - Compendium.bb1e.spells24.Item.phbsplDisintegra
+        - Compendium.bb1e.spells24.Item.phbsplDrawmijsIn
+        - Compendium.bb1e.spells24.Item.phbsplEyebite000
+        - Compendium.bb1e.spells24.Item.phbsplFleshtoSto
+        - Compendium.bb1e.spells24.Item.phbsplGlobeofInv
+        - Compendium.bb1e.spells24.Item.phbsplGuardsandW
+        - Compendium.bb1e.spells24.Item.phbsplMagicJar00
+        - Compendium.bb1e.spells24.Item.phbsplMassSugges
+        - Compendium.bb1e.spells24.Item.phbsplMoveEarth0
+        - Compendium.bb1e.spells24.Item.phbsplOtilukesFr
+        - Compendium.bb1e.spells24.Item.phbsplOttosIrres
+        - Compendium.bb1e.spells24.Item.phbsplProgrammed
+        - Compendium.bb1e.spells24.Item.phbsplSummonFien
+        - Compendium.bb1e.spells24.Item.phbsplSunbeam000
+        - Compendium.bb1e.spells24.Item.phbsplTashasBubb
+        - Compendium.bb1e.spells24.Item.phbsplTrueSeeing
+        - Compendium.bb1e.spells24.Item.phbsplWallofIce0
+        - Compendium.bb1e.spells24.Item.phbsplDelayedBla
+        - Compendium.bb1e.spells24.Item.phbsplEtherealne
+        - Compendium.bb1e.spells24.Item.phbsplFingerofDe
+        - Compendium.bb1e.spells24.Item.phbsplForcecage0
+        - Compendium.bb1e.spells24.Item.phbsplMirageArca
+        - Compendium.bb1e.spells24.Item.phbsplMordenkain
+        - Compendium.bb1e.spells24.Item.phbsplPlaneShift
+        - Compendium.bb1e.spells24.Item.phbsplPrismaticS
+        - Compendium.bb1e.spells24.Item.phbsplProjectIma
+        - Compendium.bb1e.spells24.Item.phbsplReverseGra
+        - Compendium.bb1e.spells24.Item.phbsplSequester0
+        - Compendium.bb1e.spells24.Item.phbsplSimulacrum
+        - Compendium.bb1e.spells24.Item.phbsplSymbol0000
+        - Compendium.bb1e.spells24.Item.phbsplTeleport00
+        - Compendium.bb1e.spells24.Item.phbsplAntimagicF
+        - Compendium.bb1e.spells24.Item.phbsplAntipathyS
+        - Compendium.bb1e.spells24.Item.phbsplBefuddleme
+        - Compendium.bb1e.spells24.Item.phbsplClone00000
+        - Compendium.bb1e.spells24.Item.phbsplControlWea
+        - Compendium.bb1e.spells24.Item.phbsplDemiplane0
+        - Compendium.bb1e.spells24.Item.phbsplDominateMo
+        - Compendium.bb1e.spells24.Item.phbsplIncendiary
+        - Compendium.bb1e.spells24.Item.phbsplMaze000000
+        - Compendium.bb1e.spells24.Item.phbsplMindBlank0
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordS
+        - Compendium.bb1e.spells24.Item.phbsplSunburst00
+        - Compendium.bb1e.spells24.Item.phbsplTelepathy0
+        - Compendium.bb1e.spells24.Item.phbsplAstralProj
+        - Compendium.bb1e.spells24.Item.phbsplForesight0
+        - Compendium.bb1e.spells24.Item.phbsplGate000000
+        - Compendium.bb1e.spells24.Item.phbsplImprisonme
+        - Compendium.bb1e.spells24.Item.phbsplMeteorSwar
+        - Compendium.bb1e.spells24.Item.phbsplPowerWordK
+        - Compendium.bb1e.spells24.Item.phbsplPrismaticW
+        - Compendium.bb1e.spells24.Item.phbsplShapechang
+        - Compendium.bb1e.spells24.Item.phbsplTimeStop00
+        - Compendium.bb1e.spells24.Item.phbsplTruePolymo
+        - Compendium.bb1e.spells24.Item.phbsplWeird00000
+        - Compendium.bb1e.spells24.Item.phbsplWish000000
+        - Compendium.bb1e.spells24.Item.phbswdMordenkain
       unlinkedSpells: []
       identifier: wizard
     title:
@@ -2277,22 +2277,22 @@ pages:
     ownership:
       default: -1
     flags:
-      dnd5e:
+      bb1e:
         tocHidden: true
     _stats:
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.2.0
       createdTime: null
       modifiedTime: 1736029690778
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     category: null
     _key: '!journal.pages!phbSpells0000000.6AnqLUowgdsqMFvz'
 folder: qbA9TqUBRtFE9RJU
 flags:
-  dnd5e:
+  bb1e:
     type: chapter
     position: 7
     title: Spells
@@ -2303,11 +2303,11 @@ flags:
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.0.0
   createdTime: 1724425889484
   modifiedTime: 1745677865726
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 200000
 ownership:

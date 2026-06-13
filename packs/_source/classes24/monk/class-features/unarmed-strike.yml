@@ -190,7 +190,7 @@ system:
 effects:
   - name: Grappled
     img: icons/skills/melee/unarmed-punch-fist-yellow-red.webp
-    origin: Compendium.dnd5e.classes24.Item.phbmnkUnarmedStr
+    origin: Compendium.bb1e.classes24.Item.phbmnkUnarmedStr
     transfer: false
     _id: OM3Rt1nQv3WKS0pc
     type: base
@@ -213,10 +213,10 @@ effects:
     flags: {}
     _stats:
       compendiumSource: >-
-        Compendium.dnd5e.equipment24.Item.phbUnarmedStrike.ActiveEffect.bdG1d6kwc7F8Gbfg
+        Compendium.bb1e.equipment24.Item.phbUnarmedStrike.ActiveEffect.bdG1d6kwc7F8Gbfg
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: null
@@ -225,7 +225,7 @@ effects:
     _key: '!items.effects!phbmnkUnarmedStr.OM3Rt1nQv3WKS0pc'
   - name: Prone
     img: icons/skills/melee/unarmed-punch-fist-yellow-red.webp
-    origin: Compendium.dnd5e.classes24.Item.phbmnkUnarmedStr
+    origin: Compendium.bb1e.classes24.Item.phbmnkUnarmedStr
     transfer: false
     _id: OgkonP6JL0AdFtQN
     type: base
@@ -248,10 +248,10 @@ effects:
     flags: {}
     _stats:
       compendiumSource: >-
-        Compendium.dnd5e.equipment24.Item.phbUnarmedStrike.ActiveEffect.SfM8X3xktY0PR0Kz
+        Compendium.bb1e.equipment24.Item.phbUnarmedStrike.ActiveEffect.SfM8X3xktY0PR0Kz
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: null
@@ -260,18 +260,18 @@ effects:
     _key: '!items.effects!phbmnkUnarmedStr.OgkonP6JL0AdFtQN'
 folder: kK77WX8hVJHRQRda
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.345'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1735866307724
   modifiedTime: 1750442964195
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

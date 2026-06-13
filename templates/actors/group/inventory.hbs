@@ -3,7 +3,7 @@
     <section class="sidebar">
         {{#each members}}
         <div class="encumbrance card" data-uuid="{{ uuid }}">
-            {{> "systems/dnd5e/templates/inventory/encumbrance.hbs" }}
+            {{> "systems/bb1e/templates/inventory/encumbrance.hbs" }}
             <div class="stats">
                 <div class="portrait">
                     <img src="{{ img }}" alt="{{ name }}">
@@ -17,7 +17,7 @@
                         {{#if this}}
                         <li class="pill transparent">
                             <span class="currency {{ @key }}"></span>
-                            <span class="label">{{ dnd5e-numberFormat this }}</span>
+                            <span class="label">{{ bb1e-numberFormat this }}</span>
                         </li>
                         {{/if}}
                         {{/each}}
@@ -29,6 +29,6 @@
     </section>
 
     <section class="body">
-        {{> "systems/dnd5e/templates/inventory/inventory.hbs" }}
+        {{> "systems/bb1e/templates/inventory/inventory.hbs" }}
     </section>
 </section>

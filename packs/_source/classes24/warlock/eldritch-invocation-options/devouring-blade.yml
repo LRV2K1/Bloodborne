@@ -6,7 +6,7 @@ system:
   description:
     value: >-
       <blockquote><p>Prerequisite: Level 12+ Warlock,
-      @UUID[Compendium.dnd5e.classes24.Item.phbinvThirstingB]{Thirsting Blade}
+      @UUID[Compendium.bb1e.classes24.Item.phbinvThirstingB]{Thirsting Blade}
       Invocation</p></blockquote><p>The Extra Attack of your Thirsting Blade
       invocation confers two extra attacks rather than one.</p>
     chat: ''
@@ -36,18 +36,18 @@ system:
 effects: []
 folder: BjeMHiqnKNWkWhox
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.346'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1735866281378
   modifiedTime: 1752706807763
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

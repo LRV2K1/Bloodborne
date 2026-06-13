@@ -13,28 +13,28 @@ import * as LEGACY from "./config-legacy.mjs";
  * Register all of the system's keybindings.
  */
 export function registerSystemKeybindings() {
-  game.keybindings.register("dnd5e", "skipDialogNormal", {
-    name: "KEYBINDINGS.DND5E.SkipDialogNormal",
+  game.keybindings.register("bb1e", "skipDialogNormal", {
+    name: "KEYBINDINGS.BB1E.SkipDialogNormal",
     editable: [{ key: "ShiftLeft" }, { key: "ShiftRight" }]
   });
 
-  game.keybindings.register("dnd5e", "skipDialogAdvantage", {
-    name: "KEYBINDINGS.DND5E.SkipDialogAdvantage",
+  game.keybindings.register("bb1e", "skipDialogAdvantage", {
+    name: "KEYBINDINGS.BB1E.SkipDialogAdvantage",
     editable: [{ key: "AltLeft" }, { key: "AltRight" }]
   });
 
-  game.keybindings.register("dnd5e", "skipDialogDisadvantage", {
-    name: "KEYBINDINGS.DND5E.SkipDialogDisadvantage",
+  game.keybindings.register("bb1e", "skipDialogDisadvantage", {
+    name: "KEYBINDINGS.BB1E.SkipDialogDisadvantage",
     editable: [{ key: "ControlLeft" }, { key: "ControlRight" }, { key: "OsLeft" }, { key: "OsRight" }]
   });
 
-  game.keybindings.register("dnd5e", "dragCopy", {
-    name: "KEYBINDINGS.DND5E.DragCopy",
+  game.keybindings.register("bb1e", "dragCopy", {
+    name: "KEYBINDINGS.BB1E.DragCopy",
     editable: [{ key: "ControlLeft" }, { key: "ControlRight" }, { key: "AltLeft" }, { key: "AltRight" }]
   });
 
-  game.keybindings.register("dnd5e", "dragMove", {
-    name: "KEYBINDINGS.DND5E.DragMove",
+  game.keybindings.register("bb1e", "dragMove", {
+    name: "KEYBINDINGS.BB1E.DragMove",
     editable: [{ key: "ShiftLeft" }, { key: "ShiftRight" }, { key: "OsLeft" }, { key: "OsRight" }]
   });
 }
@@ -46,7 +46,7 @@ export function registerSystemKeybindings() {
  */
 export function registerSystemSettings() {
   // Internal System Migration Version
-  game.settings.register("dnd5e", "systemMigrationVersion", {
+  game.settings.register("bb1e", "systemMigrationVersion", {
     name: "System Migration Version",
     scope: "world",
     config: false,
@@ -55,31 +55,31 @@ export function registerSystemSettings() {
   });
 
   // Polymorph Settings
-  game.settings.register("dnd5e", "transformationSettings", {
+  game.settings.register("bb1e", "transformationSettings", {
     scope: "client",
     config: false,
     type: TransformationSetting
   });
 
   // Rules version
-  game.settings.register("dnd5e", "rulesVersion", {
-    name: "SETTINGS.DND5E.RULESVERSION.Name",
-    hint: "SETTINGS.DND5E.RULESVERSION.Hint",
+  game.settings.register("bb1e", "rulesVersion", {
+    name: "SETTINGS.BB1E.RULESVERSION.Name",
+    hint: "SETTINGS.BB1E.RULESVERSION.Hint",
     scope: "world",
     config: true,
     default: "modern",
     type: String,
     choices: {
-      modern: "SETTINGS.DND5E.RULESVERSION.Modern",
-      legacy: "SETTINGS.DND5E.RULESVERSION.Legacy"
+      modern: "SETTINGS.BB1E.RULESVERSION.Modern",
+      legacy: "SETTINGS.BB1E.RULESVERSION.Legacy"
     },
     requiresReload: true
   });
 
   // Movement automation
-  game.settings.register("dnd5e", "disableMovementAutomation", {
-    name: "SETTINGS.DND5E.AUTOMATION.Movement.Name",
-    hint: "SETTINGS.DND5E.AUTOMATION.Movement.Hint",
+  game.settings.register("bb1e", "disableMovementAutomation", {
+    name: "SETTINGS.BB1E.AUTOMATION.Movement.Name",
+    hint: "SETTINGS.BB1E.AUTOMATION.Movement.Hint",
     scope: "world",
     config: true,
     default: false,
@@ -87,7 +87,7 @@ export function registerSystemSettings() {
   });
 
   // Allow rotating square templates
-  game.settings.register("dnd5e", "gridAlignedSquareTemplates", {
+  game.settings.register("bb1e", "gridAlignedSquareTemplates", {
     name: "SETTINGS.5eGridAlignedSquareTemplatesN",
     hint: "SETTINGS.5eGridAlignedSquareTemplatesL",
     scope: "world",
@@ -97,9 +97,9 @@ export function registerSystemSettings() {
   });
 
   // Loyalty
-  game.settings.register("dnd5e", "loyaltyScore", {
-    name: "SETTINGS.DND5E.LOYALTY.Name",
-    hint: "SETTINGS.DND5E.LOYALTY.Hint",
+  game.settings.register("bb1e", "loyaltyScore", {
+    name: "SETTINGS.BB1E.LOYALTY.Name",
+    hint: "SETTINGS.BB1E.LOYALTY.Hint",
     scope: "world",
     config: true,
     default: false,
@@ -107,7 +107,7 @@ export function registerSystemSettings() {
   });
 
   // Disable Advancements
-  game.settings.register("dnd5e", "disableAdvancements", {
+  game.settings.register("bb1e", "disableAdvancements", {
     name: "SETTINGS.5eNoAdvancementsN",
     hint: "SETTINGS.5eNoAdvancementsL",
     scope: "world",
@@ -117,7 +117,7 @@ export function registerSystemSettings() {
   });
 
   // Disable Concentration Tracking
-  game.settings.register("dnd5e", "disableConcentration", {
+  game.settings.register("bb1e", "disableConcentration", {
     name: "SETTINGS.5eNoConcentrationN",
     hint: "SETTINGS.5eNoConcentrationL",
     scope: "world",
@@ -127,7 +127,7 @@ export function registerSystemSettings() {
   });
 
   // Collapse Item Cards (by default)
-  game.settings.register("dnd5e", "autoCollapseItemCards", {
+  game.settings.register("bb1e", "autoCollapseItemCards", {
     name: "SETTINGS.5eAutoCollapseCardN",
     hint: "SETTINGS.5eAutoCollapseCardL",
     scope: "client",
@@ -140,25 +140,25 @@ export function registerSystemSettings() {
   });
 
   // Collapse Chat Card Trays
-  game.settings.register("dnd5e", "autoCollapseChatTrays", {
-    name: "SETTINGS.DND5E.COLLAPSETRAYS.Name",
-    hint: "SETTINGS.DND5E.COLLAPSETRAYS.Hint",
+  game.settings.register("bb1e", "autoCollapseChatTrays", {
+    name: "SETTINGS.BB1E.COLLAPSETRAYS.Name",
+    hint: "SETTINGS.BB1E.COLLAPSETRAYS.Hint",
     scope: "client",
     config: true,
     default: "older",
     type: String,
     choices: {
-      manual: "SETTINGS.DND5E.COLLAPSETRAYS.Manual",
-      never: "SETTINGS.DND5E.COLLAPSETRAYS.Never",
-      older: "SETTINGS.DND5E.COLLAPSETRAYS.Older",
-      always: "SETTINGS.DND5E.COLLAPSETRAYS.Always"
+      manual: "SETTINGS.BB1E.COLLAPSETRAYS.Manual",
+      never: "SETTINGS.BB1E.COLLAPSETRAYS.Never",
+      older: "SETTINGS.BB1E.COLLAPSETRAYS.Older",
+      always: "SETTINGS.BB1E.COLLAPSETRAYS.Always"
     }
   });
 
   // Allow Rests from Sheet
-  game.settings.register("dnd5e", "allowRests", {
-    name: "SETTINGS.DND5E.PERMISSIONS.AllowRests.Name",
-    hint: "SETTINGS.DND5E.PERMISSIONS.AllowRests.Hint",
+  game.settings.register("bb1e", "allowRests", {
+    name: "SETTINGS.BB1E.PERMISSIONS.AllowRests.Name",
+    hint: "SETTINGS.BB1E.PERMISSIONS.AllowRests.Hint",
     scope: "world",
     config: true,
     default: true,
@@ -166,9 +166,9 @@ export function registerSystemSettings() {
   });
 
   // Allow Polymorphing
-  game.settings.register("dnd5e", "allowPolymorphing", {
-    name: "SETTINGS.DND5E.PERMISSIONS.AllowTransformation.Name",
-    hint: "SETTINGS.DND5E.PERMISSIONS.AllowTransformation.Hint",
+  game.settings.register("bb1e", "allowPolymorphing", {
+    name: "SETTINGS.BB1E.PERMISSIONS.AllowTransformation.Name",
+    hint: "SETTINGS.BB1E.PERMISSIONS.AllowTransformation.Hint",
     scope: "world",
     config: true,
     default: false,
@@ -176,9 +176,9 @@ export function registerSystemSettings() {
   });
 
   // Allow Summoning
-  game.settings.register("dnd5e", "allowSummoning", {
-    name: "SETTINGS.DND5E.PERMISSIONS.AllowSummoning.Name",
-    hint: "SETTINGS.DND5E.PERMISSIONS.AllowSummoning.Hint",
+  game.settings.register("bb1e", "allowSummoning", {
+    name: "SETTINGS.BB1E.PERMISSIONS.AllowSummoning.Name",
+    hint: "SETTINGS.BB1E.PERMISSIONS.AllowSummoning.Hint",
     scope: "world",
     config: true,
     default: false,
@@ -186,9 +186,9 @@ export function registerSystemSettings() {
   });
 
   // Metric Length Weights
-  game.settings.register("dnd5e", "metricLengthUnits", {
-    name: "SETTINGS.DND5E.METRIC.LengthUnits.Name",
-    hint: "SETTINGS.DND5E.METRIC.LengthUnits.Hint",
+  game.settings.register("bb1e", "metricLengthUnits", {
+    name: "SETTINGS.BB1E.METRIC.LengthUnits.Name",
+    hint: "SETTINGS.BB1E.METRIC.LengthUnits.Hint",
     scope: "world",
     config: true,
     type: Boolean,
@@ -196,9 +196,9 @@ export function registerSystemSettings() {
   });
 
   // Metric Volume Weights
-  game.settings.register("dnd5e", "metricVolumeUnits", {
-    name: "SETTINGS.DND5E.METRIC.VolumeUnits.Name",
-    hint: "SETTINGS.DND5E.METRIC.VolumeUnits.Hint",
+  game.settings.register("bb1e", "metricVolumeUnits", {
+    name: "SETTINGS.BB1E.METRIC.VolumeUnits.Name",
+    hint: "SETTINGS.BB1E.METRIC.VolumeUnits.Hint",
     scope: "world",
     config: true,
     type: Boolean,
@@ -206,9 +206,9 @@ export function registerSystemSettings() {
   });
 
   // Metric Unit Weights
-  game.settings.register("dnd5e", "metricWeightUnits", {
-    name: "SETTINGS.DND5E.METRIC.WeightUnits.Name",
-    hint: "SETTINGS.DND5E.METRIC.WeightUnits.Hint",
+  game.settings.register("bb1e", "metricWeightUnits", {
+    name: "SETTINGS.BB1E.METRIC.WeightUnits.Name",
+    hint: "SETTINGS.BB1E.METRIC.WeightUnits.Hint",
     scope: "world",
     config: true,
     type: Boolean,
@@ -216,7 +216,7 @@ export function registerSystemSettings() {
   });
 
   // Strict validation
-  game.settings.register("dnd5e", "strictValidation", {
+  game.settings.register("bb1e", "strictValidation", {
     scope: "world",
     config: false,
     type: Boolean,
@@ -224,22 +224,22 @@ export function registerSystemSettings() {
   });
 
   // Dynamic art.
-  game.settings.registerMenu("dnd5e", "moduleArtConfiguration", {
-    name: "DND5E.ModuleArtConfigN",
-    label: "DND5E.ModuleArtConfigL",
-    hint: "DND5E.ModuleArtConfigH",
+  game.settings.registerMenu("bb1e", "moduleArtConfiguration", {
+    name: "BB1E.ModuleArtConfigN",
+    label: "BB1E.ModuleArtConfigL",
+    hint: "BB1E.ModuleArtConfigH",
     icon: "fa-solid fa-palette",
     type: ModuleArtSettingsConfig,
     restricted: true
   });
 
-  game.settings.register("dnd5e", "moduleArtConfiguration", {
+  game.settings.register("bb1e", "moduleArtConfiguration", {
     name: "Module Art Configuration",
     scope: "world",
     config: false,
     type: Object,
     default: {
-      dnd5e: {
+      bb1e: {
         portraits: true,
         tokens: true
       }
@@ -247,16 +247,16 @@ export function registerSystemSettings() {
   });
 
   // Compendium Browser source exclusion
-  game.settings.registerMenu("dnd5e", "packSourceConfiguration", {
-    name: "DND5E.CompendiumBrowser.Sources.Name",
-    label: "DND5E.CompendiumBrowser.Sources.Label",
-    hint: "DND5E.CompendiumBrowser.Sources.Hint",
+  game.settings.registerMenu("bb1e", "packSourceConfiguration", {
+    name: "BB1E.CompendiumBrowser.Sources.Name",
+    label: "BB1E.CompendiumBrowser.Sources.Label",
+    hint: "BB1E.CompendiumBrowser.Sources.Hint",
     icon: "fas fa-book-open-reader",
     type: CompendiumBrowserSettingsConfig,
     restricted: true
   });
 
-  game.settings.register("dnd5e", "packSourceConfiguration", {
+  game.settings.register("bb1e", "packSourceConfiguration", {
     name: "Pack Source Configuration",
     scope: "world",
     config: false,
@@ -265,16 +265,16 @@ export function registerSystemSettings() {
   });
 
   // Bastions
-  game.settings.registerMenu("dnd5e", "bastionConfiguration", {
-    name: "DND5E.Bastion.Configuration.Name",
-    label: "DND5E.Bastion.Configuration.Label",
-    hint: "DND5E.Bastion.Configuration.Hint",
+  game.settings.registerMenu("bb1e", "bastionConfiguration", {
+    name: "BB1E.Bastion.Configuration.Name",
+    label: "BB1E.Bastion.Configuration.Label",
+    hint: "BB1E.Bastion.Configuration.Hint",
     icon: "fas fa-chess-rook",
     type: BastionSettingsConfig,
     restricted: true
   });
 
-  game.settings.register("dnd5e", "bastionConfiguration", {
+  game.settings.register("bb1e", "bastionConfiguration", {
     name: "Bastion Configuration",
     scope: "world",
     config: false,
@@ -284,133 +284,133 @@ export function registerSystemSettings() {
       enabled: false,
       duration: 7
     },
-    onChange: () => game.dnd5e.bastion.initializeUI()
+    onChange: () => game.bb1e.bastion.initializeUI()
   });
 
   // Combat Settings
-  game.settings.registerMenu("dnd5e", "combatConfiguration", {
-    name: "SETTINGS.DND5E.COMBAT.Name",
-    label: "SETTINGS.DND5E.COMBAT.Label",
-    hint: "SETTINGS.DND5E.COMBAT.Hint",
+  game.settings.registerMenu("bb1e", "combatConfiguration", {
+    name: "SETTINGS.BB1E.COMBAT.Name",
+    label: "SETTINGS.BB1E.COMBAT.Label",
+    hint: "SETTINGS.BB1E.COMBAT.Hint",
     icon: "fas fa-explosion",
     type: CombatSettingsConfig,
     restricted: true
   });
 
-  game.settings.register("dnd5e", "autoRecharge", {
-    name: "SETTINGS.DND5E.NPCS.AutoRecharge.Name",
-    hint: "SETTINGS.DND5E.NPCS.AutoRecharge.Hint",
+  game.settings.register("bb1e", "autoRecharge", {
+    name: "SETTINGS.BB1E.NPCS.AutoRecharge.Name",
+    hint: "SETTINGS.BB1E.NPCS.AutoRecharge.Hint",
     scope: "world",
     config: false,
     default: "no",
     type: String,
     choices: {
-      no: "SETTINGS.DND5E.NPCS.AutoRecharge.No",
-      silent: "SETTINGS.DND5E.NPCS.AutoRecharge.Silent",
-      yes: "SETTINGS.DND5E.NPCS.AutoRecharge.Yes"
+      no: "SETTINGS.BB1E.NPCS.AutoRecharge.No",
+      silent: "SETTINGS.BB1E.NPCS.AutoRecharge.Silent",
+      yes: "SETTINGS.BB1E.NPCS.AutoRecharge.Yes"
     }
   });
 
-  game.settings.register("dnd5e", "autoRollNPCHP", {
-    name: "SETTINGS.DND5E.NPCS.AutoRollNPCHP.Name",
-    hint: "SETTINGS.DND5E.NPCS.AutoRollNPCHP.Hint",
+  game.settings.register("bb1e", "autoRollNPCHP", {
+    name: "SETTINGS.BB1E.NPCS.AutoRollNPCHP.Name",
+    hint: "SETTINGS.BB1E.NPCS.AutoRollNPCHP.Hint",
     scope: "world",
     config: false,
     default: "no",
     type: String,
     choices: {
-      no: "SETTINGS.DND5E.NPCS.AutoRollNPCHP.No",
-      silent: "SETTINGS.DND5E.NPCS.AutoRollNPCHP.Silent",
-      yes: "SETTINGS.DND5E.NPCS.AutoRollNPCHP.Yes"
+      no: "SETTINGS.BB1E.NPCS.AutoRollNPCHP.No",
+      silent: "SETTINGS.BB1E.NPCS.AutoRollNPCHP.Silent",
+      yes: "SETTINGS.BB1E.NPCS.AutoRollNPCHP.Yes"
     }
   });
 
-  game.settings.register("dnd5e", "criticalDamageModifiers", {
-    name: "SETTINGS.DND5E.CRITICAL.MultiplyModifiers.Name",
-    hint: "SETTINGS.DND5E.CRITICAL.MultiplyModifiers.Hint",
+  game.settings.register("bb1e", "criticalDamageModifiers", {
+    name: "SETTINGS.BB1E.CRITICAL.MultiplyModifiers.Name",
+    hint: "SETTINGS.BB1E.CRITICAL.MultiplyModifiers.Hint",
     scope: "world",
     config: false,
     type: Boolean,
     default: false
   });
 
-  game.settings.register("dnd5e", "criticalDamageMaxDice", {
-    name: "SETTINGS.DND5E.CRITICAL.MaxDice.Name",
-    hint: "SETTINGS.DND5E.CRITICAL.MaxDice.Hint",
+  game.settings.register("bb1e", "criticalDamageMaxDice", {
+    name: "SETTINGS.BB1E.CRITICAL.MaxDice.Name",
+    hint: "SETTINGS.BB1E.CRITICAL.MaxDice.Hint",
     scope: "world",
     config: false,
     type: Boolean,
     default: false
   });
 
-  game.settings.register("dnd5e", "initiativeDexTiebreaker", {
-    name: "SETTINGS.DND5E.COMBAT.DexTiebreaker.Name",
-    hint: "SETTINGS.DND5E.COMBAT.DexTiebreaker.Hint",
+  game.settings.register("bb1e", "initiativeDexTiebreaker", {
+    name: "SETTINGS.BB1E.COMBAT.DexTiebreaker.Name",
+    hint: "SETTINGS.BB1E.COMBAT.DexTiebreaker.Hint",
     scope: "world",
     config: false,
     default: false,
     type: Boolean
   });
 
-  game.settings.register("dnd5e", "initiativeScore", {
-    name: "SETTINGS.DND5E.COMBAT.InitiativeScore.Name",
-    hint: "SETTINGS.DND5E.COMBAT.InitiativeScore.Hint",
+  game.settings.register("bb1e", "initiativeScore", {
+    name: "SETTINGS.BB1E.COMBAT.InitiativeScore.Name",
+    hint: "SETTINGS.BB1E.COMBAT.InitiativeScore.Hint",
     scope: "world",
     config: false,
     default: "none",
     type: String,
     choices: {
-      none: "SETTINGS.DND5E.COMBAT.InitiativeScore.None",
-      npcs: "SETTINGS.DND5E.COMBAT.InitiativeScore.NPCs",
-      all: "SETTINGS.DND5E.COMBAT.InitiativeScore.All"
+      none: "SETTINGS.BB1E.COMBAT.InitiativeScore.None",
+      npcs: "SETTINGS.BB1E.COMBAT.InitiativeScore.NPCs",
+      all: "SETTINGS.BB1E.COMBAT.InitiativeScore.All"
     }
   });
 
   // Variant Rules
-  game.settings.registerMenu("dnd5e", "variantRulesConfiguration", {
-    name: "SETTINGS.DND5E.VARIANT.Name",
-    label: "SETTINGS.DND5E.VARIANT.Label",
-    hint: "SETTINGS.DND5E.VARIANT.Hint",
+  game.settings.registerMenu("bb1e", "variantRulesConfiguration", {
+    name: "SETTINGS.BB1E.VARIANT.Name",
+    label: "SETTINGS.BB1E.VARIANT.Label",
+    hint: "SETTINGS.BB1E.VARIANT.Hint",
     icon: "fas fa-list-check",
     type: VariantRulesSettingsConfig,
     restricted: true
   });
 
-  game.settings.register("dnd5e", "allowFeats", {
-    name: "SETTINGS.DND5E.VARIANT.AllowFeats.Name",
-    hint: "SETTINGS.DND5E.VARIANT.AllowFeats.Hint",
+  game.settings.register("bb1e", "allowFeats", {
+    name: "SETTINGS.BB1E.VARIANT.AllowFeats.Name",
+    hint: "SETTINGS.BB1E.VARIANT.AllowFeats.Hint",
     scope: "world",
     config: false,
     default: true,
     type: Boolean
   });
 
-  game.settings.register("dnd5e", "currencyWeight", {
-    name: "SETTINGS.DND5E.VARIANT.CurrencyWeight.Name",
-    hint: "SETTINGS.DND5E.VARIANT.CurrencyWeight.Hint",
+  game.settings.register("bb1e", "currencyWeight", {
+    name: "SETTINGS.BB1E.VARIANT.CurrencyWeight.Name",
+    hint: "SETTINGS.BB1E.VARIANT.CurrencyWeight.Hint",
     scope: "world",
     config: false,
     default: true,
     type: Boolean
   });
 
-  game.settings.register("dnd5e", "encumbrance", {
-    name: "SETTINGS.DND5E.VARIANT.Encumbrance.Name",
-    hint: "SETTINGS.DND5E.VARIANT.Encumbrance.Hint",
+  game.settings.register("bb1e", "encumbrance", {
+    name: "SETTINGS.BB1E.VARIANT.Encumbrance.Name",
+    hint: "SETTINGS.BB1E.VARIANT.Encumbrance.Hint",
     scope: "world",
     config: false,
     default: "none",
     type: String,
     choices: {
-      none: "SETTINGS.DND5E.VARIANT.Encumbrance.None",
-      normal: "SETTINGS.DND5E.VARIANT.Encumbrance.Normal",
-      variant: "SETTINGS.DND5E.VARIANT.Encumbrance.Variant"
+      none: "SETTINGS.BB1E.VARIANT.Encumbrance.None",
+      normal: "SETTINGS.BB1E.VARIANT.Encumbrance.Normal",
+      variant: "SETTINGS.BB1E.VARIANT.Encumbrance.Variant"
     }
   });
 
-  game.settings.register("dnd5e", "honorScore", {
-    name: "SETTINGS.DND5E.VARIANT.HonorScore.Name",
-    hint: "SETTINGS.DND5E.VARIANT.HonorScore.Hint",
+  game.settings.register("bb1e", "honorScore", {
+    name: "SETTINGS.BB1E.VARIANT.HonorScore.Name",
+    hint: "SETTINGS.BB1E.VARIANT.HonorScore.Hint",
     scope: "world",
     config: false,
     default: false,
@@ -418,50 +418,50 @@ export function registerSystemSettings() {
     requiresReload: true
   });
 
-  game.settings.register("dnd5e", "levelingMode", {
-    name: "SETTINGS.DND5E.VARIANT.LevelingMode.Name",
-    hint: "SETTINGS.DND5E.VARIANT.LevelingMode.Hint",
+  game.settings.register("bb1e", "levelingMode", {
+    name: "SETTINGS.BB1E.VARIANT.LevelingMode.Name",
+    hint: "SETTINGS.BB1E.VARIANT.LevelingMode.Hint",
     scope: "world",
     config: false,
     default: "xpBoons",
     type: String,
     choices: {
-      noxp: "SETTINGS.DND5E.VARIANT.LevelingMode.NoXP",
-      xp: "SETTINGS.DND5E.VARIANT.LevelingMode.XP",
-      xpBoons: "SETTINGS.DND5E.VARIANT.LevelingMode.XPBoons"
+      noxp: "SETTINGS.BB1E.VARIANT.LevelingMode.NoXP",
+      xp: "SETTINGS.BB1E.VARIANT.LevelingMode.XP",
+      xpBoons: "SETTINGS.BB1E.VARIANT.LevelingMode.XPBoons"
     }
   });
 
-  game.settings.register("dnd5e", "proficiencyModifier", {
-    name: "SETTINGS.DND5E.VARIANT.ProficiencyModifier.Name",
-    hint: "SETTINGS.DND5E.VARIANT.ProficiencyModifier.Hint",
+  game.settings.register("bb1e", "proficiencyModifier", {
+    name: "SETTINGS.BB1E.VARIANT.ProficiencyModifier.Name",
+    hint: "SETTINGS.BB1E.VARIANT.ProficiencyModifier.Hint",
     scope: "world",
     config: false,
     default: "bonus",
     type: String,
     choices: {
-      bonus: "SETTINGS.DND5E.VARIANT.ProficiencyModifier.Bonus",
-      dice: "SETTINGS.DND5E.VARIANT.ProficiencyModifier.Dice"
+      bonus: "SETTINGS.BB1E.VARIANT.ProficiencyModifier.Bonus",
+      dice: "SETTINGS.BB1E.VARIANT.ProficiencyModifier.Dice"
     }
   });
 
-  game.settings.register("dnd5e", "restVariant", {
-    name: "SETTINGS.DND5E.VARIANT.Rest.Name",
-    hint: "SETTINGS.DND5E.VARIANT.Rest.Hint",
+  game.settings.register("bb1e", "restVariant", {
+    name: "SETTINGS.BB1E.VARIANT.Rest.Name",
+    hint: "SETTINGS.BB1E.VARIANT.Rest.Hint",
     scope: "world",
     config: false,
     default: "normal",
     type: String,
     choices: {
-      normal: "SETTINGS.DND5E.VARIANT.Rest.Normal",
-      gritty: "SETTINGS.DND5E.VARIANT.Rest.Gritty",
-      epic: "SETTINGS.DND5E.VARIANT.Rest.Epic"
+      normal: "SETTINGS.BB1E.VARIANT.Rest.Normal",
+      gritty: "SETTINGS.BB1E.VARIANT.Rest.Gritty",
+      epic: "SETTINGS.BB1E.VARIANT.Rest.Epic"
     }
   });
 
-  game.settings.register("dnd5e", "sanityScore", {
-    name: "SETTINGS.DND5E.VARIANT.SanityScore.Name",
-    hint: "SETTINGS.DND5E.VARIANT.SanityScore.Hint",
+  game.settings.register("bb1e", "sanityScore", {
+    name: "SETTINGS.BB1E.VARIANT.SanityScore.Name",
+    hint: "SETTINGS.BB1E.VARIANT.SanityScore.Hint",
     scope: "world",
     config: false,
     default: false,
@@ -470,60 +470,60 @@ export function registerSystemSettings() {
   });
 
   // Visibility Settings
-  game.settings.registerMenu("dnd5e", "visibilityConfiguration", {
-    name: "SETTINGS.DND5E.VISIBILITY.Name",
-    label: "SETTINGS.DND5E.VISIBILITY.Label",
-    hint: "SETTINGS.DND5E.VISIBILITY.Hint",
+  game.settings.registerMenu("bb1e", "visibilityConfiguration", {
+    name: "SETTINGS.BB1E.VISIBILITY.Name",
+    label: "SETTINGS.BB1E.VISIBILITY.Label",
+    hint: "SETTINGS.BB1E.VISIBILITY.Hint",
     icon: "fas fa-eye",
     type: VisibilitySettingsConfig,
     restricted: true
   });
 
-  game.settings.register("dnd5e", "attackRollVisibility", {
-    name: "SETTINGS.DND5E.VISIBILITY.Attack.Name",
-    hint: "SETTINGS.DND5E.VISIBILITY.Attack.Hint",
+  game.settings.register("bb1e", "attackRollVisibility", {
+    name: "SETTINGS.BB1E.VISIBILITY.Attack.Name",
+    hint: "SETTINGS.BB1E.VISIBILITY.Attack.Hint",
     scope: "world",
     config: false,
     default: "none",
     type: String,
     choices: {
-      all: "SETTINGS.DND5E.VISIBILITY.Attack.All",
-      hideAC: "SETTINGS.DND5E.VISIBILITY.Attack.HideAC",
-      none: "SETTINGS.DND5E.VISIBILITY.Attack.None"
+      all: "SETTINGS.BB1E.VISIBILITY.Attack.All",
+      hideAC: "SETTINGS.BB1E.VISIBILITY.Attack.HideAC",
+      none: "SETTINGS.BB1E.VISIBILITY.Attack.None"
     }
   });
 
-  game.settings.register("dnd5e", "bloodied", {
-    name: "SETTINGS.DND5E.BLOODIED.Name",
-    hint: "SETTINGS.DND5E.BLOODIED.Hint",
+  game.settings.register("bb1e", "bloodied", {
+    name: "SETTINGS.BB1E.BLOODIED.Name",
+    hint: "SETTINGS.BB1E.BLOODIED.Hint",
     scope: "world",
     config: false,
     default: "player",
     type: String,
     choices: {
-      all: "SETTINGS.DND5E.BLOODIED.All",
-      player: "SETTINGS.DND5E.BLOODIED.Player",
-      none: "SETTINGS.DND5E.BLOODIED.None"
+      all: "SETTINGS.BB1E.BLOODIED.All",
+      player: "SETTINGS.BB1E.BLOODIED.Player",
+      none: "SETTINGS.BB1E.BLOODIED.None"
     }
   });
 
-  game.settings.register("dnd5e", "challengeVisibility", {
-    name: "SETTINGS.DND5E.VISIBILITY.Challenge.Name",
-    hint: "SETTINGS.DND5E.VISIBILITY.Challenge.Hint",
+  game.settings.register("bb1e", "challengeVisibility", {
+    name: "SETTINGS.BB1E.VISIBILITY.Challenge.Name",
+    hint: "SETTINGS.BB1E.VISIBILITY.Challenge.Hint",
     scope: "world",
     config: false,
     default: "player",
     type: String,
     choices: {
-      all: "SETTINGS.DND5E.VISIBILITY.Challenge.All",
-      player: "SETTINGS.DND5E.VISIBILITY.Challenge.Player",
-      none: "SETTINGS.DND5E.VISIBILITY.Challenge.None"
+      all: "SETTINGS.BB1E.VISIBILITY.Challenge.All",
+      player: "SETTINGS.BB1E.VISIBILITY.Challenge.Player",
+      none: "SETTINGS.BB1E.VISIBILITY.Challenge.None"
     }
   });
 
-  game.settings.register("dnd5e", "concealItemDescriptions", {
-    name: "SETTINGS.DND5E.VISIBILITY.ItemDescriptions.Name",
-    hint: "SETTINGS.DND5E.VISIBILITY.ItemDescriptions.Hint",
+  game.settings.register("bb1e", "concealItemDescriptions", {
+    name: "SETTINGS.BB1E.VISIBILITY.ItemDescriptions.Name",
+    hint: "SETTINGS.BB1E.VISIBILITY.ItemDescriptions.Hint",
     scope: "world",
     config: false,
     default: false,
@@ -531,7 +531,7 @@ export function registerSystemSettings() {
   });
 
   // Primary Group
-  game.settings.register("dnd5e", "primaryParty", {
+  game.settings.register("bb1e", "primaryParty", {
     name: "Primary Party",
     scope: "world",
     config: false,
@@ -541,9 +541,9 @@ export function registerSystemSettings() {
   });
 
   // Control hints
-  game.settings.register("dnd5e", "controlHints", {
-    name: "DND5E.Controls.Name",
-    hint: "DND5E.Controls.Hint",
+  game.settings.register("bb1e", "controlHints", {
+    name: "BB1E.Controls.Name",
+    hint: "BB1E.Controls.Hint",
     scope: "client",
     config: true,
     type: Boolean,
@@ -551,12 +551,12 @@ export function registerSystemSettings() {
   });
 
   // NPC sheet default skills
-  game.settings.register("dnd5e", "defaultSkills", {
-    name: "SETTINGS.DND5E.DEFAULTSKILLS.Name",
-    hint: "SETTINGS.DND5E.DEFAULTSKILLS.Hint",
+  game.settings.register("bb1e", "defaultSkills", {
+    name: "SETTINGS.BB1E.DEFAULTSKILLS.Name",
+    hint: "SETTINGS.BB1E.DEFAULTSKILLS.Hint",
     type: new foundry.data.fields.SetField(
       new foundry.data.fields.StringField({
-        choices: () => CONFIG.DND5E.skills
+        choices: () => CONFIG.BB1E.skills
       })
     ),
     default: [],
@@ -570,25 +570,25 @@ export function registerSystemSettings() {
  * Register additional settings after modules have had a chance to initialize to give them a chance to modify choices.
  */
 export function registerDeferredSettings() {
-  game.settings.register("dnd5e", "theme", {
-    name: "SETTINGS.DND5E.THEME.Name",
-    hint: "SETTINGS.DND5E.THEME.Hint",
+  game.settings.register("bb1e", "theme", {
+    name: "SETTINGS.BB1E.THEME.Name",
+    hint: "SETTINGS.BB1E.THEME.Hint",
     scope: "client",
     config: false,
     default: "",
     type: String,
     choices: {
-      "": "SHEETS.DND5E.THEME.Automatic",
-      ...CONFIG.DND5E.themes
+      "": "SHEETS.BB1E.THEME.Automatic",
+      ...CONFIG.BB1E.themes
     },
     onChange: s => setTheme(document.body, s)
   });
 
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
-    setTheme(document.body, game.settings.get("dnd5e", "theme"));
+    setTheme(document.body, game.settings.get("bb1e", "theme"));
   });
   matchMedia("(prefers-contrast: more)").addEventListener("change", () => {
-    setTheme(document.body, game.settings.get("dnd5e", "theme"));
+    setTheme(document.body, game.settings.get("bb1e", "theme"));
   });
 
   // Hook into core color scheme setting.
@@ -608,52 +608,52 @@ export function registerDeferredSettings() {
  * Update configuration data when legacy rules are set.
  */
 export function applyLegacyRules() {
-  const DND5E = CONFIG.DND5E;
+  const BB1E = CONFIG.BB1E;
 
   // Set half-casters to round down.
-  DND5E.spellcasting.spell.progression.half.roundUp = false;
+  BB1E.spellcasting.spell.progression.half.roundUp = false;
 
   // Adjust Wild Shape and Polymorph presets.
   for ( const preset of ["polymorph", "wildshape"] ) {
-    DND5E.transformation.presets[preset].settings.keep.delete("hp");
-    DND5E.transformation.presets[preset].settings.keep.delete("languages");
-    DND5E.transformation.presets[preset].settings.keep.delete("type");
-    delete DND5E.transformation.presets[preset].settings.tempFormula;
+    BB1E.transformation.presets[preset].settings.keep.delete("hp");
+    BB1E.transformation.presets[preset].settings.keep.delete("languages");
+    BB1E.transformation.presets[preset].settings.keep.delete("type");
+    delete BB1E.transformation.presets[preset].settings.tempFormula;
   }
 
   // Adjust language categories.
-  delete DND5E.languages.standard.children.sign;
-  DND5E.languages.exotic.children.draconic = DND5E.languages.standard.children.draconic;
-  delete DND5E.languages.standard.children.draconic;
-  DND5E.languages.cant = DND5E.languages.exotic.children.cant;
-  delete DND5E.languages.exotic.children.cant;
-  DND5E.languages.druidic = DND5E.languages.exotic.children.druidic;
-  delete DND5E.languages.exotic.children.druidic;
+  delete BB1E.languages.standard.children.sign;
+  BB1E.languages.exotic.children.draconic = BB1E.languages.standard.children.draconic;
+  delete BB1E.languages.standard.children.draconic;
+  BB1E.languages.cant = BB1E.languages.exotic.children.cant;
+  delete BB1E.languages.exotic.children.cant;
+  BB1E.languages.druidic = BB1E.languages.exotic.children.druidic;
+  delete BB1E.languages.exotic.children.druidic;
 
   // Stunned stops movement in legacy & surprised doesn't provide initiative disadvantage.
-  DND5E.conditionEffects.noMovement.add("stunned");
-  DND5E.conditionEffects.initiativeAdvantage.delete("invisible");
-  DND5E.conditionEffects.initiativeDisadvantage.delete("incapacitated");
-  DND5E.conditionEffects.initiativeDisadvantage.delete("surprised");
+  BB1E.conditionEffects.noMovement.add("stunned");
+  BB1E.conditionEffects.initiativeAdvantage.delete("invisible");
+  BB1E.conditionEffects.initiativeDisadvantage.delete("incapacitated");
+  BB1E.conditionEffects.initiativeDisadvantage.delete("surprised");
 
   // Incapacitated creatures within 2 size categories still cannot be moved through in legacy
-  delete DND5E.conditionTypes.incapacitated.neverBlockMovement;
+  delete BB1E.conditionTypes.incapacitated.neverBlockMovement;
 
   // Adjust references.
-  Object.assign(DND5E.rules, LEGACY.RULES);
+  Object.assign(BB1E.rules, LEGACY.RULES);
   for ( const [cat, value] of Object.entries(LEGACY.REFERENCES) ) {
-    Object.entries(value).forEach(([k, v]) => DND5E[cat][k].reference = v);
+    Object.entries(value).forEach(([k, v]) => BB1E[cat][k].reference = v);
   }
 
   // Adjust base item IDs.
   for ( const [cat, value] of Object.entries(LEGACY.IDS) ) {
-    if ( cat === "focusTypes" ) Object.entries(value).forEach(([k, v]) => DND5E[cat][k].itemIds = v);
-    else if ( cat === "tools" ) Object.entries(value).forEach(([k, v]) => DND5E[cat][k].id = v);
-    else DND5E[cat] = value;
+    if ( cat === "focusTypes" ) Object.entries(value).forEach(([k, v]) => BB1E[cat][k].itemIds = v);
+    else if ( cat === "tools" ) Object.entries(value).forEach(([k, v]) => BB1E[cat][k].id = v);
+    else BB1E[cat] = value;
   }
 
   // Swap spell lists.
-  DND5E.SPELL_LISTS = LEGACY.SPELL_LISTS;
+  BB1E.SPELL_LISTS = LEGACY.SPELL_LISTS;
 }
 
 /* -------------------------------------------- */
@@ -666,7 +666,7 @@ export function applyLegacyRules() {
  */
 export function setTheme(element, theme="", flags=new Set()) {
   if ( foundry.utils.getType(theme) === "Object" ) theme = theme.applications;
-  element.className = element.className.replace(/\bdnd5e-(theme|flag)-[\w-]+\b/g, "");
+  element.className = element.className.replace(/\bbb1e-(theme|flag)-[\w-]+\b/g, "");
 
   // Primary Theme
   if ( !theme && (element === document.body) ) {
@@ -674,13 +674,13 @@ export function setTheme(element, theme="", flags=new Set()) {
     if ( matchMedia("(prefers-color-scheme: light)").matches ) theme = "light";
   }
   if ( theme ) {
-    element.classList.add(`dnd5e-theme-${theme.slugify()}`);
+    element.classList.add(`bb1e-theme-${theme.slugify()}`);
     element.dataset.theme = theme;
   }
   else delete element.dataset.theme;
 
   // Additional Flags
   if ( (element === document.body) && matchMedia("(prefers-contrast: more)").matches ) flags.add("high-contrast");
-  for ( const flag of flags ) element.classList.add(`dnd5e-flag-${flag.slugify()}`);
+  for ( const flag of flags ) element.classList.add(`bb1e-flag-${flag.slugify()}`);
   element.dataset.themeFlags = Array.from(flags).join(" ");
 }

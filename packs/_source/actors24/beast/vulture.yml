@@ -1,7 +1,7 @@
 _id: mmVulture0000000
 name: Vulture
 type: npc
-img: systems/dnd5e/tokens/beast/Vulture.webp
+img: systems/bb1e/tokens/beast/Vulture.webp
 system:
   currency:
     pp: 0
@@ -404,7 +404,7 @@ prototypeToken:
   width: 1
   height: 1
   texture:
-    src: systems/dnd5e/tokens/beast/Vulture.webp
+    src: systems/bb1e/tokens/beast/Vulture.webp
     anchorX: 0.5
     anchorY: 0.5
     offsetX: 0
@@ -517,14 +517,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmPackTactics000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmPackTactics000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1738013077458
       modifiedTime: 1740680158246
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -662,19 +662,19 @@ items:
     img: icons/commodities/bones/beak-hooked-red.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmBeak0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmBeak0000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1738013079393
       modifiedTime: 1740680158246
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -686,11 +686,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1732598129404
   modifiedTime: 1745256826433
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

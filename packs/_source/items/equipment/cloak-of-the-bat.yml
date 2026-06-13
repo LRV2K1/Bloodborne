@@ -15,7 +15,7 @@ system:
 
       <p>While wearing the cloak in an area of dim light or darkness, you can
       use your action to cast
-      @UUID[Compendium.dnd5e.spells.Item.04nMsTWkIFvkbXlY]{Polymorph} on
+      @UUID[Compendium.bb1e.spells.Item.04nMsTWkIFvkbXlY]{Polymorph} on
       yourself, transforming into a bat. While you are in the form of the bat,
       you retain your Intelligence, Wisdom, and Charisma scores.</p>
 
@@ -69,8 +69,8 @@ system:
   properties:
     - mgc
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: utility
       activation:
         type: action
@@ -138,10 +138,10 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.345'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1725037123236
   modifiedTime: 1750697344647
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!Aq1rhgcgFnwu2T4I'

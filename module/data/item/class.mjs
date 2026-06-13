@@ -16,7 +16,7 @@ const { BooleanField, NumberField, SchemaField, SetField, StringField } = foundr
  *
  * @property {object} hd                        Object describing hit dice properties.
  * @property {string} hd.additional             Additional hit dice beyond the level of the class.
- * @property {string} hd.denomination           Denomination of hit dice available as defined in `DND5E.hitDieTypes`.
+ * @property {string} hd.denomination           Denomination of hit dice available as defined in `BB1E.hitDieTypes`.
  * @property {number} hd.spent                  Number of hit dice consumed.
  * @property {number} levels                    Current number of levels in this class.
  * @property {object} primaryAbility
@@ -35,7 +35,7 @@ export default class ClassData extends ItemDataModel.mixin(
   /* -------------------------------------------- */
 
   /** @override */
-  static LOCALIZATION_PREFIXES = ["DND5E.CLASS", "DND5E.SOURCE"];
+  static LOCALIZATION_PREFIXES = ["BB1E.CLASS", "BB1E.SOURCE"];
 
   /* -------------------------------------------- */
 
@@ -66,7 +66,7 @@ export default class ClassData extends ItemDataModel.mixin(
   static get compendiumBrowserFilters() {
     return new Map([
       ["hasSpellcasting", {
-        label: "DND5E.CompendiumBrowser.Filters.HasSpellcasting",
+        label: "BB1E.CompendiumBrowser.Filters.HasSpellcasting",
         type: "boolean",
         createFilter: (filters, value, def) => {
           if ( value === 0 ) return;
@@ -126,9 +126,9 @@ export default class ClassData extends ItemDataModel.mixin(
     context.subtitles = [{ label: game.i18n.localize(CONFIG.Item.typeLabels.class) }];
     context.singleDescription = true;
 
-    context.parts = ["dnd5e.details-class", "dnd5e.details-spellcasting", "dnd5e.details-starting-equipment"];
-    context.hitDieOptions = CONFIG.DND5E.hitDieTypes.map(d => ({ value: d, label: d }));
-    context.primaryAbilities = Object.entries(CONFIG.DND5E.abilities).map(([value, data]) => ({
+    context.parts = ["bb1e.details-class", "bb1e.details-spellcasting", "bb1e.details-starting-equipment"];
+    context.hitDieOptions = CONFIG.BB1E.hitDieTypes.map(d => ({ value: d, label: d }));
+    context.primaryAbilities = Object.entries(CONFIG.BB1E.abilities).map(([value, data]) => ({
       value, label: data.label, selected: this.primaryAbility.value.has(value)
     }));
   }
@@ -241,7 +241,7 @@ export default class ClassData extends ItemDataModel.mixin(
       needsMigration = true;
     }
 
-    if ( needsMigration ) foundry.utils.setProperty(source, "flags.dnd5e.persistSourceMigration", true);
+    if ( needsMigration ) foundry.utils.setProperty(source, "flags.bb1e.persistSourceMigration", true);
   }
 
   /* -------------------------------------------- */
@@ -296,23 +296,23 @@ export default class ClassData extends ItemDataModel.mixin(
 
     // Check to make sure the updated class level isn't below zero
     if ( changed.system.levels <= 0 ) {
-      ui.notifications.warn("DND5E.MaxClassLevelMinimumWarn", { localize: true });
+      ui.notifications.warn("BB1E.MaxClassLevelMinimumWarn", { localize: true });
       changed.system.levels = 1;
     }
 
     // Check to make sure the updated class level doesn't exceed level cap
-    if ( changed.system.levels > CONFIG.DND5E.maxLevel ) {
-      ui.notifications.warn(game.i18n.format("DND5E.MaxClassLevelExceededWarn", { max: CONFIG.DND5E.maxLevel }));
-      changed.system.levels = CONFIG.DND5E.maxLevel;
+    if ( changed.system.levels > CONFIG.BB1E.maxLevel ) {
+      ui.notifications.warn(game.i18n.format("BB1E.MaxClassLevelExceededWarn", { max: CONFIG.BB1E.maxLevel }));
+      changed.system.levels = CONFIG.BB1E.maxLevel;
     }
 
     if ( this.parent.actor?.type !== "character" ) return;
 
     // Check to ensure the updated character doesn't exceed level cap
     const newCharacterLevel = this.parent.actor.system.details.level + (changed.system.levels - this.levels);
-    if ( newCharacterLevel > CONFIG.DND5E.maxLevel ) {
-      ui.notifications.warn(game.i18n.format("DND5E.MaxCharacterLevelExceededWarn", { max: CONFIG.DND5E.maxLevel }));
-      changed.system.levels -= newCharacterLevel - CONFIG.DND5E.maxLevel;
+    if ( newCharacterLevel > CONFIG.BB1E.maxLevel ) {
+      ui.notifications.warn(game.i18n.format("BB1E.MaxCharacterLevelExceededWarn", { max: CONFIG.BB1E.maxLevel }));
+      changed.system.levels -= newCharacterLevel - CONFIG.BB1E.maxLevel;
     }
   }
 

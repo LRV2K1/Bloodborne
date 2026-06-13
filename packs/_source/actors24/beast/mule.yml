@@ -667,14 +667,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmHooves00000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmHooves00000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712723648
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -718,12 +718,12 @@ items:
     effects:
       - name: Beast of Burden
         img: icons/containers/bags/pack-leather-brown.webp
-        origin: Compendium.dnd-monster-manual.features.Item.mmBeastOfBurden0
+        origin: Compendium.bb-monster-manual.features.Item.mmBeastOfBurden0
         _id: VW9jjwa34EHjrXBB
         type: base
         system: {}
         changes:
-          - key: flags.dnd5e.powerfulBuild
+          - key: flags.bb1e.powerfulBuild
             mode: 5
             value: '1'
             priority: null
@@ -746,7 +746,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -756,14 +756,14 @@ items:
           !actors.items.effects!mmMule0000000000.mmBeastOfBurden0.VW9jjwa34EHjrXBB
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmBeastOfBurden0
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmBeastOfBurden0
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712723648
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -778,10 +778,10 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1740679135164
   modifiedTime: 1745712723681
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!actors!mmMule0000000000'

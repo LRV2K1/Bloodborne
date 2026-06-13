@@ -27,7 +27,7 @@ system:
 
       <p><strong>Bronze Griffon</strong>. This bronze statuette is of a griffon
       rampant. It can become a
-      @UUID[Compendium.dnd5e.monsters.Actor.h052EIIUmRwJum65]{Griffon} for up to
+      @UUID[Compendium.bb1e.monsters.Actor.h052EIIUmRwJum65]{Griffon} for up to
       6 hours. Once it has been used, it can't be used again until 5 days have
       passed.</p>
     chat: ''
@@ -73,8 +73,8 @@ system:
     - mgc
   magicalBonus: null
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: utility
       activation:
         type: action
@@ -143,10 +143,10 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.345'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1725037127840
   modifiedTime: 1750697344647
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 _key: '!items!CI58LNiwrTpmWYMp'

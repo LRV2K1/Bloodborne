@@ -605,14 +605,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmSwarm000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmSwarm000000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737052598411
       modifiedTime: 1745712728166
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -818,8 +818,8 @@ items:
     img: icons/magic/death/hand-withered-gray.webp
     effects:
       - name: Prone
-        img: systems/dnd5e/icons/svg/statuses/prone.svg
-        origin: Compendium.dnd-monster-manual.features.Item.mmSwarmOfGraspin
+        img: systems/bb1e/icons/svg/statuses/prone.svg
+        origin: Compendium.bb-monster-manual.features.Item.mmSwarmOfGraspin
         _id: WJe5ci1Tiu0hQCb8
         type: base
         system: {}
@@ -846,7 +846,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.2.0
           createdTime: null
           modifiedTime: null
@@ -855,19 +855,19 @@ items:
         _key: >-
           !actors.items.effects!mmSwarmOfCrawlin.mmSwarmOfGraspin.WJe5ci1Tiu0hQCb8
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmSwarmOfGraspin
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmSwarmOfGraspin
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: 1737052601026
       modifiedTime: 1745712728166
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -879,11 +879,11 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1732598129404
   modifiedTime: 1745712728192
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

@@ -15,9 +15,9 @@ export default class ActiveEffect5e extends ActiveEffect {
    * @type {Record<string, string>}
    */
   static ID = {
-    BLOODIED: staticID("dnd5ebloodied"),
-    ENCUMBERED: staticID("dnd5eencumbered"),
-    EXHAUSTION: staticID("dnd5eexhaustion")
+    BLOODIED: staticID("bb1ebloodied"),
+    ENCUMBERED: staticID("bb1eencumbered"),
+    EXHAUSTION: staticID("bb1eexhaustion")
   };
 
   /* -------------------------------------------- */
@@ -43,7 +43,7 @@ export default class ActiveEffect5e extends ActiveEffect {
   /* -------------------------------------------- */
 
   /** @inheritdoc */
-  static LOCALIZATION_PREFIXES = [...super.LOCALIZATION_PREFIXES, "DND5E.ACTIVEEFFECT"];
+  static LOCALIZATION_PREFIXES = [...super.LOCALIZATION_PREFIXES, "BB1E.ACTIVEEFFECT"];
 
   /* -------------------------------------------- */
 
@@ -65,7 +65,7 @@ export default class ActiveEffect5e extends ActiveEffect {
     if ( this.target?.testUserPermission(game.user, "OBSERVER") ) return false;
 
     // Hide bloodied status effect from players unless the token is friendly
-    if ( (this.id === this.constructor.ID.BLOODIED) && (game.settings.get("dnd5e", "bloodied") === "player") ) {
+    if ( (this.id === this.constructor.ID.BLOODIED) && (game.settings.get("bb1e", "bloodied") === "player") ) {
       return this.target?.token?.disposition !== foundry.CONST.TOKEN_DISPOSITIONS.FRIENDLY;
     }
 
@@ -78,7 +78,7 @@ export default class ActiveEffect5e extends ActiveEffect {
   get isSuppressed() {
     if ( super.isSuppressed ) return true;
     if ( this.type === "enchantment" ) return false;
-    if ( this.parent instanceof dnd5e.documents.Item5e ) return this.parent.areEffectsSuppressed;
+    if ( this.parent instanceof bb1e.documents.Item5e ) return this.parent.areEffectsSuppressed;
     return false;
   }
 
@@ -96,7 +96,7 @@ export default class ActiveEffect5e extends ActiveEffect {
    * @returns {Promise<Actor5e|Item5e|null>}
    */
   async getSource() {
-    if ( (this.target instanceof dnd5e.documents.Actor5e) && (this.parent instanceof dnd5e.documents.Item5e) ) {
+    if ( (this.target instanceof bb1e.documents.Actor5e) && (this.parent instanceof bb1e.documents.Item5e) ) {
       return this.parent;
     }
     return fromUuid(this.origin);
@@ -118,10 +118,10 @@ export default class ActiveEffect5e extends ActiveEffect {
   _initializeSource(data, options={}) {
     if ( data instanceof foundry.abstract.DataModel ) data = data.toObject();
 
-    if ( data.flags?.dnd5e?.type === "enchantment" ) {
+    if ( data.flags?.bb1e?.type === "enchantment" ) {
       data.type = "enchantment";
-      delete data.flags.dnd5e.type;
-      foundry.utils.setProperty(data, "flags.dnd5e.persistSourceMigration", true);
+      delete data.flags.bb1e.type;
+      foundry.utils.setProperty(data, "flags.bb1e.persistSourceMigration", true);
     }
 
     return super._initializeSource(data, options);
@@ -133,7 +133,7 @@ export default class ActiveEffect5e extends ActiveEffect {
   static migrateData(data) {
     data = super.migrateData(data);
     for ( const change of data.changes ?? [] ) {
-      if ( change.key === "flags.dnd5e.initiativeAdv" ) {
+      if ( change.key === "flags.bb1e.initiativeAdv" ) {
         change.key = "system.attributes.init.roll.mode";
         change.mode = CONST.ACTIVE_EFFECT_MODES.ADD;
         change.value = 1;
@@ -149,7 +149,7 @@ export default class ActiveEffect5e extends ActiveEffect {
   /** @inheritDoc */
   apply(doc, change) {
     // Ensure changes targeting flags use the proper types
-    if ( change.key.startsWith("flags.dnd5e.") ) change = this._prepareFlagChange(doc, change);
+    if ( change.key.startsWith("flags.bb1e.") ) change = this._prepareFlagChange(doc, change);
 
     // Properly handle formulas that don't exist as part of the data model
     if ( ActiveEffect5e.FORMULA_FIELDS.has(change.key) ) {
@@ -281,7 +281,7 @@ export default class ActiveEffect5e extends ActiveEffect {
    */
   _prepareFlagChange(actor, change) {
     const { key, value } = change;
-    const data = CONFIG.DND5E.characterFlags[key.replace("flags.dnd5e.", "")];
+    const data = CONFIG.BB1E.characterFlags[key.replace("flags.bb1e.", "")];
     if ( !data ) return change;
 
     // Set flag to initial value if it isn't present
@@ -311,7 +311,7 @@ export default class ActiveEffect5e extends ActiveEffect {
   determineSuppression() {
     foundry.utils.logCompatibilityWarning(
       "The `ActiveEffect5e#determineSuppression` method has been deprecated and is no longer necessary to call.",
-      { since: "DnD5e 5.1", until: "DnD5e 5.3" }
+      { since: "BB1e 5.1", until: "BB1e 5.3" }
     );
   }
   /* -------------------------------------------- */
@@ -322,7 +322,7 @@ export default class ActiveEffect5e extends ActiveEffect {
   prepareDerivedData() {
     super.prepareDerivedData();
     if ( this.id === this.constructor.ID.EXHAUSTION ) this._prepareExhaustionLevel();
-    if ( this.isAppliedEnchantment && this.uuid ) dnd5e.registry.enchantments.track(this.origin, this.uuid);
+    if ( this.isAppliedEnchantment && this.uuid ) bb1e.registry.enchantments.track(this.origin, this.uuid);
   }
 
   /* -------------------------------------------- */
@@ -332,14 +332,14 @@ export default class ActiveEffect5e extends ActiveEffect {
    * @protected
    */
   _prepareExhaustionLevel() {
-    const config = CONFIG.DND5E.conditionTypes.exhaustion;
-    let level = this.getFlag("dnd5e", "exhaustionLevel");
+    const config = CONFIG.BB1E.conditionTypes.exhaustion;
+    let level = this.getFlag("bb1e", "exhaustionLevel");
     if ( !Number.isFinite(level) ) level = 1;
     this.img = this.constructor._getExhaustionImage(level);
-    this.name = `${game.i18n.localize("DND5E.Exhaustion")} ${level}`;
+    this.name = `${game.i18n.localize("BB1E.Exhaustion")} ${level}`;
     if ( level >= config.levels ) {
       this.statuses.add("dead");
-      CONFIG.DND5E.statusEffects.dead.statuses?.forEach(s => this.statuses.add(s));
+      CONFIG.BB1E.statusEffects.dead.statuses?.forEach(s => this.statuses.add(s));
     }
   }
 
@@ -368,7 +368,7 @@ export default class ActiveEffect5e extends ActiveEffect {
   async createRiderConditions() {
     const riders = new Set();
 
-    for ( const status of this.getFlag("dnd5e", "riders.statuses") ?? [] ) {
+    for ( const status of this.getFlag("bb1e", "riders.statuses") ?? [] ) {
       riders.add(status);
     }
 
@@ -380,7 +380,7 @@ export default class ActiveEffect5e extends ActiveEffect {
     if ( !riders.size ) return [];
 
     const createRider = async id => {
-      const existing = this.parent.effects.get(staticID(`dnd5e${id}`));
+      const existing = this.parent.effects.get(staticID(`bb1e${id}`));
       if ( existing ) return;
       const effect = await ActiveEffect5e.fromStatusEffect(id);
       return effect.toObject();
@@ -400,17 +400,17 @@ export default class ActiveEffect5e extends ActiveEffect {
     let item;
     let profile;
     const { chatMessageOrigin } = options;
-    const { enchantmentProfile, activityId } = options.dnd5e ?? {};
+    const { enchantmentProfile, activityId } = options.bb1e ?? {};
 
     if ( chatMessageOrigin ) {
       const message = game.messages.get(options?.chatMessageOrigin);
       item = message?.getAssociatedItem();
       const activity = message?.getAssociatedActivity();
-      profile = activity?.effects.find(e => e._id === message?.getFlag("dnd5e", "use.enchantmentProfile"));
+      profile = activity?.effects.find(e => e._id === message?.getFlag("bb1e", "use.enchantmentProfile"));
     } else if ( enchantmentProfile && activityId ) {
       let activity;
       const origin = await fromUuid(this.origin);
-      if ( origin instanceof dnd5e.documents.activity.EnchantActivity ) {
+      if ( origin instanceof bb1e.documents.activity.EnchantActivity ) {
         activity = origin;
         item = activity.item;
       } else if ( origin instanceof Item ) {
@@ -445,7 +445,7 @@ export default class ActiveEffect5e extends ActiveEffect {
       const effectData = item.effects.get(id)?.toObject();
       if ( effectData ) {
         delete effectData._id;
-        delete effectData.flags?.dnd5e?.rider;
+        delete effectData.flags?.bb1e?.rider;
         effectData.origin = this.origin;
       }
       return effectData;
@@ -458,7 +458,7 @@ export default class ActiveEffect5e extends ActiveEffect {
     if ( this.parent.isEmbedded ) {
       const riderItems = await Item5e.createWithContents(
         (await Promise.all(profile.riders.item.map(uuid => fromUuid(uuid)))).filter(_ => _), {
-          transformAll: item => item.clone({ "flags.dnd5e.enchantment.origin": this.uuid }, { keepId: true })
+          transformAll: item => item.clone({ "flags.bb1e.enchantment.origin": this.uuid }, { keepId: true })
         }
       );
       createdItems = await this.parent.actor.createEmbeddedDocuments("Item", riderItems, { keepId: true });
@@ -492,7 +492,7 @@ export default class ActiveEffect5e extends ActiveEffect {
 
     // Enchantments cannot be added directly to actors
     if ( (this.type === "enchantment") && (this.parent instanceof Actor) ) {
-      ui.notifications.error("DND5E.ENCHANTMENT.Warning.NotOnActor", { localize: true });
+      ui.notifications.error("BB1E.ENCHANTMENT.Warning.NotOnActor", { localize: true });
       return false;
     }
 
@@ -527,9 +527,9 @@ export default class ActiveEffect5e extends ActiveEffect {
   /** @inheritDoc */
   _onUpdate(data, options, userId) {
     super._onUpdate(data, options, userId);
-    const originalLevel = foundry.utils.getProperty(options, "dnd5e.originalExhaustion");
-    const newLevel = foundry.utils.getProperty(data, "flags.dnd5e.exhaustionLevel");
-    const originalEncumbrance = foundry.utils.getProperty(options, "dnd5e.originalEncumbrance");
+    const originalLevel = foundry.utils.getProperty(options, "bb1e.originalExhaustion");
+    const newLevel = foundry.utils.getProperty(data, "flags.bb1e.exhaustionLevel");
+    const originalEncumbrance = foundry.utils.getProperty(options, "bb1e.originalEncumbrance");
     const newEncumbrance = data.statuses?.[0];
     const name = this.name;
 
@@ -548,7 +548,7 @@ export default class ActiveEffect5e extends ActiveEffect {
       if ( newEncumbrance === originalEncumbrance ) return;
       const increase = !originalEncumbrance || ((originalEncumbrance === "encumbered") && newEncumbrance)
         || (newEncumbrance === "exceedingCarryingCapacity");
-      if ( !increase ) this.name = CONFIG.DND5E.encumbrance.effects[originalEncumbrance].name;
+      if ( !increase ) this.name = CONFIG.BB1E.encumbrance.effects[originalEncumbrance].name;
       this._displayScrollingStatus(increase);
       this.name = name;
     }
@@ -560,7 +560,7 @@ export default class ActiveEffect5e extends ActiveEffect {
   async _preDelete(options, user) {
     const dependents = this.getDependents();
     if ( dependents.length && !game.users.activeGM ) {
-      ui.notifications.warn("DND5E.ConcentrationBreakWarning", { localize: true });
+      ui.notifications.warn("BB1E.ConcentrationBreakWarning", { localize: true });
       return false;
     }
     return super._preDelete(options, user);
@@ -572,7 +572,7 @@ export default class ActiveEffect5e extends ActiveEffect {
   _onDelete(options, userId) {
     super._onDelete(options, userId);
     if ( game.user === game.users.activeGM ) this.getDependents().forEach(e => e.delete());
-    if ( this.isAppliedEnchantment ) dnd5e.registry.enchantments.untrack(this.origin, this.uuid);
+    if ( this.isAppliedEnchantment ) bb1e.registry.enchantments.untrack(this.origin, this.uuid);
     document.body.querySelectorAll(`enchantment-application:has([data-enchantment-uuid="${this.uuid}"]`)
       .forEach(element => element.buildItemList());
   }
@@ -604,13 +604,13 @@ export default class ActiveEffect5e extends ActiveEffect {
     const statusEffect = CONFIG.statusEffects.find(e => e.id === CONFIG.specialStatusEffects.CONCENTRATING);
     const effectData = foundry.utils.mergeObject({
       ...statusEffect,
-      name: `${game.i18n.localize("EFFECT.DND5E.StatusConcentrating")}: ${item.name}`,
-      description: `<p>${game.i18n.format("DND5E.ConcentratingOn", {
+      name: `${game.i18n.localize("EFFECT.BB1E.StatusConcentrating")}: ${item.name}`,
+      description: `<p>${game.i18n.format("BB1E.ConcentratingOn", {
         name: item.name,
         type: game.i18n.localize(`TYPES.Item.${item.type}`)
       })}</p><hr><p>@Embed[${item.uuid} inline]</p>`,
       duration: activity.duration.getEffectData(),
-      "flags.dnd5e": {
+      "flags.bb1e": {
         activity: {
           type: activity.type, id: activity.id, uuid: activity.uuid
         },
@@ -623,7 +623,7 @@ export default class ActiveEffect5e extends ActiveEffect {
       statuses: [statusEffect.id].concat(statusEffect.statuses ?? [])
     }, data, {inplace: false});
     delete effectData.id;
-    if ( item.type === "spell" ) effectData["flags.dnd5e.spellLevel"] = item.system.level;
+    if ( item.type === "spell" ) effectData["flags.bb1e.spellLevel"] = item.system.level;
 
     return effectData;
   }
@@ -649,11 +649,11 @@ export default class ActiveEffect5e extends ActiveEffect {
    */
   static onRenderActiveEffectConfig(app, html, context) {
     const element = new foundry.data.fields.SetField(new foundry.data.fields.StringField(), {}).toFormGroup({
-      label: game.i18n.localize("DND5E.CONDITIONS.RiderConditions.label"),
-      hint: game.i18n.localize("DND5E.CONDITIONS.RiderConditions.hint")
+      label: game.i18n.localize("BB1E.CONDITIONS.RiderConditions.label"),
+      hint: game.i18n.localize("BB1E.CONDITIONS.RiderConditions.hint")
     }, {
-      name: "flags.dnd5e.riders.statuses",
-      value: app.document.getFlag("dnd5e", "riders.statuses") ?? [],
+      name: "flags.bb1e.riders.statuses",
+      value: app.document.getFlag("bb1e", "riders.statuses") ?? [],
       options: CONFIG.statusEffects.map(se => ({ value: se.id, label: se.name })),
       disabled: !context.editable
     });
@@ -662,10 +662,10 @@ export default class ActiveEffect5e extends ActiveEffect {
     // Add tooltip with link to wiki for effects/enchantments
     const helpIconElement = document.createElement("i");
     helpIconElement.classList.add("fa-solid", "fa-circle-question");
-    const tooltipText = game.i18n.format("DND5E.ACTIVEEFFECT.AttributeKeyTooltip", {
+    const tooltipText = game.i18n.format("BB1E.ACTIVEEFFECT.AttributeKeyTooltip", {
       url: app.document.type === "enchantment"
-        ? "https://github.com/foundryvtt/dnd5e/wiki/Enchantment"
-        : "https://github.com/foundryvtt/dnd5e/wiki/Active-Effect-Guide"
+        ? "https://github.com/foundryvtt/bb1e/wiki/Enchantment"
+        : "https://github.com/foundryvtt/bb1e/wiki/Active-Effect-Guide"
     });
     Object.assign(helpIconElement.dataset, { tooltip: tooltipText, tooltipDirection: "RIGHT", locked: "" });
     const targetElement = html.querySelector("section:is([data-tab='effects'], [data-tab='changes']) .key");
@@ -701,7 +701,7 @@ export default class ActiveEffect5e extends ActiveEffect {
    */
   static _getExhaustionImage(level) {
     // TODO: Only use `img` in 5.2.
-    const { img, icon } = CONFIG.DND5E.conditionTypes.exhaustion;
+    const { img, icon } = CONFIG.BB1E.conditionTypes.exhaustion;
     const split = img ? img.split(".") : icon.split(".");
     const ext = split.pop();
     const path = split.join(".");
@@ -740,7 +740,7 @@ export default class ActiveEffect5e extends ActiveEffect {
     event.stopPropagation();
     if ( event.button === 0 ) level++;
     else level--;
-    const max = CONFIG.DND5E.conditionTypes.exhaustion.levels;
+    const max = CONFIG.BB1E.conditionTypes.exhaustion.levels;
     actor.update({ "system.attributes.exhaustion": Math.clamp(level, 0, max) });
   }
 
@@ -761,24 +761,24 @@ export default class ActiveEffect5e extends ActiveEffect {
       return;
     }
     const choices = effects.reduce((acc, effect) => {
-      const data = effect.getFlag("dnd5e", "item");
-      acc[effect.id] = data?.name ?? actor.items.get(data?.id)?.name ?? game.i18n.localize("DND5E.ConcentratingItemless");
+      const data = effect.getFlag("bb1e", "item");
+      acc[effect.id] = data?.name ?? actor.items.get(data?.id)?.name ?? game.i18n.localize("BB1E.ConcentratingItemless");
       return acc;
     }, {});
     const options = HandlebarsHelpers.selectOptions(choices, { hash: { sort: true } });
     const content = `
-    <p>${game.i18n.localize("DND5E.ConcentratingEndChoice")}</p>
+    <p>${game.i18n.localize("BB1E.ConcentratingEndChoice")}</p>
     <div class="form-group">
-      <label>${game.i18n.localize("DND5E.SOURCE.FIELDS.source.label")}</label>
+      <label>${game.i18n.localize("BB1E.SOURCE.FIELDS.source.label")}</label>
       <div class="form-fields">
         <select name="source">${options}</select>
       </div>
     </div>`;
     foundry.applications.api.Dialog.prompt({
       content,
-      window: { title: game.i18n.localize("DND5E.Concentration") },
+      window: { title: game.i18n.localize("BB1E.Concentration") },
       ok: {
-        label: game.i18n.localize("DND5E.Confirm"),
+        label: game.i18n.localize("BB1E.Confirm"),
         callback: (event, button, dialog) => {
           const source = new foundry.applications.ux.FormDataExtended(button.form).object.source;
           if ( source ) actor.endConcentration(source);
@@ -795,9 +795,9 @@ export default class ActiveEffect5e extends ActiveEffect {
    * @returns {Promise<ActiveEffect5e>}
    */
   addDependent(...dependent) {
-    const dependents = this.getFlag("dnd5e", "dependents") ?? [];
+    const dependents = this.getFlag("bb1e", "dependents") ?? [];
     dependents.push(...dependent.map(d => ({ uuid: d.uuid })));
-    return this.setFlag("dnd5e", "dependents", dependents);
+    return this.setFlag("bb1e", "dependents", dependents);
   }
 
   /* -------------------------------------------- */
@@ -807,7 +807,7 @@ export default class ActiveEffect5e extends ActiveEffect {
    * @returns {Array<ActiveEffect5e|Item5e>}
    */
   getDependents() {
-    return (this.getFlag("dnd5e", "dependents") || []).reduce((arr, { uuid }) => {
+    return (this.getFlag("bb1e", "dependents") || []).reduce((arr, { uuid }) => {
       let effect;
       // TODO: Remove this special casing once https://github.com/foundryvtt/foundryvtt/issues/11214 is resolved
       if ( this.parent.pack && uuid.includes(this.parent.uuid) ) {
@@ -849,22 +849,22 @@ export default class ActiveEffect5e extends ActiveEffect {
    */
   async richTooltip(enrichmentOptions={}) {
     const properties = [];
-    if ( this.isSuppressed ) properties.push("DND5E.EffectType.Unavailable");
-    else if ( this.disabled ) properties.push("DND5E.EffectType.Inactive");
-    else if ( this.isTemporary ) properties.push("DND5E.EffectType.Temporary");
-    else properties.push("DND5E.EffectType.Passive");
-    if ( this.type === "enchantment" ) properties.push("DND5E.ENCHANTMENT.Label");
+    if ( this.isSuppressed ) properties.push("BB1E.EffectType.Unavailable");
+    else if ( this.disabled ) properties.push("BB1E.EffectType.Inactive");
+    else if ( this.isTemporary ) properties.push("BB1E.EffectType.Temporary");
+    else properties.push("BB1E.EffectType.Passive");
+    if ( this.type === "enchantment" ) properties.push("BB1E.ENCHANTMENT.Label");
 
     return {
       content: await foundry.applications.handlebars.renderTemplate(
-        "systems/dnd5e/templates/effects/parts/effect-tooltip.hbs", {
+        "systems/bb1e/templates/effects/parts/effect-tooltip.hbs", {
           effect: this,
           description: await TextEditor.enrichHTML(this.description ?? "", { relativeTo: this, ...enrichmentOptions }),
           durationParts: this.duration.remaining ? this.duration.label.split(", ") : [],
           properties: properties.map(p => game.i18n.localize(p))
         }
       ),
-      classes: ["dnd5e2", "dnd5e-tooltip", "effect-tooltip", "themed", "theme-light"]
+      classes: ["bb1e2", "bb1e-tooltip", "effect-tooltip", "themed", "theme-light"]
     };
   }
 

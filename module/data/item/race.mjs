@@ -22,7 +22,7 @@ export default class RaceData extends ItemDataModel.mixin(AdvancementTemplate, I
   /* -------------------------------------------- */
 
   /** @override */
-  static LOCALIZATION_PREFIXES = ["DND5E.SOURCE"];
+  static LOCALIZATION_PREFIXES = ["BB1E.SOURCE"];
 
   /* -------------------------------------------- */
 
@@ -48,7 +48,7 @@ export default class RaceData extends ItemDataModel.mixin(AdvancementTemplate, I
   static get compendiumBrowserFilters() {
     return new Map([
       ["hasDarkvision", {
-        label: "DND5E.CompendiumBrowser.Filters.HasDarkvision",
+        label: "BB1E.CompendiumBrowser.Filters.HasDarkvision",
         type: "boolean",
         createFilter: (filters, value, def) => {
           if ( value === 0 ) return;
@@ -70,7 +70,7 @@ export default class RaceData extends ItemDataModel.mixin(AdvancementTemplate, I
    */
   get movementLabels() {
     const units = this.movement.units || defaultUnits("length");
-    return Object.entries(CONFIG.DND5E.movementTypes).reduce((obj, [k, { label }]) => {
+    return Object.entries(CONFIG.BB1E.movementTypes).reduce((obj, [k, { label }]) => {
       const value = this.movement[k];
       if ( value ) obj[k] = `${label} ${formatLength(value, units)}`;
       return obj;
@@ -85,7 +85,7 @@ export default class RaceData extends ItemDataModel.mixin(AdvancementTemplate, I
    */
   get sensesLabels() {
     const units = this.senses.units || defaultUnits("length");
-    return Object.entries(CONFIG.DND5E.senses).reduce((arr, [k, label]) => {
+    return Object.entries(CONFIG.BB1E.senses).reduce((arr, [k, label]) => {
       const value = this.senses[k];
       if ( value ) arr.push(`${label} ${formatLength(value, units)}`);
       return arr;
@@ -119,20 +119,20 @@ export default class RaceData extends ItemDataModel.mixin(AdvancementTemplate, I
     context.subtitles = [{ label: game.i18n.localize(CONFIG.Item.typeLabels.race) }];
     context.singleDescription = true;
 
-    context.parts = ["dnd5e.details-species"];
+    context.parts = ["bb1e.details-species"];
     context.info = [{
-      label: "DND5E.CreatureType",
+      label: "BB1E.CreatureType",
       classes: "info-sm",
       value: this.typeLabel,
       config: "type",
-      tooltip: "DND5E.CreatureTypeTitle"
+      tooltip: "BB1E.CreatureTypeTitle"
     },
     {
-      label: "DND5E.Movement",
+      label: "BB1E.Movement",
       classes: "info-sm info-grid",
       config: "movement",
-      tooltip: "DND5E.MovementConfig",
-      value: Object.entries(CONFIG.DND5E.movementTypes).reduce((str, [k, { label }]) => {
+      tooltip: "BB1E.MovementConfig",
+      value: Object.entries(CONFIG.BB1E.movementTypes).reduce((str, [k, { label }]) => {
         const value = this.movement[k];
         if ( !value ) return str;
         return `${str}
@@ -142,11 +142,11 @@ export default class RaceData extends ItemDataModel.mixin(AdvancementTemplate, I
       }, "")
     },
     {
-      label: "DND5E.Senses",
+      label: "BB1E.Senses",
       classes: "info-sm info-grid",
       config: "senses",
-      tooltip: "DND5E.SensesConfig",
-      value: Object.entries(CONFIG.DND5E.senses).reduce((str, [k, label]) => {
+      tooltip: "BB1E.SensesConfig",
+      value: Object.entries(CONFIG.BB1E.senses).reduce((str, [k, label]) => {
         const value = this.senses[k];
         if ( !value ) return str;
         return `${str}
@@ -163,7 +163,7 @@ export default class RaceData extends ItemDataModel.mixin(AdvancementTemplate, I
 
   /** @override */
   _advancementToCreate(options) {
-    if ( game.settings.get("dnd5e", "rulesVersion") === "legacy" ) return [
+    if ( game.settings.get("bb1e", "rulesVersion") === "legacy" ) return [
       { type: "AbilityScoreImprovement" },
       { type: "Size" },
       { type: "Trait", configuration: { grants: ["languages:standard:common"] } }

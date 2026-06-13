@@ -466,9 +466,9 @@ prototypeToken:
     effects: 17
     subject:
       scale: 2
-      texture: modules/dnd-players-handbook/assets/subjects/animated-object.webp
+      texture: modules/bb-players-handbook/assets/subjects/animated-object.webp
   flags:
-    dnd5e:
+    bb1e:
       tokenRing:
         effects: 1
   randomImg: false
@@ -482,16 +482,16 @@ items: []
 effects: []
 folder: 9mmdDqYZFLIJBacj
 flags:
-  dnd5e:
+  bb1e:
     showTokenPortrait: false
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1724425909921
   modifiedTime: 1740685874052
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 906250
 ownership:

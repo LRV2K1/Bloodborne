@@ -12,7 +12,7 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
   /* -------------------------------------------- */
 
   /** @inheritDoc */
-  static LOCALIZATION_PREFIXES = [...super.LOCALIZATION_PREFIXES, "DND5E.ENCHANT"];
+  static LOCALIZATION_PREFIXES = [...super.LOCALIZATION_PREFIXES, "BB1E.ENCHANT"];
 
   /* -------------------------------------------- */
 
@@ -20,8 +20,8 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
   static metadata = Object.freeze(
     foundry.utils.mergeObject(super.metadata, {
       type: "enchant",
-      img: "systems/dnd5e/icons/svg/activity/enchant.svg",
-      title: "DND5E.ENCHANT.Title",
+      img: "systems/bb1e/icons/svg/activity/enchant.svg",
+      title: "BB1E.ENCHANT.Title",
       sheetClass: EnchantSheet,
       usage: {
         dialog: EnchantUsageDialog
@@ -67,7 +67,7 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
   /** @inheritDoc */
   _prepareUsageConfig(config) {
     config = super._prepareUsageConfig(config);
-    const existingProfile = this.existingEnchantment?.flags.dnd5e?.enchantmentProfile;
+    const existingProfile = this.existingEnchantment?.flags.bb1e?.enchantmentProfile;
     config.enchantmentProfile ??= this.item.effects.has(existingProfile) ? existingProfile
       : this.availableEnchantments[0]?._id;
     return config;
@@ -88,11 +88,11 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
 
     // Store selected enchantment profile in message flag
     if ( usageConfig.enchantmentProfile ) foundry.utils.setProperty(
-      messageConfig, "data.flags.dnd5e.use.enchantmentProfile", usageConfig.enchantmentProfile
+      messageConfig, "data.flags.bb1e.use.enchantmentProfile", usageConfig.enchantmentProfile
     );
 
     // Don't display message if just auto-disabling existing enchantment
-    if ( this.existingEnchantment?.flags.dnd5e?.enchantmentProfile === usageConfig.enchantmentProfile ) {
+    if ( this.existingEnchantment?.flags.bb1e?.enchantmentProfile === usageConfig.enchantmentProfile ) {
       messageConfig.create = false;
     }
   }
@@ -108,7 +108,7 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
     if ( existingEnchantment ) await existingEnchantment?.delete({ chatMessageOrigin: results.message?.id });
 
     // If no existing enchantment, or existing enchantment profile doesn't match provided one, create new enchantment
-    if ( !existingEnchantment || (existingEnchantment.flags.dnd5e?.enchantmentProfile !== config.enchantmentProfile) ) {
+    if ( !existingEnchantment || (existingEnchantment.flags.bb1e?.enchantmentProfile !== config.enchantmentProfile) ) {
       const concentration = results.effects.find(e => e.statuses.has(CONFIG.specialStatusEffects.CONCENTRATING));
       this.applyEnchantment(config.enchantmentProfile, this.item, {
         chatMessage: results.message, concentration, strict: false
@@ -146,7 +146,7 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
     // If concentration is required, ensure it is still being maintained & GM is present
     if ( !game.user.isGM && concentration && !concentration.isOwner ) {
       if ( strict ) {
-        ui.notifications.error("DND5E.EffectApplyWarningConcentration", { console: false, localize: true });
+        ui.notifications.error("BB1E.EffectApplyWarningConcentration", { console: false, localize: true });
         return null;
       } else {
         concentration = null;
@@ -155,7 +155,7 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
 
     const applied = await ActiveEffect.create(
       effect.clone({
-        origin: this.uuid, "flags.dnd5e.enchantmentProfile": profile
+        origin: this.uuid, "flags.bb1e.enchantmentProfile": profile
       }).toObject(),
       { parent: item, keepOrigin: true, chatMessageOrigin: chatMessage?.id }
     );
@@ -174,11 +174,11 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
 
     if ( !this.restrictions.allowMagical && item.system.properties?.has("mgc")
       && ("quantity" in item.system) ) {
-      errors.push(new EnchantmentError(game.i18n.localize("DND5E.ENCHANT.Warning.NoMagicalItems")));
+      errors.push(new EnchantmentError(game.i18n.localize("BB1E.ENCHANT.Warning.NoMagicalItems")));
     }
 
     if ( this.restrictions.type && (item.type !== this.restrictions.type) ) {
-      errors.push(new EnchantmentError(game.i18n.format("DND5E.ENCHANT.Warning.WrongType", {
+      errors.push(new EnchantmentError(game.i18n.format("BB1E.ENCHANT.Warning.WrongType", {
         incorrectType: game.i18n.localize(CONFIG.Item.typeLabels[item.type]),
         allowedType: game.i18n.localize(CONFIG.Item.typeLabels[this.restrictions.type])
       })));
@@ -192,7 +192,7 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
         return config.label;
       };
       errors.push(new EnchantmentError(game.i18n.format(
-        `DND5E.ENCHANT.Warning.${item.system.type?.value ? "WrongType" : "NoSubtype"}`,
+        `BB1E.ENCHANT.Warning.${item.system.type?.value ? "WrongType" : "NoSubtype"}`,
         {
           allowedType: game.i18n.getListFormatter({ type: "disjunction" }).format(
             Array.from(this.restrictions.categories).map(c => getLabel(c).toLowerCase())
@@ -204,16 +204,16 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
 
     if ( this.restrictions.properties.size
       && !this.restrictions.properties.intersection(item.system.properties ?? new Set()).size ) {
-      errors.push(new EnchantmentError(game.i18n.format("DND5E.Enchantment.Warning.MissingProperty", {
+      errors.push(new EnchantmentError(game.i18n.format("BB1E.Enchantment.Warning.MissingProperty", {
         validProperties: game.i18n.getListFormatter({ type: "disjunction" }).format(
-          Array.from(this.restrictions.properties).map(p => CONFIG.DND5E.itemProperties[p]?.label ?? p)
+          Array.from(this.restrictions.properties).map(p => CONFIG.BB1E.itemProperties[p]?.label ?? p)
         )
       })));
     }
 
     /**
      * A hook event that fires while validating whether an enchantment can be applied to a specific item.
-     * @function dnd5e.canEnchant
+     * @function bb1e.canEnchant
      * @memberof hookEvents
      * @param {EnchantActivity} activity   The activity performing the enchanting.
      * @param {Item5e} item                Item to which the enchantment will be applied.
@@ -221,7 +221,7 @@ export default class EnchantActivity extends ActivityMixin(EnchantActivityData) 
      *                                     so long as no errors are listed, otherwise the provided errors will be
      *                                     displayed to the user.
      */
-    Hooks.callAll("dnd5e.canEnchant", this, item, errors);
+    Hooks.callAll("bb1e.canEnchant", this, item, errors);
 
     return errors.length ? errors : true;
   }

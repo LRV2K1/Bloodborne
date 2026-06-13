@@ -42,7 +42,7 @@ export default class FeatData extends ItemDataModel.mixin(
   /* -------------------------------------------- */
 
   /** @override */
-  static LOCALIZATION_PREFIXES = ["DND5E.FEATURE", "DND5E.ENCHANTMENT", "DND5E.Prerequisites", "DND5E.SOURCE"];
+  static LOCALIZATION_PREFIXES = ["BB1E.FEATURE", "BB1E.ENCHANTMENT", "BB1E.Prerequisites", "BB1E.SOURCE"];
 
   /* -------------------------------------------- */
 
@@ -80,18 +80,18 @@ export default class FeatData extends ItemDataModel.mixin(
   static get compendiumBrowserFilters() {
     return new Map([
       ["category", {
-        label: "DND5E.ITEM.Category.Label",
+        label: "BB1E.ITEM.Category.Label",
         type: "set",
         config: {
-          choices: CONFIG.DND5E.featureTypes,
+          choices: CONFIG.BB1E.featureTypes,
           keyPath: "system.type.value"
         }
       }],
       ["subtype", {
-        label: "DND5E.ItemFeatureType",
+        label: "BB1E.ItemFeatureType",
         type: "set",
         config: {
-          choices: Object.values(CONFIG.DND5E.featureTypes).reduce((obj, config) => {
+          choices: Object.values(CONFIG.BB1E.featureTypes).reduce((obj, config) => {
             for ( const [key, label] of Object.entries(config.subtypes ?? {}) ) obj[key] = label;
             return obj;
           }, {}),
@@ -100,10 +100,10 @@ export default class FeatData extends ItemDataModel.mixin(
       }],
       ["properties", this.compendiumBrowserPropertiesFilter("feat")],
       ["abilityScoreImprovement", {
-        label: "DND5E.ADVANCEMENT.AbilityScoreImprovement.Title",
+        label: "BB1E.ADVANCEMENT.AbilityScoreImprovement.Title",
         type: "set",
         config: {
-          choices: CONFIG.DND5E.abilities
+          choices: CONFIG.BB1E.abilities
         },
         createFilter: (filters, value, def) => {
           const { include, exclude } = Object.entries(value).reduce((d, [key, value]) => {
@@ -145,18 +145,18 @@ export default class FeatData extends ItemDataModel.mixin(
     this.prepareDescriptionData();
 
     if ( this.type.value ) {
-      const config = CONFIG.DND5E.featureTypes[this.type.value];
+      const config = CONFIG.BB1E.featureTypes[this.type.value];
       if ( config ) this.type.label = config.subtypes?.[this.type.subtype] ?? null;
       else this.type.label = game.i18n.localize(CONFIG.Item.typeLabels.feat);
     }
 
     let label;
     const activation = this.activities.contents[0]?.activation.type;
-    if ( activation === "legendary" ) label = game.i18n.localize("DND5E.LegendaryAction.Label");
-    else if ( activation === "lair" ) label = game.i18n.localize("DND5E.LAIR.Action.Label");
-    else if ( activation === "action" && this.hasAttack ) label = game.i18n.localize("DND5E.Attack");
-    else if ( activation ) label = game.i18n.localize("DND5E.Action");
-    else label = game.i18n.localize("DND5E.Passive");
+    if ( activation === "legendary" ) label = game.i18n.localize("BB1E.LegendaryAction.Label");
+    else if ( activation === "lair" ) label = game.i18n.localize("BB1E.LAIR.Action.Label");
+    else if ( activation === "action" && this.hasAttack ) label = game.i18n.localize("BB1E.Attack");
+    else if ( activation ) label = game.i18n.localize("BB1E.Action");
+    else label = game.i18n.localize("BB1E.Passive");
     this.parent.labels ??= {};
     this.parent.labels.featType = label;
   }
@@ -186,11 +186,11 @@ export default class FeatData extends ItemDataModel.mixin(
       { label: this.type.label },
       { label: this.parent.labels.featType },
       { label: this.requirements, value: this._source.requirements, field: this.schema.getField("requirements"),
-        placeholder: "DND5E.Requirements" }
+        placeholder: "BB1E.Requirements" }
     ];
 
-    context.parts = ["dnd5e.details-feat", "dnd5e.field-uses"];
-    const itemTypes = CONFIG.DND5E.featureTypes[this._source.type.value];
+    context.parts = ["bb1e.details-feat", "bb1e.field-uses"];
+    const itemTypes = CONFIG.BB1E.featureTypes[this._source.type.value];
     if ( itemTypes ) {
       context.itemType = itemTypes.label;
       context.itemSubtypes = itemTypes.subtypes;
@@ -287,8 +287,8 @@ export default class FeatData extends ItemDataModel.mixin(
    * @type {boolean}
    */
   get isEnchantmentSource() {
-    return CONFIG.DND5E.featureTypes[this.type?.value]?.subtypes?.[this.type?.subtype]
-      && (this.type?.subtype in CONFIG.DND5E.featureTypes.enchantment.subtypes);
+    return CONFIG.BB1E.featureTypes[this.type?.value]?.subtypes?.[this.type?.subtype]
+      && (this.type?.subtype in CONFIG.BB1E.featureTypes.enchantment.subtypes);
   }
 
   /* -------------------------------------------- */
@@ -323,7 +323,7 @@ export default class FeatData extends ItemDataModel.mixin(
 
     // Check to ensure the item doesn't already exist on actor if it is not repeatable
     if ( !this.prerequisites.repeatable && actor.sourcedItems?.get(this.parent.uuid)?.size ) {
-      messages.push(game.i18n.localize("DND5E.Prerequisites.Warning.NotRepeatable"));
+      messages.push(game.i18n.localize("BB1E.Prerequisites.Warning.NotRepeatable"));
     }
 
     // If a feature has item pre-requisites, make sure the other items exist on the actor
@@ -333,14 +333,14 @@ export default class FeatData extends ItemDataModel.mixin(
       return (actor.identifiedItems.get(i)?.size || pendingAddition.has(i)) && !pendingRemoval.has(i);
     });
     if ( !someExist ) {
-      messages.push(game.i18n.format("DND5E.Prerequisites.Warning.MissingItem", {
+      messages.push(game.i18n.format("BB1E.Prerequisites.Warning.MissingItem", {
         items: game.i18n.getListFormatter({ type: "disjunction" }).format(Array.from(this.prerequisites.items))
       }));
     }
 
     // If a feature has a level pre-requisite, make sure it is less than or equal to current level
     if ( (this.prerequisites?.level ?? -Infinity) > (level ?? Infinity) ) {
-      messages.push(game.i18n.format("DND5E.Prerequisites.Warning.InvalidLevel", {
+      messages.push(game.i18n.format("BB1E.Prerequisites.Warning.InvalidLevel", {
         level: this.prerequisites.level
       }));
     }
@@ -348,7 +348,7 @@ export default class FeatData extends ItemDataModel.mixin(
     if ( !messages.length ) return true;
 
     if ( showMessage || throwError ) {
-      const message = game.i18n.format("DND5E.Prerequisites.Warning.Message", {
+      const message = game.i18n.format("BB1E.Prerequisites.Warning.Message", {
         actor: actor.name,
         requirements: game.i18n.getListFormatter().format(messages),
         type: game.i18n.localize(CONFIG.Item.typeLabels[this.parent.type]).toLowerCase()

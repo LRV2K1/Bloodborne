@@ -14,7 +14,7 @@ export default class AdvancementTemplate extends SystemDataModel {
   /** @inheritDoc */
   static defineSchema() {
     return {
-      advancement: new ArrayField(new AdvancementField(), { label: "DND5E.AdvancementTitle" })
+      advancement: new ArrayField(new AdvancementField(), { label: "BB1E.AdvancementTitle" })
     };
   }
 
@@ -32,7 +32,7 @@ export default class AdvancementTemplate extends SystemDataModel {
     const toCreate = this._advancementToCreate(options)
     if ( toCreate.length ) this.parent.updateSource({
       "system.advancement": toCreate.map(c => {
-        const config = CONFIG.DND5E.advancementTypes[c.type];
+        const config = CONFIG.BB1E.advancementTypes[c.type];
         const cls = config.documentClass ?? config;
         return new cls(c, { parent: this.parent }).toObject();
       })

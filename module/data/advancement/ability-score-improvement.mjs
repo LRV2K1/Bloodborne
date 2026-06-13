@@ -16,7 +16,7 @@ const { DocumentUUIDField, NumberField, SetField, StringField } = foundry.data.f
 export class AbilityScoreImprovementConfigurationData extends foundry.abstract.DataModel {
 
   /** @override */
-  static LOCALIZATION_PREFIXES = ["DND5E.ADVANCEMENT.AbilityScoreImprovement"];
+  static LOCALIZATION_PREFIXES = ["BB1E.ADVANCEMENT.AbilityScoreImprovement"];
 
   /* -------------------------------------------- */
 
@@ -48,7 +48,7 @@ export class AbilityScoreImprovementValueData extends SparseDataModel {
       assignments: new MappingField(new NumberField({
         nullable: false, integer: true
       }), { required: false, initial: undefined }),
-      feat: new MappingField(new StringField(), { required: false, initial: undefined, label: "DND5E.Feature.Feat" })
+      feat: new MappingField(new StringField(), { required: false, initial: undefined, label: "BB1E.Feature.Feat" })
     };
   }
 }

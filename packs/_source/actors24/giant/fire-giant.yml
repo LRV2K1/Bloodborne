@@ -476,7 +476,7 @@ prototypeToken:
   width: 3
   height: 3
   texture:
-    src: modules/dnd-monster-manual/assets/tokens/fire-giant-*.webp
+    src: modules/bb-monster-manual/assets/tokens/fire-giant-*.webp
     anchorX: 0.5
     anchorY: 0.5
     offsetX: 0
@@ -602,7 +602,7 @@ items:
             visible: false
             name: ''
             formula: ''
-          img: systems/dnd5e/icons/svg/monster.svg
+          img: systems/bb1e/icons/svg/monster.svg
       uses:
         spent: 0
         recovery: []
@@ -632,19 +632,19 @@ items:
     img: icons/skills/melee/strike-weapons-orange.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmMultiattack000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmMultiattack000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712717648
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -794,19 +794,19 @@ items:
     img: icons/magic/fire/dagger-rune-enchant-flame-strong-red.webp
     effects: []
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmFlameSword0000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmFlameSword0000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712717648
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -958,7 +958,7 @@ items:
     effects:
       - name: 'Disadv.: Attacks'
         img: icons/weapons/hammers/hammer-double-glowing-yellow.webp
-        origin: Compendium.dnd-monster-manual.features.Item.mmHammerThrow000
+        origin: Compendium.bb-monster-manual.features.Item.mmHammerThrow000
         _id: Jvy5UeJBi7Y0WmAp
         type: base
         system: {}
@@ -984,7 +984,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '13.344'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -993,19 +993,19 @@ items:
         _key: >-
           !actors.items.effects!mmFireGiant00000.mmHammerThrow000.Jvy5UeJBi7Y0WmAp
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmHammerThrow000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmHammerThrow000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712717648
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -1014,16 +1014,16 @@ items:
 effects: []
 folder: uzfjTR3kDzzsWp3V
 flags:
-  dnd5e:
+  bb1e:
     showTokenPortrait: false
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1745415632845
   modifiedTime: 1745712717676
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

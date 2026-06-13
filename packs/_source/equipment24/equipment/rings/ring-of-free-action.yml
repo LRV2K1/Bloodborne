@@ -59,7 +59,7 @@ system:
 effects:
   - name: Free Action
     img: icons/equipment/finger/ring-shield-silver.webp
-    origin: Compendium.dnd5e.equipment24.Item.dmgRingOfFreeAct
+    origin: Compendium.bb1e.equipment24.Item.dmgRingOfFreeAct
     _id: 4dTBPTD5GinKr7kC
     type: base
     system: {}
@@ -83,7 +83,7 @@ effects:
     statuses: []
     sort: 0
     flags:
-      dnd5e:
+      bb1e:
         riders:
           statuses: []
     _stats:
@@ -91,25 +91,25 @@ effects:
       duplicateSource: null
       exportSource: null
       coreVersion: '13.346'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 5.1.0
       createdTime: 1753119218372
       modifiedTime: 1753119243789
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
     _key: '!items.effects!dmgRingOfFreeAct.4dTBPTD5GinKr7kC'
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1727883376108
   modifiedTime: 1745256808110
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 700000
 ownership:

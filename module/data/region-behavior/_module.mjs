@@ -7,11 +7,11 @@ export {
 };
 
 export const config = {
-  "dnd5e.difficultTerrain": DifficultTerrainRegionBehaviorType,
-  "dnd5e.rotateArea": RotateAreaRegionBehaviorType
+  "bb1e.difficultTerrain": DifficultTerrainRegionBehaviorType,
+  "bb1e.rotateArea": RotateAreaRegionBehaviorType
 };
 
 export const icons = {
-  "dnd5e.difficultTerrain": "fa-solid fa-hill-rockslide",
-  "dnd5e.rotateArea": "fa-solid fa-arrows-spin"
+  "bb1e.difficultTerrain": "fa-solid fa-hill-rockslide",
+  "bb1e.rotateArea": "fa-solid fa-arrows-spin"
 };

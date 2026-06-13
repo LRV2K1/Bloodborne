@@ -16,7 +16,7 @@ export default class SpellSlotsConfig extends BaseConfigSheet {
   /** @override */
   static PARTS = {
     config: {
-      template: "systems/dnd5e/templates/actors/config/spell-slots-config.hbs"
+      template: "systems/bb1e/templates/actors/config/spell-slots-config.hbs"
     }
   };
 
@@ -26,7 +26,7 @@ export default class SpellSlotsConfig extends BaseConfigSheet {
 
   /** @override */
   get title() {
-    return game.i18n.localize("DND5E.SpellSlotsConfig");
+    return game.i18n.localize("BB1E.SpellSlotsConfig");
   }
 
   /* -------------------------------------------- */
@@ -39,12 +39,12 @@ export default class SpellSlotsConfig extends BaseConfigSheet {
 
     const { spells } = this.document.system;
     const source = this.document._source.system.spells;
-    const maxLevel = Object.keys(CONFIG.DND5E.spellLevels).length - 1;
+    const maxLevel = Object.keys(CONFIG.BB1E.spellLevels).length - 1;
     const spellcastingMethods = new Set(["spell", ...Object.values(this.document.spellcastingClasses).map(cls => {
       return cls.system.spellcasting.type;
     })]);
 
-    const models = Object.entries(CONFIG.DND5E.spellcasting).sort(([a]) => a === "spell" ? -1 : 0);
+    const models = Object.entries(CONFIG.BB1E.spellcasting).sort(([a]) => a === "spell" ? -1 : 0);
     context.overrides = models.reduce((arr, [method, model]) => {
       if ( !model.slots ) return arr;
       for ( let i = model.isSingleLevel ? maxLevel : 1; i <= maxLevel; i++ ) {
@@ -54,7 +54,7 @@ export default class SpellSlotsConfig extends BaseConfigSheet {
         arr.push({
           value,
           label: model.isSingleLevel
-            ? game.i18n.localize(`DND5E.SPELLCASTING.METHODS.${method.capitalize()}.abbr`)
+            ? game.i18n.localize(`BB1E.SPELLCASTING.METHODS.${method.capitalize()}.abbr`)
             : model.getLabel({ level: i }),
           name: `system.spells.${key}.override`,
           placeholder: spells[key]?.max ?? 0

@@ -35,8 +35,8 @@ system:
   requirements: Red Dragonborn
   properties: []
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
+    bb1eactivity000:
+      _id: bb1eactivity000
       type: save
       activation:
         type: action
@@ -111,7 +111,7 @@ system:
     level: null
   identifier: breath-weapon-red
 flags:
-  dnd5e:
+  bb1e:
     riders:
       activity: []
       effect: []
@@ -120,11 +120,11 @@ effects: []
 _stats:
   duplicateSource: null
   coreVersion: '13.345'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 5.1.0
   createdTime: 1725037393150
   modifiedTime: 1750440680504
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 folder: TAw7621pFkXOkuYI

@@ -671,9 +671,9 @@ items:
     img: icons/creatures/abilities/fangs-teeth-bite.webp
     effects:
       - name: Poisoned
-        img: systems/dnd5e/icons/svg/statuses/poisoned.svg
+        img: systems/bb1e/icons/svg/statuses/poisoned.svg
         origin: >-
-          Compendium.dnd-monster-manual.actors.Actor.mmGiantCentipede.Item.mmBite0000000000
+          Compendium.bb-monster-manual.actors.Actor.mmGiantCentipede.Item.mmBite0000000000
         _id: PzxN1RHxvVfpYZxa
         type: base
         system: {}
@@ -700,7 +700,7 @@ items:
           compendiumSource: null
           duplicateSource: null
           coreVersion: '12.331'
-          systemId: dnd5e
+          systemId: bb1e
           systemVersion: 4.4.0
           createdTime: null
           modifiedTime: null
@@ -708,19 +708,19 @@ items:
         _key: >-
           !actors.items.effects!mmGiantCentipede.mmBite0000000000.PzxN1RHxvVfpYZxa
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmBite0000000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmBite0000000000
       duplicateSource: null
       coreVersion: '12.331'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745342039971
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
     ownership:
       default: 0
     sort: 0
@@ -734,9 +734,9 @@ flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '12.331'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1740679132059
   modifiedTime: 1745415447968
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
 _key: '!actors!mmGiantCentipede'

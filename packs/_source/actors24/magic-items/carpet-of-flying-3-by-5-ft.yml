@@ -341,7 +341,7 @@ system:
       failure: 0
   details:
     biography:
-      value: <p>@Embed[Compendium.dnd5e.equipment24.Item.dmgCarpetOfFlyin]</p>
+      value: <p>@Embed[Compendium.bb1e.equipment24.Item.dmgCarpetOfFlyin]</p>
       public: ''
     alignment: ''
     ideal: ''
@@ -466,7 +466,7 @@ prototypeToken:
     effects: 1
     subject:
       scale: 1
-      texture: modules/dnd-dungeon-masters-guide/assets/subjects/carpet-of-flying.webp
+      texture: modules/bb-dungeon-masters-guide/assets/subjects/carpet-of-flying.webp
   flags: {}
   randomImg: false
   turnMarker:
@@ -518,11 +518,11 @@ items:
       compendiumSource: null
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712710583
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!actors.items!dmg3x5CarpetofFl.jRXMMWyLsf3cPmSP'
 effects:
@@ -558,7 +558,7 @@ effects:
       compendiumSource: Actor.dmg3x5CarpetofFl.ActiveEffect.OOJj1Gc67HwjhG7Q
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.1.0
       createdTime: null
       modifiedTime: null
@@ -567,16 +567,16 @@ effects:
     _key: '!actors.effects!dmg3x5CarpetofFl.OOJj1Gc67HwjhG7Q'
 folder: 2AjZvlZWDCwSd0ry
 flags:
-  dnd5e:
+  bb1e:
     showTokenPortrait: false
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1728938623230
   modifiedTime: 1745712710610
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

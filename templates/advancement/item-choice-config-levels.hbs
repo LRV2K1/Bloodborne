@@ -1,15 +1,15 @@
 <fieldset class="card levels table">
-    <legend>{{ localize "DND5E.ADVANCEMENT.ItemChoice.FIELDS.choices.label" }}</legend>
+    <legend>{{ localize "BB1E.ADVANCEMENT.ItemChoice.FIELDS.choices.label" }}</legend>
     <div class="header">
         <span class="level-header">
-            {{ localize "DND5E.AbbreviationLevel" }}
+            {{ localize "BB1E.AbbreviationLevel" }}
         </span>
         <span class="count-header">
-            {{ localize "DND5E.ADVANCEMENT.ItemChoice.FIELDS.choices.FIELDS.count.label" }}
+            {{ localize "BB1E.ADVANCEMENT.ItemChoice.FIELDS.choices.FIELDS.count.label" }}
         </span>
         <span class="replacement-header">
             <i class="fa-solid fa-shuffle" data-tooltip
-               aria-label="{{ localize 'DND5E.ADVANCEMENT.ItemChoice.FIELDS.choices.FIELDS.replacement.label' }}"></i>
+               aria-label="{{ localize 'BB1E.ADVANCEMENT.ItemChoice.FIELDS.choices.FIELDS.replacement.label' }}"></i>
         </span>
     </div>
     <ol class="levels-list unlist">
@@ -21,8 +21,8 @@
                        min="1" step="1">
             </div>
             <div class="level-replacement">
-                <dnd5e-checkbox name="configuration.choices.{{ @key }}.replacement"
-                                {{ checked replacement }}></dnd5e-checkbox>
+                <bb1e-checkbox name="configuration.choices.{{ @key }}.replacement"
+                                {{ checked replacement }}></bb1e-checkbox>
             </div>
         </li>
         {{/each}}

@@ -408,7 +408,7 @@ system:
     biography:
       value: >-
         <div class="gear"><p><strong>Gear:</strong>
-        @UUID[Compendium.dnd5e.equipment24.Item.phbwepClub000000]{Club}</p></div><h1>Commoner</h1><p>@Embed[Compendium.dnd5e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.M7bvUVFcncRjraJP
+        @UUID[Compendium.bb1e.equipment24.Item.phbwepClub000000]{Club}</p></div><h1>Commoner</h1><p>@Embed[Compendium.bb1e.content24.JournalEntry.mmAppendixMonste.JournalEntryPage.M7bvUVFcncRjraJP
         caption=false cite=false classes="no-embed mm free-rules-embed"]</p>
       public: ''
     alignment: Neutral
@@ -477,7 +477,7 @@ prototypeToken:
   width: 1
   height: 1
   texture:
-    src: modules/dnd-monster-manual/assets/tokens/commoner-*.webp
+    src: modules/bb-monster-manual/assets/tokens/commoner-*.webp
     anchorX: 0.5
     anchorY: 0.5
     offsetX: 0
@@ -701,19 +701,19 @@ items:
     ownership:
       default: 0
     flags:
-      dnd5e:
+      bb1e:
         riders:
           activity: []
           effect: []
     _stats:
-      compendiumSource: Compendium.dnd5e.equipment24.phbwepClub000000
+      compendiumSource: Compendium.bb1e.equipment24.phbwepClub000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715726
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     _key: '!actors.items!mmCommoner000000.uXeL0cGWqRTReue0'
   - _id: mmTraining000000
@@ -755,14 +755,14 @@ items:
     effects: []
     flags: {}
     _stats:
-      compendiumSource: Compendium.dnd-monster-manual.features.Item.mmTraining000000
+      compendiumSource: Compendium.bb-monster-manual.features.Item.mmTraining000000
       duplicateSource: null
       coreVersion: '13.344'
-      systemId: dnd5e
+      systemId: bb1e
       systemVersion: 4.4.0
       createdTime: null
       modifiedTime: 1745712715726
-      lastModifiedBy: dnd5ebuilder0000
+      lastModifiedBy: bb1ebuilder0000
       exportSource: null
     ownership:
       default: 0
@@ -771,16 +771,16 @@ items:
 effects: []
 folder: oq65o5ZsauMtb1JY
 flags:
-  dnd5e:
+  bb1e:
     showTokenPortrait: false
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
-  systemId: dnd5e
+  systemId: bb1e
   systemVersion: 4.4.0
   createdTime: 1745415931803
   modifiedTime: 1745712715751
-  lastModifiedBy: dnd5ebuilder0000
+  lastModifiedBy: bb1ebuilder0000
   exportSource: null
 sort: 0
 ownership:

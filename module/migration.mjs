@@ -28,7 +28,7 @@ export async function migrateWorld({ bypassVersionCheck=false }={}) {
   await migrateSettings();
   let hasErrors = false;
   const logError = (err, type, name) => {
-    err.message = `Failed dnd5e system migration for ${type} ${name}: ${err.message}`;
+    err.message = `Failed bb1e system migration for ${type} ${name}: ${err.message}`;
     console.error(err);
     hasErrors = true;
   };
@@ -174,7 +174,7 @@ export async function migrateWorld({ bypassVersionCheck=false }={}) {
   if ( legacyFolder ) legacyFolder.update({ name: "D&D Legacy Content" });
 
   // Set the migration as complete
-  game.settings.set("dnd5e", "systemMigrationVersion", game.system.version);
+  game.settings.set("bb1e", "systemMigrationVersion", game.system.version);
   progress.element?.classList.add(hasErrors ? "warning" : "success");
   progress.update({ message: "MIGRATION.5eComplete", format: { version }, pct: 1 });
 }
@@ -261,7 +261,7 @@ export async function migrateCompendium(pack, { bypassVersionCheck=false, increm
 
       // Handle migration failures
       catch(err) {
-        err.message = `Failed dnd5e system migration for document ${doc.name} in pack ${pack.collection}: ${err.message}`;
+        err.message = `Failed bb1e system migration for document ${doc.name} in pack ${pack.collection}: ${err.message}`;
         console.error(err);
         if ( strict ) throw err;
       }
@@ -348,7 +348,7 @@ export async function refreshCompendium(pack, { bypassVersionCheck, migrate=true
     try {
       await migrateCompendium(pack, { bypassVersionCheck, strict: true });
     } catch( err ) {
-      err.message = `Failed dnd5e system migration pack ${pack.collection}: ${err.message}`;
+      err.message = `Failed bb1e system migration pack ${pack.collection}: ${err.message}`;
       console.error(err);
       return;
     }
@@ -386,7 +386,7 @@ export async function migrateArmorClass(pack) {
   await pack.configure({locked: false});
   const actors = await pack.getDocuments();
   const updates = [];
-  const armor = new Set(Object.keys(CONFIG.DND5E.armorTypes));
+  const armor = new Set(Object.keys(CONFIG.BB1E.armorTypes));
 
   for ( const actor of actors ) {
     try {
@@ -426,10 +426,10 @@ export async function migrateArmorClass(pack) {
 export async function migrateSettings() {
   // Migrate Disable Experience Tracking to Leveling Mode
   const disableExperienceTracking = game.settings.storage.get("world")
-    ?.find(s => s.key === "dnd5e.disableExperienceTracking")?.value;
-  const levelingMode = game.settings.storage.get("world")?.find(s => s.key === "dnd5e.levelingMode")?.value;
+    ?.find(s => s.key === "bb1e.disableExperienceTracking")?.value;
+  const levelingMode = game.settings.storage.get("world")?.find(s => s.key === "bb1e.levelingMode")?.value;
   if ( (disableExperienceTracking !== undefined) && (levelingMode === undefined) ) {
-    await game.settings.set("dnd5e", "levelingMode", "noxp");
+    await game.settings.set("bb1e", "levelingMode", "noxp");
   }
 }
 
@@ -532,11 +532,11 @@ export function migrateItemData(item, itemData, migrationData, flags={}) {
 
   // Migrate embedded effects
   if ( itemData.effects ) {
-    const riders = foundry.utils.getProperty(itemData, "flags.dnd5e.riders.effect");
-    if ( riders?.length ) updateData["flags.dnd5e.riders.effect"] = riders;
+    const riders = foundry.utils.getProperty(itemData, "flags.bb1e.riders.effect");
+    if ( riders?.length ) updateData["flags.bb1e.riders.effect"] = riders;
     const effects = migrateEffects(itemData, migrationData, updateData, flags);
-    if ( riders?.length === updateData["flags.dnd5e.riders.effect"]?.length ) {
-      delete updateData["flags.dnd5e.riders.effect"];
+    if ( riders?.length === updateData["flags.bb1e.riders.effect"]?.length ) {
+      delete updateData["flags.bb1e.riders.effect"];
     }
     if ( effects.length > 0 ) updateData.effects = effects;
   }
@@ -550,18 +550,18 @@ export function migrateItemData(item, itemData, migrationData, flags={}) {
   }
 
   // Migrate properties
-  const migratedProperties = foundry.utils.getProperty(itemData, "flags.dnd5e.migratedProperties");
+  const migratedProperties = foundry.utils.getProperty(itemData, "flags.bb1e.migratedProperties");
   if ( migratedProperties?.length ) {
     flags.persistSourceMigration = true;
     const properties = new Set(foundry.utils.getProperty(itemData, "system.properties") ?? [])
       .union(new Set(migratedProperties));
     updateData["system.properties"] = Array.from(properties);
-    updateData["flags.dnd5e.-=migratedProperties"] = null;
+    updateData["flags.bb1e.-=migratedProperties"] = null;
   }
 
-  if ( foundry.utils.getProperty(itemData, "flags.dnd5e.persistSourceMigration") ) {
+  if ( foundry.utils.getProperty(itemData, "flags.bb1e.persistSourceMigration") ) {
     flags.persistSourceMigration = true;
-    updateData["flags.dnd5e.-=persistSourceMigration"] = null;
+    updateData["flags.bb1e.-=persistSourceMigration"] = null;
   }
 
   return updateData;
@@ -582,14 +582,14 @@ export function migrateEffects(parent, migrationData, itemUpdateData, flags={}) 
   return parent.effects.reduce((arr, e) => {
     const effectData = e instanceof CONFIG.ActiveEffect.documentClass ? e.toObject() : e;
     let effectUpdate = migrateEffectData(effectData, migrationData, { parent });
-    if ( effectData.flags?.dnd5e?.rider ) {
-      itemUpdateData["flags.dnd5e.riders.effect"] ??= [];
-      itemUpdateData["flags.dnd5e.riders.effect"].push(effectData._id);
-      effectUpdate["flags.dnd5e.-=rider"] = null;
+    if ( effectData.flags?.bb1e?.rider ) {
+      itemUpdateData["flags.bb1e.riders.effect"] ??= [];
+      itemUpdateData["flags.bb1e.riders.effect"].push(effectData._id);
+      effectUpdate["flags.bb1e.-=rider"] = null;
     }
-    if ( effectData.flags?.dnd5e?.persistSourceMigration ) {
+    if ( effectData.flags?.bb1e?.persistSourceMigration ) {
       flags.persistSourceMigration = true;
-      effectUpdate["flags.dnd5e.-=persistSourceMigration"] = null;
+      effectUpdate["flags.bb1e.-=persistSourceMigration"] = null;
     }
     if ( !foundry.utils.isEmpty(effectUpdate) ) {
       effectUpdate._id = effectData._id;
@@ -717,8 +717,8 @@ export const migrateSceneData = function(scene, migrationData) {
 export const getMigrationData = async function() {
   const data = {};
   try {
-    const icons = await fetch("systems/dnd5e/json/icon-migration.json");
-    const spellIcons = await fetch("systems/dnd5e/json/spell-icon-migration.json");
+    const icons = await fetch("systems/bb1e/json/icon-migration.json");
+    const spellIcons = await fetch("systems/bb1e/json/spell-icon-migration.json");
     data.iconMap = {...await icons.json(), ...await spellIcons.json()};
   } catch(err) {
     console.warn(`Failed to retrieve icon migration data: ${err.message}`);
@@ -803,11 +803,11 @@ function _migrateActorAC(actorData, updateData) {
  * @private
  */
 function _migrateActorFlags(actorData, updateData) {
-  const initiativeAdv = foundry.utils.getProperty(actorData, "flags.dnd5e.initiativeAdv");
+  const initiativeAdv = foundry.utils.getProperty(actorData, "flags.bb1e.initiativeAdv");
   if ( initiativeAdv ) {
     const key = "system.attributes.init.roll.mode";
     updateData[key] = Math.min(1, (foundry.utils.getProperty(actorData, key) ?? 0) + 1);
-    updateData["flags.dnd5e.-=initiativeAdv"] = null;
+    updateData["flags.bb1e.-=initiativeAdv"] = null;
   }
   return updateData;
 }
@@ -823,11 +823,11 @@ function _migrateActorFlags(actorData, updateData) {
  */
 function _migrateActorMovementSenses(actorData, updateData) {
   if ( actorData._stats?.systemVersion && foundry.utils.isNewerVersion("2.4.0", actorData._stats.systemVersion) ) {
-    for ( const key of Object.keys(CONFIG.DND5E.movementTypes) ) {
+    for ( const key of Object.keys(CONFIG.BB1E.movementTypes) ) {
       const keyPath = `system.attributes.movement.${key}`;
       if ( foundry.utils.getProperty(actorData, keyPath) === 0 ) updateData[keyPath] = null;
     }
-    for ( const key of Object.keys(CONFIG.DND5E.senses) ) {
+    for ( const key of Object.keys(CONFIG.BB1E.senses) ) {
       const keyPath = `system.attributes.senses.${key}`;
       if ( foundry.utils.getProperty(actorData, keyPath) === 0 ) updateData[keyPath] = null;
     }
@@ -845,12 +845,12 @@ function _migrateActorMovementSenses(actorData, updateData) {
  * @private
  */
 function _migrateTokenImage(actorData, updateData) {
-  const oldSystemPNG = /^systems\/dnd5e\/tokens\/([a-z]+)\/([A-z]+).png$/;
+  const oldSystemPNG = /^systems\/bb1e\/tokens\/([a-z]+)\/([A-z]+).png$/;
   for ( const path of ["texture.src", "prototypeToken.texture.src"] ) {
     const v = foundry.utils.getProperty(actorData, path);
     if ( oldSystemPNG.test(v) ) {
       const [type, fileName] = v.match(oldSystemPNG).slice(1);
-      updateData[path] = `systems/dnd5e/tokens/${type}/${fileName}.webp`;
+      updateData[path] = `systems/bb1e/tokens/${type}/${fileName}.webp`;
     }
   }
   return updateData;
@@ -908,13 +908,13 @@ function _migrateEffectArmorClass(effect, updateData) {
  * @param {object} flags       Track the needs migration flag.
  */
 function _migrateItemUses(item, itemData, updateData, flags) {
-  const value = foundry.utils.getProperty(itemData, "flags.dnd5e.migratedUses");
+  const value = foundry.utils.getProperty(itemData, "flags.bb1e.migratedUses");
   const max = foundry.utils.getProperty(item, "system.uses.max");
   if ( (value !== undefined) && (max !== undefined) && Number.isNumeric(value) && Number.isNumeric(max) ) {
     foundry.utils.setProperty(updateData, "system.uses.spent", parseInt(max) - parseInt(value));
     flags.persistSourceMigration = true;
   }
-  if ( value !== undefined ) updateData["flags.dnd5e.-=migratedUses"] = null;
+  if ( value !== undefined ) updateData["flags.bb1e.-=migratedUses"] = null;
 }
 
 /* -------------------------------------------- */
@@ -942,16 +942,16 @@ function _migrateTransferEffect(effect, parent, updateData) {
 /* -------------------------------------------- */
 
 /**
- * Migrate macros from the old 'dnd5e.rollItemMacro' and 'dnd5e.macros' commands to the new location.
+ * Migrate macros from the old 'bb1e.rollItemMacro' and 'bb1e.macros' commands to the new location.
  * @param {object} macro       Macro data to migrate.
  * @param {object} updateData  Existing update to expand upon.
  * @returns {object}           The updateData to apply.
  */
 function _migrateMacroCommands(macro, updateData) {
-  if ( macro.command.includes("game.dnd5e.rollItemMacro") ) {
-    updateData.command = macro.command.replaceAll("game.dnd5e.rollItemMacro", "dnd5e.documents.macro.rollItem");
-  } else if ( macro.command.includes("game.dnd5e.macros.") ) {
-    updateData.command = macro.command.replaceAll("game.dnd5e.macros.", "dnd5e.documents.macro.");
+  if ( macro.command.includes("game.bb1e.rollItemMacro") ) {
+    updateData.command = macro.command.replaceAll("game.bb1e.rollItemMacro", "bb1e.documents.macro.rollItem");
+  } else if ( macro.command.includes("game.bb1e.macros.") ) {
+    updateData.command = macro.command.replaceAll("game.bb1e.macros.", "bb1e.documents.macro.");
   }
   return updateData;
 }
@@ -965,8 +965,8 @@ function _migrateMacroCommands(macro, updateData) {
  */
 export async function purgeFlags(pack) {
   const cleanFlags = flags => {
-    const flags5e = flags.dnd5e || null;
-    return flags5e ? {dnd5e: flags5e} : {};
+    const flags5e = flags.bb1e || null;
+    return flags5e ? {bb1e: flags5e} : {};
   };
   await pack.configure({locked: false});
   const content = await pack.getDocuments();

@@ -25,32 +25,32 @@ export default class GroupActorSheet extends MultiActorSheet {
   /** @override */
   static PARTS = {
     header: {
-      template: "systems/dnd5e/templates/actors/group/header.hbs"
+      template: "systems/bb1e/templates/actors/group/header.hbs"
     },
     members: {
       container: { classes: ["tab-body"], id: "tabs" },
-      template: "systems/dnd5e/templates/actors/group/members.hbs",
-      templates: ["systems/dnd5e/templates/actors/group/member.hbs"],
+      template: "systems/bb1e/templates/actors/group/members.hbs",
+      templates: ["systems/bb1e/templates/actors/group/member.hbs"],
       scrollable: [""]
     },
     inventory: {
       container: { classes: ["tab-body"], id: "tabs" },
-      template: "systems/dnd5e/templates/actors/group/inventory.hbs",
+      template: "systems/bb1e/templates/actors/group/inventory.hbs",
       templates: [
-        "systems/dnd5e/templates/inventory/inventory.hbs", "systems/dnd5e/templates/inventory/activity.hbs",
-        "systems/dnd5e/templates/inventory/containers.hbs", "systems/dnd5e/templates/inventory/encumbrance.hbs"
+        "systems/bb1e/templates/inventory/inventory.hbs", "systems/bb1e/templates/inventory/activity.hbs",
+        "systems/bb1e/templates/inventory/containers.hbs", "systems/bb1e/templates/inventory/encumbrance.hbs"
       ],
       scrollable: [".sidebar", ".body"]
     },
     biography: {
       container: { classes: ["tab-body"], id: "tabs" },
-      template: "systems/dnd5e/templates/actors/group/biography.hbs",
+      template: "systems/bb1e/templates/actors/group/biography.hbs",
       scrollable: [""]
     },
     tabs: {
       id: "tabs",
       classes: ["tabs-right"],
-      template: "systems/dnd5e/templates/shared/sidebar-tabs.hbs"
+      template: "systems/bb1e/templates/shared/sidebar-tabs.hbs"
     }
   };
 
@@ -58,9 +58,9 @@ export default class GroupActorSheet extends MultiActorSheet {
 
   /** @override */
   static TABS = [
-    { tab: "members", label: "DND5E.Group.Member.other", icon: "fa-solid fa-users"},
-    { tab: "inventory", label: "DND5E.Inventory", svg: "systems/dnd5e/icons/svg/backpack.svg" },
-    { tab: "biography", label: "DND5E.Biography", icon: "fa-solid fa-feather" }
+    { tab: "members", label: "BB1E.Group.Member.other", icon: "fa-solid fa-users"},
+    { tab: "inventory", label: "BB1E.Inventory", svg: "systems/bb1e/icons/svg/backpack.svg" },
+    { tab: "biography", label: "BB1E.Biography", icon: "fa-solid fa-feather" }
   ];
 
   /* -------------------------------------------- */
@@ -91,7 +91,7 @@ export default class GroupActorSheet extends MultiActorSheet {
    * @protected
    */
   async _prepareHeaderContext(context, options) {
-    context.showXP = game.settings.get("dnd5e", "levelingMode") !== "noxp";
+    context.showXP = game.settings.get("bb1e", "levelingMode") !== "noxp";
     return context;
   }
 
@@ -193,9 +193,9 @@ export default class GroupActorSheet extends MultiActorSheet {
    */
   _prepareMemberEncumbrance(actor, context) {
     const { pct, max, value } = actor.system.attributes.encumbrance;
-    const defaultUnits = CONFIG.DND5E.encumbrance.baseUnits.default;
-    const baseUnits = CONFIG.DND5E.encumbrance.baseUnits[actor.type] ?? defaultUnits;
-    const systemUnits = game.settings.get("dnd5e", "metricWeightUnits") ? "metric" : "imperial";
+    const defaultUnits = CONFIG.BB1E.encumbrance.baseUnits.default;
+    const baseUnits = CONFIG.BB1E.encumbrance.baseUnits[actor.type] ?? defaultUnits;
+    const systemUnits = game.settings.get("bb1e", "metricWeightUnits") ? "metric" : "imperial";
     context.encumbrance = {
       pct,
       max: convertWeight(max, baseUnits[systemUnits], defaultUnits[systemUnits]),
@@ -214,9 +214,9 @@ export default class GroupActorSheet extends MultiActorSheet {
   _prepareMemberSkills(actor, context) {
     context.skills = Object.fromEntries(Object.entries(actor.system.skills ?? {}).map(([key, skill]) => {
       const { ability, passive, total } = skill;
-      const label = game.i18n.format("DND5E.SkillRoll", {
-        ability: CONFIG.DND5E.abilities[ability]?.label,
-        skill: CONFIG.DND5E.skills[key]?.label
+      const label = game.i18n.format("BB1E.SkillRoll", {
+        ability: CONFIG.BB1E.abilities[ability]?.label,
+        skill: CONFIG.BB1E.skills[key]?.label
       });
       return [key, { label, passive, total }];
     }));
@@ -250,10 +250,10 @@ export default class GroupActorSheet extends MultiActorSheet {
     context.underlay = `var(--underlay-vehicle-${actor.system.vehicleType})`;
     const { attributes } = actor.system;
     context.properties = [];
-    if ( attributes.ac.value ) context.properties.push({ label: "DND5E.AC", value: attributes.ac.value });
-    if ( attributes.hp.dt ) context.properties.push({ label: "DND5E.HITPOINTS.DT.Abbr", value: attributes.hp.dt });
+    if ( attributes.ac.value ) context.properties.push({ label: "BB1E.AC", value: attributes.ac.value });
+    if ( attributes.hp.dt ) context.properties.push({ label: "BB1E.HITPOINTS.DT.Abbr", value: attributes.hp.dt });
     const speed = Math.max(...Object.values(attributes.movement.paces).map(p => p ?? -Infinity));
-    if ( Number.isFinite(speed) ) context.properties.push({ label: "DND5E.Speed", value: speed });
+    if ( Number.isFinite(speed) ) context.properties.push({ label: "BB1E.Speed", value: speed });
   }
 
   /* -------------------------------------------- */
@@ -266,7 +266,7 @@ export default class GroupActorSheet extends MultiActorSheet {
    */
   static #onAward() {
     new Award({
-      award: { savedDestinations: this.actor.getFlag("dnd5e", "awardDestinations") },
+      award: { savedDestinations: this.actor.getFlag("bb1e", "awardDestinations") },
       origin: this.actor
     }).render({ force: true });
   }
